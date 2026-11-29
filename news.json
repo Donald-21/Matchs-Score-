@@ -1,7 +1,56 @@
 {
-  "generatedAt": "2026-11-28T23:50:22.925677+00:00",
+  "generatedAt": "2026-11-29T07:42:48.738246+00:00",
   "source": "BBC Sport, The Guardian, ESPN",
   "articles": [
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-11-29T07:39:57+00:00"
+    },
+    {
+      "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
+      "summary": "BBC Sport columnist Tony Pulis explains what Arsenal and Manchester City do without the ball could decide Sunday's clash of the Premier League giants.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-11-29T06:51:26+00:00"
+    },
+    {
+      "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
+      "summary": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-11-29T06:25:57+00:00"
+    },
+    {
+      "title": "Derby day arrives as Liverpool find belief again with Iraola",
+      "summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-11-29T06:08:23+00:00"
+    },
+    {
+      "title": "How Cardiff are changing Swansea derby narrative",
+      "summary": "Cardiff City used to be the dysfunctional poor relations in south Wales derbies, but they are changing the narrative with their rivals Swansea City.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6174nyvq2evo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-11-29T05:52:23+00:00"
+    },
+    {
+      "title": "What Farke is doing right at Leeds United",
+      "summary": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-11-29T00:02:04+00:00"
+    },
+    {
+      "title": "How 'clever' Damsgaard picked apart Man Utd",
+      "summary": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-11-29T00:02:01+00:00"
+    },
     {
       "title": "Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
       "summary": "Jude Bellingham was sent off as Real Madrid were ⁠stunned 2-1 by Alavés in La Liga, ⁠their 10-game ⁠winning ​run in all competitions ending with their first home ⁠defeat this season. Toni ⁠Martínez scored in the first half ​and Ángel Pérez struck in ‌the second before Kylian Mbappé ‌pulled a goal back for José Mourinho’s side. Continue reading...",
@@ -94,7 +143,7 @@
       "publishedAt": "2026-11-28T18:51:44+00:00"
     },
     {
-      "title": "Manchester United need it to be their darkest hour to avoid the unthinkable | Jonathan Wilson",
+      "title": "Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson",
       "summary": "Mauricio Pochettino desperately needs a breakthrough at Manchester United as the threat of relegation grows Presented with a fresh start, there is little fans can do other than hope. A great roar greeted Mauricio Pochettino as he emerged from the tunnel, a roar of welcome, a roar of yearning, a roar of defiance, but not, surely, a roar of expectation. Before",
       "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
       "source": "The Guardian",
@@ -143,6 +192,13 @@
       "publishedAt": "2026-11-28T17:04:43+00:00"
     },
     {
+      "title": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
+      "summary": "Utter despair for Mauricio Pochettino’s new Manchester United project; sheer deserving delight for Brentford who ended an 89-year wait to win here. They made this fine history because they were ruthless – Callum Wilson’s double preying on the latest Senne Lammens, Lisandro Martínez and Harry Maguire errors and sending them on their way to a memorable triumph",
+      "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
+      "source": "The Guardian",
+      "publishedAt": "2026-11-28T17:03:40+00:00"
+    },
+    {
       "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
       "summary": "Leeds are becoming the poster boys of evolutionary progress in the Premier League. In their second season back in the top flight, they sit sixth after almost a third of the season, having made light work of a meek Coventry. Sean Longstaff’s double after Dominic Calvert-Lewin’s opener were more than enough, although Leeds should have had plenty more. Guided b",
       "url": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
@@ -155,13 +211,6 @@
       "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
       "source": "The Guardian",
       "publishedAt": "2026-11-28T15:29:35+00:00"
-    },
-    {
-      "title": "Work in progress but Liverpool find belief again with Iraola",
-      "summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-28T12:36:26+00:00"
     },
     {
       "title": "Jørgen Strand Larsen: ‘Dad and I have been best mates since I was a kid – that’s not going to change’",
@@ -197,13 +246,6 @@
       "url": "https://www.theguardian.com/football/2026/nov/28/renee-slegers-arsenal-womens-super-league",
       "source": "The Guardian",
       "publishedAt": "2026-11-28T08:00:33+00:00"
-    },
-    {
-      "title": "I watched every Brighton game at Dortmund - Gross",
-      "summary": "Brighton's Pascal Gross shares why he returned after getting his move to Borussia Dortmund.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cw5y1e747375o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-28T07:29:50+00:00"
     },
     {
       "title": "How a football team rebuilt after 19 players died in plane crash",
@@ -283,13 +325,6 @@
       "publishedAt": "2026-11-27T20:00:19+00:00"
     },
     {
-      "title": "Nations Championship finale, Merseyside derby and Qatar GP – follow with us",
-      "summary": "Here’s how to follow along with our coverage – the finest writing and up-to-the-minute reports Continue reading...",
-      "url": "https://www.theguardian.com/sport/2026/nov/27/nations-championship-finale-merseyside-derby-and-qatar-gp-follow-with-us",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-27T16:29:04+00:00"
-    },
-    {
       "title": "Ross County have 102 goals and British football’s best start but is it a fairytale?",
       "summary": "There is cynicism and jealousy but one of County’s top scorers is 39 as club try to climb leagues again after tumbling It was a vidiprinter moment worthy of a double take. Ross County 1 Cove Rangers 1 (Keir 52). Would Cove, scrapping for survival in Scottish League One, put an unlikely end last Saturday to the most emphatic run in British senior football? Do",
       "url": "https://www.theguardian.com/football/2026/nov/27/ross-county-british-football-best-start-102-goals",
@@ -316,41 +351,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c3n0l29lrr27o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-11-26T15:01:48+00:00"
-    },
-    {
-      "title": "Manchester United held in Lisbon: is Mauricio Pochettino just unlucky? | Football Weekly",
-      "summary": "Max Rushden is joined by Barry Glendenning, Nedum Onuoha and Mark Langdon to mop up all the Champions League midweek action Continue reading...",
-      "url": "https://www.theguardian.com/football/video/2026/nov/26/manchester-united-held-in-lisbon-is-mauricio-pochettino-just-unlucky-football-weekly",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-26T12:36:31+00:00"
-    },
-    {
-      "title": "Why KMI Panel frustrates referees too - and affects their salary",
-      "summary": "For Premier League referees, the KMI Panel is more important than you might realise - it determines a significant portion of their salary.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq20x16zxxzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-26T07:28:18+00:00"
-    },
-    {
-      "title": "'Laughing gas has ended careers' - so how common is it in football?",
-      "summary": "After Raheem Sterling's court case, BBC Sport looks at how common the use of nitrous oxide is among footballers.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgdrj9nxgdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-26T06:18:30+00:00"
-    },
-    {
-      "title": "Alejandro Garnacho and the curious case of Aston Villa’s outcast loanees | Ben Fisher",
-      "summary": "Unai Emery wanted the winger but, like Harvey Elliott last season, he has been left out in the cold despite Villa’s attacking struggles It is three years this week since Alejandro Garnacho opened the scoring for Manchester United in a 3-3 draw at Galatasaray in the Champions League, on a typically boisterous night in Istanbul when Victor Lindelöf and Aaron W",
-      "url": "https://www.theguardian.com/football/2026/nov/25/alejandro-garnacho-aston-villa-loanees-unai-emery",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-25T17:00:31+00:00"
-    },
-    {
-      "title": "'Best midfielder in the world' - where does Bellingham rank?",
-      "summary": "Jose Mourinho called Real Madrid's Jude Bellingham \"the best midfielder in the world\", but where would you rank him?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmkgdjkr2y70o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-25T16:46:36+00:00"
     }
   ]
 }
