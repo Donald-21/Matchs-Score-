@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:42:47.513983+00:00",
+  "generatedAt": "2026-11-29T18:02:04.842727+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -32,8 +32,8 @@
             "venue": "Etihad Stadium",
             "lastUpdated": "2022-02-10T19:48:37Z"
           },
-          "playedMatches": 11,
-          "goals": 9,
+          "playedMatches": 12,
+          "goals": 10,
           "assists": null,
           "penalties": null
         },
@@ -63,7 +63,7 @@
             "venue": "Anfield",
             "lastUpdated": "2022-02-10T19:30:22Z"
           },
-          "playedMatches": 10,
+          "playedMatches": 11,
           "goals": 7,
           "assists": null,
           "penalties": null
@@ -94,7 +94,38 @@
             "venue": "Goodison Park",
             "lastUpdated": "2022-02-10T19:47:42Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
+          "goals": 6,
+          "assists": 1,
+          "penalties": null
+        },
+        {
+          "player": {
+            "id": 6396,
+            "name": "Marcus Tavernier",
+            "firstName": "Marcus",
+            "lastName": "Tavernier",
+            "dateOfBirth": "1999-03-22",
+            "nationality": "England",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-10-12T12:45:26Z"
+          },
+          "team": {
+            "id": 1044,
+            "name": "AFC Bournemouth",
+            "shortName": "Bournemouth",
+            "tla": "BOU",
+            "crest": "https://crests.football-data.org/bournemouth.png",
+            "address": "Dean Court, Kings Park Bournemouth BH7 7AF",
+            "website": "http://www.afcb.co.uk",
+            "founded": 1890,
+            "clubColors": "Red / Black",
+            "venue": "Vitality Stadium",
+            "lastUpdated": "2024-08-29T08:54:34Z"
+          },
+          "playedMatches": 12,
           "goals": 6,
           "assists": 1,
           "penalties": null
@@ -156,40 +187,9 @@
             "venue": "Vitality Stadium",
             "lastUpdated": "2024-08-29T08:54:34Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 6,
-          "assists": 4,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 6396,
-            "name": "Marcus Tavernier",
-            "firstName": "Marcus",
-            "lastName": "Tavernier",
-            "dateOfBirth": "1999-03-22",
-            "nationality": "England",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-10-12T12:45:26Z"
-          },
-          "team": {
-            "id": 1044,
-            "name": "AFC Bournemouth",
-            "shortName": "Bournemouth",
-            "tla": "BOU",
-            "crest": "https://crests.football-data.org/bournemouth.png",
-            "address": "Dean Court, Kings Park Bournemouth BH7 7AF",
-            "website": "http://www.afcb.co.uk",
-            "founded": 1890,
-            "clubColors": "Red / Black",
-            "venue": "Vitality Stadium",
-            "lastUpdated": "2024-08-29T08:54:34Z"
-          },
-          "playedMatches": 11,
-          "goals": 5,
-          "assists": 1,
+          "assists": 5,
           "penalties": null
         },
         {
@@ -318,6 +318,68 @@
         },
         {
           "player": {
+            "id": 4359,
+            "name": "Oliver McBurnie",
+            "firstName": "Oliver",
+            "lastName": "McBurnie",
+            "dateOfBirth": "1996-06-04",
+            "nationality": "Scotland",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-15T09:25:44Z"
+          },
+          "team": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "shortName": "Hull City",
+            "tla": "HUL",
+            "crest": "https://crests.football-data.org/322.png",
+            "address": "Walton Street Hull HU3 6HU",
+            "website": "http://www.hullcitytigers.com",
+            "founded": 1904,
+            "clubColors": "Orange / Black",
+            "venue": "Kingston Communications Stadium",
+            "lastUpdated": "2022-02-22T14:19:00Z"
+          },
+          "playedMatches": 12,
+          "goals": 5,
+          "assists": 3,
+          "penalties": 1
+        },
+        {
+          "player": {
+            "id": 171,
+            "name": "Kai Havertz",
+            "firstName": "Kai",
+            "lastName": "Havertz",
+            "dateOfBirth": "1999-06-11",
+            "nationality": "Germany",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T11:16:31Z"
+          },
+          "team": {
+            "id": 57,
+            "name": "Arsenal FC",
+            "shortName": "Arsenal",
+            "tla": "ARS",
+            "crest": "https://crests.football-data.org/57.png",
+            "address": "75 Drayton Park London N5 1BU",
+            "website": "http://www.arsenal.com",
+            "founded": 1886,
+            "clubColors": "Red / White",
+            "venue": "Emirates Stadium",
+            "lastUpdated": "2022-02-10T19:48:56Z"
+          },
+          "playedMatches": 12,
+          "goals": 4,
+          "assists": 1,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 101910,
             "name": "Keane Lewis-Potter",
             "firstName": "Keane",
@@ -373,7 +435,7 @@
             "venue": "The American Express Community Stadium",
             "lastUpdated": "2024-07-29T17:18:23Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 4,
           "assists": 4,
           "penalties": 2
@@ -473,6 +535,37 @@
         },
         {
           "player": {
+            "id": 8076,
+            "name": "Harvey Barnes",
+            "firstName": "Harvey",
+            "lastName": "Barnes",
+            "dateOfBirth": "1997-12-09",
+            "nationality": "England",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-15T09:25:44Z"
+          },
+          "team": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "shortName": "Newcastle",
+            "tla": "NEW",
+            "crest": "https://crests.football-data.org/67.png",
+            "address": "Sports Direct Arena Newcastle upon Tyne NE1 4ST",
+            "website": "http://www.nufc.co.uk",
+            "founded": 1881,
+            "clubColors": "Black / White",
+            "venue": "St. James' Park",
+            "lastUpdated": "2022-09-28T18:51:07Z"
+          },
+          "playedMatches": 12,
+          "goals": 4,
+          "assists": 2,
+          "penalties": 1
+        },
+        {
+          "player": {
             "id": 16058,
             "name": "Noah Okafor",
             "firstName": "Noah",
@@ -500,68 +593,6 @@
           "playedMatches": 11,
           "goals": 4,
           "assists": null,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 4359,
-            "name": "Oliver McBurnie",
-            "firstName": "Oliver",
-            "lastName": "McBurnie",
-            "dateOfBirth": "1996-06-04",
-            "nationality": "Scotland",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:25:44Z"
-          },
-          "team": {
-            "id": 322,
-            "name": "Hull City AFC",
-            "shortName": "Hull City",
-            "tla": "HUL",
-            "crest": "https://crests.football-data.org/322.png",
-            "address": "Walton Street Hull HU3 6HU",
-            "website": "http://www.hullcitytigers.com",
-            "founded": 1904,
-            "clubColors": "Orange / Black",
-            "venue": "Kingston Communications Stadium",
-            "lastUpdated": "2022-02-22T14:19:00Z"
-          },
-          "playedMatches": 11,
-          "goals": 4,
-          "assists": 2,
-          "penalties": 1
-        },
-        {
-          "player": {
-            "id": 171,
-            "name": "Kai Havertz",
-            "firstName": "Kai",
-            "lastName": "Havertz",
-            "dateOfBirth": "1999-06-11",
-            "nationality": "Germany",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:31Z"
-          },
-          "team": {
-            "id": 57,
-            "name": "Arsenal FC",
-            "shortName": "Arsenal",
-            "tla": "ARS",
-            "crest": "https://crests.football-data.org/57.png",
-            "address": "75 Drayton Park London N5 1BU",
-            "website": "http://www.arsenal.com",
-            "founded": 1886,
-            "clubColors": "Red / White",
-            "venue": "Emirates Stadium",
-            "lastUpdated": "2022-02-10T19:48:56Z"
-          },
-          "playedMatches": 11,
-          "goals": 3,
-          "assists": 1,
           "penalties": null
         },
         {
@@ -594,37 +625,6 @@
           "goals": 3,
           "assists": null,
           "penalties": 1
-        },
-        {
-          "player": {
-            "id": 7427,
-            "name": "Martin Ødegaard",
-            "firstName": "Martin",
-            "lastName": "Ødegaard",
-            "dateOfBirth": "1998-12-17",
-            "nationality": "Norway",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:30Z"
-          },
-          "team": {
-            "id": 57,
-            "name": "Arsenal FC",
-            "shortName": "Arsenal",
-            "tla": "ARS",
-            "crest": "https://crests.football-data.org/57.png",
-            "address": "75 Drayton Park London N5 1BU",
-            "website": "http://www.arsenal.com",
-            "founded": 1886,
-            "clubColors": "Red / White",
-            "venue": "Emirates Stadium",
-            "lastUpdated": "2022-02-10T19:48:56Z"
-          },
-          "playedMatches": 11,
-          "goals": 3,
-          "assists": 1,
-          "penalties": null
         }
       ]
     },
@@ -1161,6 +1161,37 @@
         },
         {
           "player": {
+            "id": 270383,
+            "name": "Joseph Opoku",
+            "firstName": "Joseph",
+            "lastName": "Opoku",
+            "dateOfBirth": "2005-08-08",
+            "nationality": "Ghana",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-04-11T09:41:49Z"
+          },
+          "team": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "shortName": "Swansea",
+            "tla": "SWA",
+            "crest": "https://crests.football-data.org/72.png",
+            "address": "Liberty Stadium, Landore Swansea, Glamorgan SA1 2FA",
+            "website": "http://www.swanseacity.net",
+            "founded": 1912,
+            "clubColors": "White / Black",
+            "venue": "Liberty Stadium",
+            "lastUpdated": "2022-03-22T10:08:20Z"
+          },
+          "playedMatches": 8,
+          "goals": 5,
+          "assists": 2,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 177457,
             "name": "Tyreece Campbell",
             "firstName": "Tyreece",
@@ -1220,37 +1251,6 @@
           "goals": 5,
           "assists": 2,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 5812,
-            "name": "Scott Twine",
-            "firstName": "Scott",
-            "lastName": "Twine",
-            "dateOfBirth": "1999-07-14",
-            "nationality": "England",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:33:23Z"
-          },
-          "team": {
-            "id": 387,
-            "name": "Bristol City FC",
-            "shortName": "Bristol City",
-            "tla": "BRI",
-            "crest": "https://crests.football-data.org/387.png",
-            "address": "Ashton Gate Bristol BS3 2EJ",
-            "website": "http://www.bcfc.co.uk",
-            "founded": 1894,
-            "clubColors": "Red / White",
-            "venue": "Ashton Gate Stadium",
-            "lastUpdated": "2024-07-29T17:18:14Z"
-          },
-          "playedMatches": 8,
-          "goals": 5,
-          "assists": null,
-          "penalties": 1
         }
       ]
     },
@@ -1315,7 +1315,7 @@
             "venue": "BayArena",
             "lastUpdated": "2022-02-25T16:43:07Z"
           },
-          "playedMatches": 10,
+          "playedMatches": 11,
           "goals": 9,
           "assists": 2,
           "penalties": null
@@ -1377,7 +1377,7 @@
             "venue": "WWK Arena",
             "lastUpdated": "2023-02-28T07:59:40Z"
           },
-          "playedMatches": 10,
+          "playedMatches": 11,
           "goals": 7,
           "assists": null,
           "penalties": 1
@@ -1446,6 +1446,37 @@
         },
         {
           "player": {
+            "id": 156629,
+            "name": "Igor Matanovic",
+            "firstName": "Igor",
+            "lastName": "Matanović",
+            "dateOfBirth": "2003-03-31",
+            "nationality": "Croatia",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T11:16:29Z"
+          },
+          "team": {
+            "id": 17,
+            "name": "SC Freiburg",
+            "shortName": "Freiburg",
+            "tla": "SCF",
+            "crest": "https://crests.football-data.org/17.png",
+            "address": "Schwarzwaldstraße 193 Freiburg 79117",
+            "website": "http://www.scfreiburg.com",
+            "founded": 1912,
+            "clubColors": "Red / White",
+            "venue": "Schwarzwald-Stadion",
+            "lastUpdated": "2024-07-29T17:13:41Z"
+          },
+          "playedMatches": 11,
+          "goals": 6,
+          "assists": 1,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 82404,
             "name": "Jonathan Burkardt",
             "firstName": "Jonathan",
@@ -1477,6 +1508,37 @@
         },
         {
           "player": {
+            "id": 8484,
+            "name": "Christopher Nkunku",
+            "firstName": "Christopher",
+            "lastName": "Nkunku",
+            "dateOfBirth": "1997-11-14",
+            "nationality": "France",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-19T06:54:15Z"
+          },
+          "team": {
+            "id": 721,
+            "name": "RB Leipzig",
+            "shortName": "RB Leipzig",
+            "tla": "RBL",
+            "crest": "https://crests.football-data.org/721.png",
+            "address": "Neumarkt 29-33 Leipzig 04109",
+            "website": "http://www.dierotenbullen.com",
+            "founded": 2009,
+            "clubColors": "White / Red",
+            "venue": "Red Bull Arena",
+            "lastUpdated": "2022-02-19T09:03:00Z"
+          },
+          "playedMatches": 10,
+          "goals": 6,
+          "assists": 3,
+          "penalties": 1
+        },
+        {
+          "player": {
             "id": 178783,
             "name": "Romulo Cruz",
             "firstName": "",
@@ -1501,7 +1563,7 @@
             "venue": "Red Bull Arena",
             "lastUpdated": "2022-02-19T09:03:00Z"
           },
-          "playedMatches": 8,
+          "playedMatches": 9,
           "goals": 6,
           "assists": null,
           "penalties": null
@@ -1532,7 +1594,7 @@
             "venue": "Red Bull Arena",
             "lastUpdated": "2022-02-19T09:03:00Z"
           },
-          "playedMatches": 10,
+          "playedMatches": 11,
           "goals": 5,
           "assists": 7,
           "penalties": 2
@@ -1594,40 +1656,9 @@
             "venue": "Schwarzwald-Stadion",
             "lastUpdated": "2024-07-29T17:13:41Z"
           },
-          "playedMatches": 9,
-          "goals": 5,
-          "assists": null,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 156629,
-            "name": "Igor Matanovic",
-            "firstName": "Igor",
-            "lastName": "Matanović",
-            "dateOfBirth": "2003-03-31",
-            "nationality": "Croatia",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:29Z"
-          },
-          "team": {
-            "id": 17,
-            "name": "SC Freiburg",
-            "shortName": "Freiburg",
-            "tla": "SCF",
-            "crest": "https://crests.football-data.org/17.png",
-            "address": "Schwarzwaldstraße 193 Freiburg 79117",
-            "website": "http://www.scfreiburg.com",
-            "founded": 1912,
-            "clubColors": "Red / White",
-            "venue": "Schwarzwald-Stadion",
-            "lastUpdated": "2024-07-29T17:13:41Z"
-          },
           "playedMatches": 10,
           "goals": 5,
-          "assists": 1,
+          "assists": null,
           "penalties": null
         },
         {
@@ -1687,40 +1718,9 @@
             "venue": "Signal Iduna Park",
             "lastUpdated": "2022-02-25T16:50:16Z"
           },
-          "playedMatches": 10,
+          "playedMatches": 11,
           "goals": 5,
           "assists": null,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 8484,
-            "name": "Christopher Nkunku",
-            "firstName": "Christopher",
-            "lastName": "Nkunku",
-            "dateOfBirth": "1997-11-14",
-            "nationality": "France",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-08-19T06:54:15Z"
-          },
-          "team": {
-            "id": 721,
-            "name": "RB Leipzig",
-            "shortName": "RB Leipzig",
-            "tla": "RBL",
-            "crest": "https://crests.football-data.org/721.png",
-            "address": "Neumarkt 29-33 Leipzig 04109",
-            "website": "http://www.dierotenbullen.com",
-            "founded": 2009,
-            "clubColors": "White / Red",
-            "venue": "Red Bull Arena",
-            "lastUpdated": "2022-02-19T09:03:00Z"
-          },
-          "playedMatches": 9,
-          "goals": 5,
-          "assists": 3,
           "penalties": null
         },
         {
@@ -1910,9 +1910,9 @@
             "venue": "Stadio Olimpico",
             "lastUpdated": "2025-02-17T16:53:31Z"
           },
-          "playedMatches": 11,
-          "goals": 12,
-          "assists": 2,
+          "playedMatches": 12,
+          "goals": 13,
+          "assists": 3,
           "penalties": null
         },
         {
@@ -1941,7 +1941,7 @@
             "venue": "Stadio Comunale Brianteo",
             "lastUpdated": "2025-02-17T16:54:02Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 11,
           "assists": 1,
           "penalties": 3
@@ -2289,6 +2289,37 @@
         },
         {
           "player": {
+            "id": 171121,
+            "name": "Matias Soule",
+            "firstName": "Matías",
+            "lastName": "Soulé",
+            "dateOfBirth": "2003-04-15",
+            "nationality": "Argentina",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-19T06:54:16Z"
+          },
+          "team": {
+            "id": 100,
+            "name": "AS Roma",
+            "shortName": "Roma",
+            "tla": "ROM",
+            "crest": "https://crests.football-data.org/100.png",
+            "address": "Via di Trigoria km. 3,600 Roma 00128",
+            "website": "http://www.asroma.it",
+            "founded": 1927,
+            "clubColors": "Maroon / Orange / White",
+            "venue": "Stadio Olimpico",
+            "lastUpdated": "2025-02-17T16:53:31Z"
+          },
+          "playedMatches": 13,
+          "goals": 5,
+          "assists": 3,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 261273,
             "name": "Rodrigo Mora",
             "firstName": "",
@@ -2313,9 +2344,9 @@
             "venue": "Stadio Olimpico",
             "lastUpdated": "2025-02-17T16:53:31Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 5,
-          "assists": null,
+          "assists": 1,
           "penalties": null
         },
         {
@@ -2472,37 +2503,6 @@
           "goals": 5,
           "assists": 2,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 3654,
-            "name": "Kevin De Bruyne",
-            "firstName": "Kevin",
-            "lastName": "De Bruyne",
-            "dateOfBirth": "1991-06-28",
-            "nationality": "Belgium",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:30Z"
-          },
-          "team": {
-            "id": 113,
-            "name": "SSC Napoli",
-            "shortName": "Napoli",
-            "tla": "NAP",
-            "crest": "https://crests.football-data.org/113.png",
-            "address": "Centro Tecnico di Castel Volturno, Via S.S. Domitana, Km 35 Castel Volturno 81030",
-            "website": "http://www.sscnapoli.it",
-            "founded": 1904,
-            "clubColors": "Sky Blue / White",
-            "venue": "Stadio San Paolo",
-            "lastUpdated": "2025-02-17T16:51:11Z"
-          },
-          "playedMatches": 12,
-          "goals": 4,
-          "assists": 1,
-          "penalties": 1
         }
       ]
     },
@@ -2536,8 +2536,8 @@
             "venue": "Camp Nou",
             "lastUpdated": "2024-07-29T17:09:22Z"
           },
-          "playedMatches": 12,
-          "goals": 15,
+          "playedMatches": 13,
+          "goals": 18,
           "assists": 2,
           "penalties": 3
         },
@@ -2629,9 +2629,9 @@
             "venue": "Camp Nou",
             "lastUpdated": "2024-07-29T17:09:22Z"
           },
-          "playedMatches": 13,
-          "goals": 10,
-          "assists": 9,
+          "playedMatches": 14,
+          "goals": 11,
+          "assists": 11,
           "penalties": 1
         },
         {
@@ -2660,7 +2660,7 @@
             "venue": "Estadio El Sadar",
             "lastUpdated": "2024-07-29T17:09:06Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 9,
           "assists": null,
           "penalties": 4
@@ -2791,6 +2791,37 @@
         },
         {
           "player": {
+            "id": 7801,
+            "name": "Pierre-Emerick Aubameyang",
+            "firstName": "Pierre-Emerick",
+            "lastName": "Aubameyang",
+            "dateOfBirth": "1989-06-18",
+            "nationality": "Gabon",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-09T17:00:06Z"
+          },
+          "team": {
+            "id": 560,
+            "name": "RC Deportivo La Coruña",
+            "shortName": "Deportivo",
+            "tla": "DEP",
+            "crest": "https://crests.football-data.org/560.png",
+            "address": "Plaza de Pontevedra, 19 A Coruña 15003",
+            "website": "http://www.rcdeportivo.es",
+            "founded": 1906,
+            "clubColors": "Blue / White",
+            "venue": "Estadio Abanca-Riazor",
+            "lastUpdated": "2024-07-29T17:11:14Z"
+          },
+          "playedMatches": 11,
+          "goals": 6,
+          "assists": 2,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 213278,
             "name": "Álex Baena",
             "firstName": "",
@@ -2912,37 +2943,6 @@
           "goals": 6,
           "assists": 2,
           "penalties": 4
-        },
-        {
-          "player": {
-            "id": 7801,
-            "name": "Pierre-Emerick Aubameyang",
-            "firstName": "Pierre-Emerick",
-            "lastName": "Aubameyang",
-            "dateOfBirth": "1989-06-18",
-            "nationality": "Gabon",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-08-09T17:00:06Z"
-          },
-          "team": {
-            "id": 560,
-            "name": "RC Deportivo La Coruña",
-            "shortName": "Deportivo",
-            "tla": "DEP",
-            "crest": "https://crests.football-data.org/560.png",
-            "address": "Plaza de Pontevedra, 19 A Coruña 15003",
-            "website": "http://www.rcdeportivo.es",
-            "founded": 1906,
-            "clubColors": "Blue / White",
-            "venue": "Estadio Abanca-Riazor",
-            "lastUpdated": "2024-07-29T17:11:14Z"
-          },
-          "playedMatches": 10,
-          "goals": 5,
-          "assists": 2,
-          "penalties": null
         },
         {
           "player": {
@@ -3070,6 +3070,37 @@
         },
         {
           "player": {
+            "id": 136646,
+            "name": "Georges Mikautadze",
+            "firstName": "Georges",
+            "lastName": "Mikautadze",
+            "dateOfBirth": "2000-10-31",
+            "nationality": "Georgia",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": 18,
+            "lastUpdated": "2026-08-09T17:00:04Z"
+          },
+          "team": {
+            "id": 94,
+            "name": "Villarreal CF",
+            "shortName": "Villarreal",
+            "tla": "VIL",
+            "crest": "https://crests.football-data.org/94.png",
+            "address": "Camino Miralcamp, s/n Villarreal 12540",
+            "website": "http://www.villarrealcf.es",
+            "founded": 1923,
+            "clubColors": "Yellow / Blue",
+            "venue": "Estadio de la Cerámica",
+            "lastUpdated": "2022-02-22T18:26:04Z"
+          },
+          "playedMatches": 14,
+          "goals": 4,
+          "assists": 1,
+          "penalties": 2
+        },
+        {
+          "player": {
             "id": 171964,
             "name": "Giuliano Simeone",
             "firstName": "Giuliano",
@@ -3098,37 +3129,6 @@
           "goals": 4,
           "assists": 2,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 274546,
-            "name": "Pablo García",
-            "firstName": "",
-            "lastName": "Pablo García",
-            "dateOfBirth": "2006-08-15",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2025-09-23T09:42:15Z"
-          },
-          "team": {
-            "id": 5335,
-            "name": "Real Racing Club de Santander",
-            "shortName": "Santander",
-            "tla": "SAN",
-            "crest": "https://crests.football-data.org/5335.png",
-            "address": "Calle Real Racing Club, s/n Santander 39005",
-            "website": "http://www.realracingclub.com",
-            "founded": 1913,
-            "clubColors": "White / Black / Green",
-            "venue": "Campos de Sport de El Sardinero",
-            "lastUpdated": "2023-04-28T08:38:16Z"
-          },
-          "playedMatches": 14,
-          "goals": 4,
-          "assists": null,
-          "penalties": null
         }
       ]
     },
@@ -3136,6 +3136,37 @@
       "competition": "Ligue 1",
       "season": "2026-08-22",
       "scorers": [
+        {
+          "player": {
+            "id": 8476,
+            "name": "Amine Gouiri",
+            "firstName": "Amine",
+            "lastName": "Gouiri",
+            "dateOfBirth": "2000-02-16",
+            "nationality": "Algeria",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": 11,
+            "lastUpdated": "2026-06-01T11:09:21Z"
+          },
+          "team": {
+            "id": 516,
+            "name": "Olympique de Marseille",
+            "shortName": "Marseille",
+            "tla": "MAR",
+            "crest": "https://crests.football-data.org/516.png",
+            "address": "La Commanderie, 33, traverse de La Martine Marseille 13012",
+            "website": "http://www.om.net",
+            "founded": 1898,
+            "clubColors": "White / Blue",
+            "venue": "Orange Vélodrome",
+            "lastUpdated": "2022-02-19T08:35:12Z"
+          },
+          "playedMatches": 12,
+          "goals": 9,
+          "assists": 4,
+          "penalties": 1
+        },
         {
           "player": {
             "id": 552,
@@ -3200,37 +3231,6 @@
         },
         {
           "player": {
-            "id": 8476,
-            "name": "Amine Gouiri",
-            "firstName": "Amine",
-            "lastName": "Gouiri",
-            "dateOfBirth": "2000-02-16",
-            "nationality": "Algeria",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": 11,
-            "lastUpdated": "2026-06-01T11:09:21Z"
-          },
-          "team": {
-            "id": 516,
-            "name": "Olympique de Marseille",
-            "shortName": "Marseille",
-            "tla": "MAR",
-            "crest": "https://crests.football-data.org/516.png",
-            "address": "La Commanderie, 33, traverse de La Martine Marseille 13012",
-            "website": "http://www.om.net",
-            "founded": 1898,
-            "clubColors": "White / Blue",
-            "venue": "Orange Vélodrome",
-            "lastUpdated": "2022-02-19T08:35:12Z"
-          },
-          "playedMatches": 11,
-          "goals": 8,
-          "assists": 4,
-          "penalties": 1
-        },
-        {
-          "player": {
             "id": 149850,
             "name": "Esteban Lepaul",
             "firstName": "Esteban",
@@ -3255,7 +3255,7 @@
             "venue": "Roazhon Park",
             "lastUpdated": "2022-03-20T11:21:26Z"
           },
-          "playedMatches": 8,
+          "playedMatches": 9,
           "goals": 7,
           "assists": null,
           "penalties": 4
@@ -3317,10 +3317,41 @@
             "venue": "Stade de l'Abbé Deschamps",
             "lastUpdated": "2022-07-26T18:03:55Z"
           },
-          "playedMatches": 9,
+          "playedMatches": 10,
           "goals": 6,
           "assists": null,
           "penalties": null
+        },
+        {
+          "player": {
+            "id": 129381,
+            "name": "Casper Tengstedt",
+            "firstName": "Casper",
+            "lastName": "Tengstedt",
+            "dateOfBirth": "2000-06-01",
+            "nationality": "Denmark",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-22T15:39:09Z"
+          },
+          "team": {
+            "id": 511,
+            "name": "Toulouse FC",
+            "shortName": "Toulouse",
+            "tla": "TOU",
+            "crest": "https://crests.football-data.org/511.png",
+            "address": "1 allée Gabriel Biénèsm, BP 54023 Toulouse 31028",
+            "website": "http://www.tfc.info",
+            "founded": 1937,
+            "clubColors": "Violet / White",
+            "venue": "Stadium Municipal",
+            "lastUpdated": "2026-07-04T12:07:20Z"
+          },
+          "playedMatches": 10,
+          "goals": 6,
+          "assists": 2,
+          "penalties": 3
         },
         {
           "player": {
@@ -3379,7 +3410,7 @@
             "venue": "Roazhon Park",
             "lastUpdated": "2022-03-20T11:21:26Z"
           },
-          "playedMatches": 9,
+          "playedMatches": 10,
           "goals": 6,
           "assists": null,
           "penalties": 1
@@ -3479,37 +3510,6 @@
         },
         {
           "player": {
-            "id": 129381,
-            "name": "Casper Tengstedt",
-            "firstName": "Casper",
-            "lastName": "Tengstedt",
-            "dateOfBirth": "2000-06-01",
-            "nationality": "Denmark",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-22T15:39:09Z"
-          },
-          "team": {
-            "id": 511,
-            "name": "Toulouse FC",
-            "shortName": "Toulouse",
-            "tla": "TOU",
-            "crest": "https://crests.football-data.org/511.png",
-            "address": "1 allée Gabriel Biénèsm, BP 54023 Toulouse 31028",
-            "website": "http://www.tfc.info",
-            "founded": 1937,
-            "clubColors": "Violet / White",
-            "venue": "Stadium Municipal",
-            "lastUpdated": "2026-07-04T12:07:20Z"
-          },
-          "playedMatches": 9,
-          "goals": 5,
-          "assists": 1,
-          "penalties": 2
-        },
-        {
-          "player": {
             "id": 4072,
             "name": "Josh Maja",
             "firstName": "Josh",
@@ -3596,7 +3596,7 @@
             "venue": "Roazhon Park",
             "lastUpdated": "2022-03-20T11:21:26Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 4,
           "assists": 1,
           "penalties": null
@@ -3727,34 +3727,34 @@
         },
         {
           "player": {
-            "id": 246066,
-            "name": "Senny Mayulu",
-            "firstName": "Senny",
-            "lastName": "Mayulu",
-            "dateOfBirth": "2006-05-17",
-            "nationality": "France",
+            "id": 215679,
+            "name": "Thomas Jørgensen",
+            "firstName": "Thomas",
+            "lastName": "Jørgensen",
+            "dateOfBirth": "2005-09-30",
+            "nationality": "Denmark",
             "section": "Midfield",
             "position": null,
             "shirtNumber": null,
-            "lastUpdated": "2026-07-27T19:57:38Z"
+            "lastUpdated": "2024-10-23T09:44:52Z"
           },
           "team": {
-            "id": 524,
-            "name": "Paris Saint-Germain FC",
-            "shortName": "PSG",
-            "tla": "PSG",
-            "crest": "https://crests.football-data.org/524.png",
-            "address": "24, rue de Commandant Guibaud Paris 7501",
-            "website": "http://www.psg.fr",
-            "founded": 1904,
-            "clubColors": "Red / Blue / White",
-            "venue": "Parc des Princes",
-            "lastUpdated": "2022-02-10T19:07:11Z"
+            "id": 511,
+            "name": "Toulouse FC",
+            "shortName": "Toulouse",
+            "tla": "TOU",
+            "crest": "https://crests.football-data.org/511.png",
+            "address": "1 allée Gabriel Biénèsm, BP 54023 Toulouse 31028",
+            "website": "http://www.tfc.info",
+            "founded": 1937,
+            "clubColors": "Violet / White",
+            "venue": "Stadium Municipal",
+            "lastUpdated": "2026-07-04T12:07:20Z"
           },
-          "playedMatches": 8,
+          "playedMatches": 12,
           "goals": 4,
-          "assists": 2,
-          "penalties": 1
+          "assists": 1,
+          "penalties": null
         }
       ]
     },
@@ -3950,6 +3950,68 @@
         },
         {
           "player": {
+            "id": 265560,
+            "name": "Artem Stepanov",
+            "firstName": "Artem",
+            "lastName": "Stepanov",
+            "dateOfBirth": "2007-08-10",
+            "nationality": "Ukraine",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-22T15:39:08Z"
+          },
+          "team": {
+            "id": 676,
+            "name": "FC Utrecht",
+            "shortName": "Utrecht",
+            "tla": "UTR",
+            "crest": "https://crests.football-data.org/676.png",
+            "address": "Postbus 85159 Utrecht 3508 AD",
+            "website": "http://www.fc-utrecht.nl",
+            "founded": 1970,
+            "clubColors": "Red / White",
+            "venue": "Stadion Galgenwaard",
+            "lastUpdated": "2022-03-24T17:07:00Z"
+          },
+          "playedMatches": 11,
+          "goals": 8,
+          "assists": null,
+          "penalties": 1
+        },
+        {
+          "player": {
+            "id": 148,
+            "name": "Julian Brandt",
+            "firstName": "Julian",
+            "lastName": "Brandt",
+            "dateOfBirth": "1996-05-02",
+            "nationality": "Germany",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-03T17:35:28Z"
+          },
+          "team": {
+            "id": 678,
+            "name": "AFC Ajax",
+            "shortName": "Ajax",
+            "tla": "AJA",
+            "crest": "https://crests.football-data.org/678.png",
+            "address": "ArenA Boulevard 29 Amsterdam 1101 AX",
+            "website": "http://www.ajax.nl",
+            "founded": 1900,
+            "clubColors": "Red / White",
+            "venue": "Johan Cruyff ArenA",
+            "lastUpdated": "2022-03-22T10:11:05Z"
+          },
+          "playedMatches": 13,
+          "goals": 7,
+          "assists": 2,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 181984,
             "name": "Ruben van Bommel",
             "firstName": "Ruben",
@@ -4067,7 +4129,7 @@
             "venue": "Stadion Feijenoord",
             "lastUpdated": "2022-03-24T17:06:52Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 7,
           "assists": 2,
           "penalties": null
@@ -4098,7 +4160,7 @@
             "venue": "Johan Cruyff ArenA",
             "lastUpdated": "2022-03-22T10:11:05Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 7,
           "assists": 1,
           "penalties": null
@@ -4160,41 +4222,41 @@
             "venue": "AFAS Stadion",
             "lastUpdated": "2022-03-22T10:11:18Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 6,
           "assists": 3,
           "penalties": null
         },
         {
           "player": {
-            "id": 148,
-            "name": "Julian Brandt",
-            "firstName": "Julian",
-            "lastName": "Brandt",
-            "dateOfBirth": "1996-05-02",
-            "nationality": "Germany",
+            "id": 169190,
+            "name": "Luciano Valente",
+            "firstName": "Luciano",
+            "lastName": "Valente",
+            "dateOfBirth": "2003-10-04",
+            "nationality": "Netherlands",
             "section": "Midfield",
             "position": null,
             "shirtNumber": null,
-            "lastUpdated": "2026-08-03T17:35:28Z"
+            "lastUpdated": "2026-07-22T15:39:09Z"
           },
           "team": {
-            "id": 678,
-            "name": "AFC Ajax",
-            "shortName": "Ajax",
-            "tla": "AJA",
-            "crest": "https://crests.football-data.org/678.png",
-            "address": "ArenA Boulevard 29 Amsterdam 1101 AX",
-            "website": "http://www.ajax.nl",
-            "founded": 1900,
-            "clubColors": "Red / White",
-            "venue": "Johan Cruyff ArenA",
-            "lastUpdated": "2022-03-22T10:11:05Z"
+            "id": 675,
+            "name": "Feyenoord Rotterdam",
+            "shortName": "Feyenoord",
+            "tla": "FEY",
+            "crest": "https://crests.football-data.org/675.png",
+            "address": "Van Zandvlietplein 3 Rotterdam 3007 AP",
+            "website": "http://www.feyenoord.nl",
+            "founded": 1908,
+            "clubColors": "Red / White / Black",
+            "venue": "Stadion Feijenoord",
+            "lastUpdated": "2022-03-24T17:06:52Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 14,
           "goals": 6,
           "assists": 2,
-          "penalties": null
+          "penalties": 1
         },
         {
           "player": {
@@ -4222,41 +4284,10 @@
             "venue": "AFAS Stadion",
             "lastUpdated": "2022-03-22T10:11:18Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 6,
           "assists": 3,
           "penalties": 2
-        },
-        {
-          "player": {
-            "id": 265560,
-            "name": "Artem Stepanov",
-            "firstName": "Artem",
-            "lastName": "Stepanov",
-            "dateOfBirth": "2007-08-10",
-            "nationality": "Ukraine",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-22T15:39:08Z"
-          },
-          "team": {
-            "id": 676,
-            "name": "FC Utrecht",
-            "shortName": "Utrecht",
-            "tla": "UTR",
-            "crest": "https://crests.football-data.org/676.png",
-            "address": "Postbus 85159 Utrecht 3508 AD",
-            "website": "http://www.fc-utrecht.nl",
-            "founded": 1970,
-            "clubColors": "Red / White",
-            "venue": "Stadion Galgenwaard",
-            "lastUpdated": "2022-03-24T17:07:00Z"
-          },
-          "playedMatches": 10,
-          "goals": 6,
-          "assists": null,
-          "penalties": 1
         },
         {
           "player": {
@@ -4284,7 +4315,7 @@
             "venue": "Abe Lenstra Stadion",
             "lastUpdated": "2022-02-20T08:40:47Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 6,
           "assists": 4,
           "penalties": null
@@ -4315,7 +4346,7 @@
             "venue": "Fortuna Sittard Stadion",
             "lastUpdated": "2022-03-22T10:11:54Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 6,
           "assists": null,
           "penalties": null
@@ -4350,37 +4381,6 @@
           "goals": 6,
           "assists": 2,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 189601,
-            "name": "Nacho Ferri",
-            "firstName": "",
-            "lastName": "Nacho Ferri",
-            "dateOfBirth": "2004-10-05",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-22T15:39:09Z"
-          },
-          "team": {
-            "id": 675,
-            "name": "Feyenoord Rotterdam",
-            "shortName": "Feyenoord",
-            "tla": "FEY",
-            "crest": "https://crests.football-data.org/675.png",
-            "address": "Van Zandvlietplein 3 Rotterdam 3007 AP",
-            "website": "http://www.feyenoord.nl",
-            "founded": 1908,
-            "clubColors": "Red / White / Black",
-            "venue": "Stadion Feijenoord",
-            "lastUpdated": "2022-03-24T17:06:52Z"
-          },
-          "playedMatches": 13,
-          "goals": 6,
-          "assists": 3,
-          "penalties": 1
         }
       ]
     },
@@ -4910,7 +4910,7 @@
             "venue": "Estádio Cidade de Barcelos",
             "lastUpdated": "2022-02-19T08:57:44Z"
           },
-          "playedMatches": 7,
+          "playedMatches": 8,
           "goals": 3,
           "assists": 1,
           "penalties": 2
