@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:02:04.842727+00:00",
+  "generatedAt": "2026-11-30T00:29:27.316254+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -1316,7 +1316,7 @@
             "lastUpdated": "2022-02-25T16:43:07Z"
           },
           "playedMatches": 11,
-          "goals": 9,
+          "goals": 10,
           "assists": 2,
           "penalties": null
         },
@@ -1508,6 +1508,37 @@
         },
         {
           "player": {
+            "id": 101074,
+            "name": "Felix Kalu Nmecha",
+            "firstName": "Felix",
+            "lastName": "Nmecha",
+            "dateOfBirth": "2000-10-10",
+            "nationality": "Germany",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T11:16:31Z"
+          },
+          "team": {
+            "id": 4,
+            "name": "Borussia Dortmund",
+            "shortName": "Dortmund",
+            "tla": "BVB",
+            "crest": "https://crests.football-data.org/4.png",
+            "address": "Rheinlanddamm 207-209 Dortmund 44137",
+            "website": "http://www.bvb.de",
+            "founded": 1909,
+            "clubColors": "Black / Yellow",
+            "venue": "Signal Iduna Park",
+            "lastUpdated": "2022-02-25T16:50:16Z"
+          },
+          "playedMatches": 11,
+          "goals": 6,
+          "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 8484,
             "name": "Christopher Nkunku",
             "firstName": "Christopher",
@@ -1690,37 +1721,6 @@
           "playedMatches": 11,
           "goals": 5,
           "assists": 1,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 101074,
-            "name": "Felix Kalu Nmecha",
-            "firstName": "Felix",
-            "lastName": "Nmecha",
-            "dateOfBirth": "2000-10-10",
-            "nationality": "Germany",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:31Z"
-          },
-          "team": {
-            "id": 4,
-            "name": "Borussia Dortmund",
-            "shortName": "Dortmund",
-            "tla": "BVB",
-            "crest": "https://crests.football-data.org/4.png",
-            "address": "Rheinlanddamm 207-209 Dortmund 44137",
-            "website": "http://www.bvb.de",
-            "founded": 1909,
-            "clubColors": "Black / Yellow",
-            "venue": "Signal Iduna Park",
-            "lastUpdated": "2022-02-25T16:50:16Z"
-          },
-          "playedMatches": 11,
-          "goals": 5,
-          "assists": null,
           "penalties": null
         },
         {
@@ -2010,6 +2010,37 @@
         },
         {
           "player": {
+            "id": 43285,
+            "name": "Anastasios Douvikas",
+            "firstName": "Anastasios",
+            "lastName": "Douvikas",
+            "dateOfBirth": "1999-08-02",
+            "nationality": "Greece",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-19T06:54:16Z"
+          },
+          "team": {
+            "id": 7397,
+            "name": "Como 1907",
+            "shortName": "Como 1907",
+            "tla": "COM",
+            "crest": "https://crests.football-data.org/7397.png",
+            "address": "Viale Sinigaglia 2 Como 22100",
+            "website": "http://www.como1907.net/",
+            "founded": 1907,
+            "clubColors": "Sky Blue / White",
+            "venue": "Stadio Giuseppe Sinigaglia",
+            "lastUpdated": "2025-02-17T16:52:41Z"
+          },
+          "playedMatches": 13,
+          "goals": 7,
+          "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 120679,
             "name": "Nikola Krstović",
             "firstName": "Nikola",
@@ -2161,37 +2192,6 @@
           "playedMatches": 13,
           "goals": 6,
           "assists": 4,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 43285,
-            "name": "Anastasios Douvikas",
-            "firstName": "Anastasios",
-            "lastName": "Douvikas",
-            "dateOfBirth": "1999-08-02",
-            "nationality": "Greece",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-08-19T06:54:16Z"
-          },
-          "team": {
-            "id": 7397,
-            "name": "Como 1907",
-            "shortName": "Como 1907",
-            "tla": "COM",
-            "crest": "https://crests.football-data.org/7397.png",
-            "address": "Viale Sinigaglia 2 Como 22100",
-            "website": "http://www.como1907.net/",
-            "founded": 1907,
-            "clubColors": "Sky Blue / White",
-            "venue": "Stadio Giuseppe Sinigaglia",
-            "lastUpdated": "2025-02-17T16:52:41Z"
-          },
-          "playedMatches": 12,
-          "goals": 5,
-          "assists": null,
           "penalties": null
         },
         {
@@ -2977,6 +2977,68 @@
         },
         {
           "player": {
+            "id": 136646,
+            "name": "Georges Mikautadze",
+            "firstName": "Georges",
+            "lastName": "Mikautadze",
+            "dateOfBirth": "2000-10-31",
+            "nationality": "Georgia",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": 18,
+            "lastUpdated": "2026-08-09T17:00:04Z"
+          },
+          "team": {
+            "id": 94,
+            "name": "Villarreal CF",
+            "shortName": "Villarreal",
+            "tla": "VIL",
+            "crest": "https://crests.football-data.org/94.png",
+            "address": "Camino Miralcamp, s/n Villarreal 12540",
+            "website": "http://www.villarrealcf.es",
+            "founded": 1923,
+            "clubColors": "Yellow / Blue",
+            "venue": "Estadio de la Cerámica",
+            "lastUpdated": "2022-02-22T18:26:04Z"
+          },
+          "playedMatches": 14,
+          "goals": 5,
+          "assists": 1,
+          "penalties": 2
+        },
+        {
+          "player": {
+            "id": 82516,
+            "name": "Luka Sučić",
+            "firstName": "Luka",
+            "lastName": "Sučić",
+            "dateOfBirth": "2002-09-08",
+            "nationality": "Croatia",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T11:16:29Z"
+          },
+          "team": {
+            "id": 92,
+            "name": "Real Sociedad de Fútbol",
+            "shortName": "Real Sociedad",
+            "tla": "RSO",
+            "crest": "https://crests.football-data.org/92.png",
+            "address": "Anoeta Pasalekua, 1 San Sebastián 20014",
+            "website": "http://www.realsociedad.com",
+            "founded": 1903,
+            "clubColors": "Blue / White",
+            "venue": "Estadio Municipal de Anoeta",
+            "lastUpdated": "2024-07-29T17:10:27Z"
+          },
+          "playedMatches": 14,
+          "goals": 5,
+          "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 180282,
             "name": "Brugui",
             "firstName": "",
@@ -3067,68 +3129,6 @@
           "goals": 4,
           "assists": 5,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 136646,
-            "name": "Georges Mikautadze",
-            "firstName": "Georges",
-            "lastName": "Mikautadze",
-            "dateOfBirth": "2000-10-31",
-            "nationality": "Georgia",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": 18,
-            "lastUpdated": "2026-08-09T17:00:04Z"
-          },
-          "team": {
-            "id": 94,
-            "name": "Villarreal CF",
-            "shortName": "Villarreal",
-            "tla": "VIL",
-            "crest": "https://crests.football-data.org/94.png",
-            "address": "Camino Miralcamp, s/n Villarreal 12540",
-            "website": "http://www.villarrealcf.es",
-            "founded": 1923,
-            "clubColors": "Yellow / Blue",
-            "venue": "Estadio de la Cerámica",
-            "lastUpdated": "2022-02-22T18:26:04Z"
-          },
-          "playedMatches": 14,
-          "goals": 4,
-          "assists": 1,
-          "penalties": 2
-        },
-        {
-          "player": {
-            "id": 171964,
-            "name": "Giuliano Simeone",
-            "firstName": "Giuliano",
-            "lastName": "Simeone",
-            "dateOfBirth": "2002-12-18",
-            "nationality": "Argentina",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-08-23T06:28:32Z"
-          },
-          "team": {
-            "id": 78,
-            "name": "Club Atlético de Madrid",
-            "shortName": "Atleti",
-            "tla": "ATL",
-            "crest": "https://crests.football-data.org/78.png",
-            "address": "Paseo Virgen del Puerto, 67 Madrid 28005",
-            "website": "http://www.clubatleticodemadrid.com",
-            "founded": 1903,
-            "clubColors": "Red / White / Blue",
-            "venue": "Estadio Wanda Metropolitano",
-            "lastUpdated": "2026-07-04T11:58:34Z"
-          },
-          "playedMatches": 14,
-          "goals": 4,
-          "assists": 2,
-          "penalties": null
         }
       ]
     },
@@ -3166,6 +3166,37 @@
           "goals": 9,
           "assists": 4,
           "penalties": 1
+        },
+        {
+          "player": {
+            "id": 149850,
+            "name": "Esteban Lepaul",
+            "firstName": "Esteban",
+            "lastName": "Lepaul",
+            "dateOfBirth": "2000-04-18",
+            "nationality": "France",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-27T19:57:39Z"
+          },
+          "team": {
+            "id": 529,
+            "name": "Stade Rennais FC 1901",
+            "shortName": "Stade Rennais",
+            "tla": "REN",
+            "crest": "https://crests.football-data.org/529.png",
+            "address": "La Piverdière - Chemin de la Taupinais CS 5390 Rennes 35039",
+            "website": "http://www.staderennais.com",
+            "founded": 1901,
+            "clubColors": "Red / Black",
+            "venue": "Roazhon Park",
+            "lastUpdated": "2022-03-20T11:21:26Z"
+          },
+          "playedMatches": 9,
+          "goals": 9,
+          "assists": null,
+          "penalties": 5
         },
         {
           "player": {
@@ -3228,37 +3259,6 @@
           "goals": 9,
           "assists": 2,
           "penalties": 2
-        },
-        {
-          "player": {
-            "id": 149850,
-            "name": "Esteban Lepaul",
-            "firstName": "Esteban",
-            "lastName": "Lepaul",
-            "dateOfBirth": "2000-04-18",
-            "nationality": "France",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-27T19:57:39Z"
-          },
-          "team": {
-            "id": 529,
-            "name": "Stade Rennais FC 1901",
-            "shortName": "Stade Rennais",
-            "tla": "REN",
-            "crest": "https://crests.football-data.org/529.png",
-            "address": "La Piverdière - Chemin de la Taupinais CS 5390 Rennes 35039",
-            "website": "http://www.staderennais.com",
-            "founded": 1901,
-            "clubColors": "Red / Black",
-            "venue": "Roazhon Park",
-            "lastUpdated": "2022-03-20T11:21:26Z"
-          },
-          "playedMatches": 9,
-          "goals": 7,
-          "assists": null,
-          "penalties": 4
         },
         {
           "player": {
@@ -3720,7 +3720,7 @@
             "venue": "Groupama Stadium",
             "lastUpdated": "2024-07-29T17:19:54Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 4,
           "assists": 1,
           "penalties": null
@@ -3943,9 +3943,9 @@
             "venue": "De Grolsch Veste",
             "lastUpdated": "2022-03-24T17:06:27Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 9,
-          "assists": 2,
+          "assists": 3,
           "penalties": 3
         },
         {
@@ -4445,7 +4445,7 @@
             "venue": "Estádio José Alvalade",
             "lastUpdated": "2022-07-26T17:38:53Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 9,
           "assists": 1,
           "penalties": 2
@@ -4483,6 +4483,37 @@
         },
         {
           "player": {
+            "id": 150519,
+            "name": "Gabriel Veiga",
+            "firstName": "",
+            "lastName": "Gabri Veiga",
+            "dateOfBirth": "2002-05-27",
+            "nationality": "Spain",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-21T23:16:38Z"
+          },
+          "team": {
+            "id": 503,
+            "name": "FC Porto",
+            "shortName": "Porto",
+            "tla": "FCP",
+            "crest": "https://crests.football-data.org/503.png",
+            "address": "Estádio do Dragão, Entrada Poente - Piso 3 Porto 4350-451",
+            "website": "http://www.fcporto.pt",
+            "founded": 1893,
+            "clubColors": "Blue / White",
+            "venue": "Estádio Do Dragão",
+            "lastUpdated": "2022-02-10T19:26:43Z"
+          },
+          "playedMatches": 12,
+          "goals": 6,
+          "assists": 4,
+          "penalties": 1
+        },
+        {
+          "player": {
             "id": 127034,
             "name": "Borja Sainz",
             "firstName": "",
@@ -4507,7 +4538,7 @@
             "venue": "Estádio Do Dragão",
             "lastUpdated": "2022-02-10T19:26:43Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 6,
           "assists": 1,
           "penalties": null
@@ -4604,37 +4635,6 @@
           "goals": 5,
           "assists": 1,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 150519,
-            "name": "Gabriel Veiga",
-            "firstName": "",
-            "lastName": "Gabri Veiga",
-            "dateOfBirth": "2002-05-27",
-            "nationality": "Spain",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-21T23:16:38Z"
-          },
-          "team": {
-            "id": 503,
-            "name": "FC Porto",
-            "shortName": "Porto",
-            "tla": "FCP",
-            "crest": "https://crests.football-data.org/503.png",
-            "address": "Estádio do Dragão, Entrada Poente - Piso 3 Porto 4350-451",
-            "website": "http://www.fcporto.pt",
-            "founded": 1893,
-            "clubColors": "Blue / White",
-            "venue": "Estádio Do Dragão",
-            "lastUpdated": "2022-02-10T19:26:43Z"
-          },
-          "playedMatches": 11,
-          "goals": 5,
-          "assists": 4,
-          "penalties": 1
         },
         {
           "player": {
@@ -4755,10 +4755,41 @@
             "venue": "Estádio Do Dragão",
             "lastUpdated": "2022-02-10T19:26:43Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 4,
           "assists": 2,
           "penalties": 1
+        },
+        {
+          "player": {
+            "id": 32309,
+            "name": "Héctor Hernández",
+            "firstName": "",
+            "lastName": "Héctor Hernández",
+            "dateOfBirth": "1995-09-14",
+            "nationality": "Spain",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2023-07-30T19:37:06Z"
+          },
+          "team": {
+            "id": 5533,
+            "name": "Gil Vicente FC",
+            "shortName": "Gil Vicente",
+            "tla": "GIL",
+            "crest": "https://crests.football-data.org/5533.png",
+            "address": "Rua D. Diogo Pinheiro n.º 25, Apartado 197 Barcelos 4750-282",
+            "website": "http://www.gilvicentefc.pt",
+            "founded": 1924,
+            "clubColors": "Red / Blue",
+            "venue": "Estádio Cidade de Barcelos",
+            "lastUpdated": "2022-02-19T08:57:44Z"
+          },
+          "playedMatches": 8,
+          "goals": 4,
+          "assists": 1,
+          "penalties": 2
         },
         {
           "player": {
@@ -4855,6 +4886,68 @@
         },
         {
           "player": {
+            "id": 249135,
+            "name": "Walace",
+            "firstName": "",
+            "lastName": "Walace",
+            "dateOfBirth": "2005-08-24",
+            "nationality": "Brazil",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2024-06-12T09:42:00Z"
+          },
+          "team": {
+            "id": 5533,
+            "name": "Gil Vicente FC",
+            "shortName": "Gil Vicente",
+            "tla": "GIL",
+            "crest": "https://crests.football-data.org/5533.png",
+            "address": "Rua D. Diogo Pinheiro n.º 25, Apartado 197 Barcelos 4750-282",
+            "website": "http://www.gilvicentefc.pt",
+            "founded": 1924,
+            "clubColors": "Red / Blue",
+            "venue": "Estádio Cidade de Barcelos",
+            "lastUpdated": "2022-02-19T08:57:44Z"
+          },
+          "playedMatches": 6,
+          "goals": 4,
+          "assists": null,
+          "penalties": 1
+        },
+        {
+          "player": {
+            "id": 553,
+            "name": "Yanis Begraoui",
+            "firstName": "Yanis",
+            "lastName": "Begraoui",
+            "dateOfBirth": "2001-07-04",
+            "nationality": "France",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": 19,
+            "lastUpdated": "2026-07-21T23:16:38Z"
+          },
+          "team": {
+            "id": 582,
+            "name": "GD Estoril Praia",
+            "shortName": "Estoril Praia",
+            "tla": "EST",
+            "crest": "https://crests.football-data.org/582.png",
+            "address": "Estádio António Coimbra da Mota Estoril 2765",
+            "website": "http://www.estorilpraia.pt",
+            "founded": 1939,
+            "clubColors": "Yellow / Blue",
+            "venue": "Estádio António Coimbra da Mota",
+            "lastUpdated": "2022-10-19T16:23:49Z"
+          },
+          "playedMatches": 8,
+          "goals": 3,
+          "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 263535,
             "name": "Nile John",
             "firstName": "Nile",
@@ -4886,37 +4979,6 @@
         },
         {
           "player": {
-            "id": 32309,
-            "name": "Héctor Hernández",
-            "firstName": "",
-            "lastName": "Héctor Hernández",
-            "dateOfBirth": "1995-09-14",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-07-30T19:37:06Z"
-          },
-          "team": {
-            "id": 5533,
-            "name": "Gil Vicente FC",
-            "shortName": "Gil Vicente",
-            "tla": "GIL",
-            "crest": "https://crests.football-data.org/5533.png",
-            "address": "Rua D. Diogo Pinheiro n.º 25, Apartado 197 Barcelos 4750-282",
-            "website": "http://www.gilvicentefc.pt",
-            "founded": 1924,
-            "clubColors": "Red / Blue",
-            "venue": "Estádio Cidade de Barcelos",
-            "lastUpdated": "2022-02-19T08:57:44Z"
-          },
-          "playedMatches": 8,
-          "goals": 3,
-          "assists": 1,
-          "penalties": 2
-        },
-        {
-          "player": {
             "id": 280747,
             "name": "Flávio Gonçalves",
             "firstName": "",
@@ -4941,71 +5003,9 @@
             "venue": "Estádio José Alvalade",
             "lastUpdated": "2022-07-26T17:38:53Z"
           },
-          "playedMatches": 11,
-          "goals": 3,
-          "assists": 1,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 146253,
-            "name": "Ian Luccas",
-            "firstName": "",
-            "lastName": "Ian Luccas",
-            "dateOfBirth": "2003-02-11",
-            "nationality": "Brazil",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2024-06-16T09:42:34Z"
-          },
-          "team": {
-            "id": 7822,
-            "name": "FC Alverca",
-            "shortName": "Alverca",
-            "tla": "ALV",
-            "crest": "https://crests.football-data.org/7822.png",
-            "address": "null Alverca do Ribatejo null",
-            "website": "http://www.fcalverca.pt/",
-            "founded": 1939,
-            "clubColors": null,
-            "venue": "Campo Futebol Clube Alverca",
-            "lastUpdated": "2026-10-22T09:44:28Z"
-          },
-          "playedMatches": 10,
-          "goals": 3,
-          "assists": null,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 204345,
-            "name": "Vivaldo Semedo",
-            "firstName": "",
-            "lastName": "Vivaldo Semedo",
-            "dateOfBirth": "2005-01-28",
-            "nationality": "Portugal",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-07-30T22:13:16Z"
-          },
-          "team": {
-            "id": 7822,
-            "name": "FC Alverca",
-            "shortName": "Alverca",
-            "tla": "ALV",
-            "crest": "https://crests.football-data.org/7822.png",
-            "address": "null Alverca do Ribatejo null",
-            "website": "http://www.fcalverca.pt/",
-            "founded": 1939,
-            "clubColors": null,
-            "venue": "Campo Futebol Clube Alverca",
-            "lastUpdated": "2026-10-22T09:44:28Z"
-          },
           "playedMatches": 12,
           "goals": 3,
-          "assists": null,
+          "assists": 1,
           "penalties": null
         }
       ]
@@ -5071,10 +5071,10 @@
             "venue": "Estadio Jornalista Mário Filho",
             "lastUpdated": "2022-04-06T13:13:43Z"
           },
-          "playedMatches": 36,
-          "goals": 20,
+          "playedMatches": 37,
+          "goals": 21,
           "assists": 7,
-          "penalties": null
+          "penalties": 1
         },
         {
           "player": {
@@ -5102,7 +5102,7 @@
             "venue": "Estádio Urbano Caldeira",
             "lastUpdated": "2023-02-18T08:43:18Z"
           },
-          "playedMatches": 29,
+          "playedMatches": 30,
           "goals": 16,
           "assists": 4,
           "penalties": 2
@@ -5164,8 +5164,8 @@
             "venue": "Estadio Jornalista Mário Filho",
             "lastUpdated": "2022-04-06T13:13:43Z"
           },
-          "playedMatches": 35,
-          "goals": 13,
+          "playedMatches": 36,
+          "goals": 14,
           "assists": 9,
           "penalties": null
         },
@@ -5202,6 +5202,37 @@
         },
         {
           "player": {
+            "id": 276795,
+            "name": "Carlos Renê",
+            "firstName": "",
+            "lastName": "Carlos Renê",
+            "dateOfBirth": "2003-10-07",
+            "nationality": "Brazil",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-03-29T09:41:53Z"
+          },
+          "team": {
+            "id": 1782,
+            "name": "EC Vitória",
+            "shortName": "Vitória",
+            "tla": "VIT",
+            "crest": "https://crests.football-data.org/1782.png",
+            "address": "Rua Artêmio Castro Valente, Nossa Senhora da Vitória Salvador, BA 41750-240",
+            "website": "http://www.ecvitoria.com.br",
+            "founded": 1899,
+            "clubColors": "Red / Black",
+            "venue": "Estádio Manoel Barradas",
+            "lastUpdated": "2023-02-18T08:33:29Z"
+          },
+          "playedMatches": 28,
+          "goals": 12,
+          "assists": 3,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 37833,
             "name": "Carlos Vinícius",
             "firstName": "",
@@ -5226,7 +5257,7 @@
             "venue": "Arena do Grêmio",
             "lastUpdated": "2023-02-18T08:42:52Z"
           },
-          "playedMatches": 34,
+          "playedMatches": 35,
           "goals": 11,
           "assists": 2,
           "penalties": 2
@@ -5292,37 +5323,6 @@
           "goals": 11,
           "assists": 2,
           "penalties": 5
-        },
-        {
-          "player": {
-            "id": 276795,
-            "name": "Carlos Renê",
-            "firstName": "",
-            "lastName": "Carlos Renê",
-            "dateOfBirth": "2003-10-07",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-03-29T09:41:53Z"
-          },
-          "team": {
-            "id": 1782,
-            "name": "EC Vitória",
-            "shortName": "Vitória",
-            "tla": "VIT",
-            "crest": "https://crests.football-data.org/1782.png",
-            "address": "Rua Artêmio Castro Valente, Nossa Senhora da Vitória Salvador, BA 41750-240",
-            "website": "http://www.ecvitoria.com.br",
-            "founded": 1899,
-            "clubColors": "Red / Black",
-            "venue": "Estádio Manoel Barradas",
-            "lastUpdated": "2023-02-18T08:33:29Z"
-          },
-          "playedMatches": 27,
-          "goals": 11,
-          "assists": 2,
-          "penalties": null
         },
         {
           "player": {
@@ -5419,6 +5419,37 @@
         },
         {
           "player": {
+            "id": 8491,
+            "name": "Neymar",
+            "firstName": "",
+            "lastName": "Neymar",
+            "dateOfBirth": "1992-02-05",
+            "nationality": "Brazil",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-10-21T09:16:27Z"
+          },
+          "team": {
+            "id": 6685,
+            "name": "Santos FC",
+            "shortName": "Santos",
+            "tla": "SAN",
+            "crest": "https://crests.football-data.org/6685.png",
+            "address": "Rua Princesa Isabel S/N, Vila Belmiro Santos, SP 11075-501",
+            "website": "http://santosfc.com.br",
+            "founded": 1912,
+            "clubColors": "Black / White",
+            "venue": "Estádio Urbano Caldeira",
+            "lastUpdated": "2023-02-18T08:43:18Z"
+          },
+          "playedMatches": 18,
+          "goals": 10,
+          "assists": 4,
+          "penalties": 5
+        },
+        {
+          "player": {
             "id": 42901,
             "name": "Luciano",
             "firstName": "",
@@ -5505,7 +5536,7 @@
             "venue": "Estádio Major Antônio Couto Pereira",
             "lastUpdated": "2023-02-18T08:43:33Z"
           },
-          "playedMatches": 32,
+          "playedMatches": 33,
           "goals": 9,
           "assists": 2,
           "penalties": null
@@ -5536,41 +5567,41 @@
             "venue": "Estádio Major Antônio Couto Pereira",
             "lastUpdated": "2023-02-18T08:43:33Z"
           },
-          "playedMatches": 35,
+          "playedMatches": 36,
           "goals": 9,
           "assists": 1,
           "penalties": null
         },
         {
           "player": {
-            "id": 8491,
-            "name": "Neymar",
+            "id": 183580,
+            "name": "Carlos Eduardo",
             "firstName": "",
-            "lastName": "Neymar",
-            "dateOfBirth": "1992-02-05",
+            "lastName": "Carlos Eduardo",
+            "dateOfBirth": "1989-10-17",
             "nationality": "Brazil",
             "section": "Midfield",
             "position": null,
             "shirtNumber": null,
-            "lastUpdated": "2026-10-21T09:16:27Z"
+            "lastUpdated": "2023-07-30T23:15:44Z"
           },
           "team": {
-            "id": 6685,
-            "name": "Santos FC",
-            "shortName": "Santos",
-            "tla": "SAN",
-            "crest": "https://crests.football-data.org/6685.png",
-            "address": "Rua Princesa Isabel S/N, Vila Belmiro Santos, SP 11075-501",
-            "website": "http://santosfc.com.br",
-            "founded": 1912,
-            "clubColors": "Black / White",
-            "venue": "Estádio Urbano Caldeira",
-            "lastUpdated": "2023-02-18T08:43:18Z"
+            "id": 4364,
+            "name": "Mirassol FC",
+            "shortName": "Mirassol",
+            "tla": "MIR",
+            "crest": "https://crests.football-data.org/4364.png",
+            "address": "null Mirassol, SP null",
+            "website": "http://www.mirassolfc.com.br",
+            "founded": 1925,
+            "clubColors": "Green / Yellow",
+            "venue": "Estádio José Maria de Campos Maia",
+            "lastUpdated": "2023-07-31T08:47:23Z"
           },
-          "playedMatches": 17,
+          "playedMatches": 29,
           "goals": 8,
-          "assists": 3,
-          "penalties": 4
+          "assists": null,
+          "penalties": null
         },
         {
           "player": {
@@ -5598,41 +5629,10 @@
             "venue": "Estadio Jornalista Mário Filho",
             "lastUpdated": "2022-04-06T13:13:43Z"
           },
-          "playedMatches": 29,
+          "playedMatches": 30,
           "goals": 8,
           "assists": 9,
           "penalties": 1
-        },
-        {
-          "player": {
-            "id": 169720,
-            "name": "Jája Silva",
-            "firstName": "",
-            "lastName": "Jajá Silva",
-            "dateOfBirth": "1998-11-12",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2024-05-23T09:46:51Z"
-          },
-          "team": {
-            "id": 4287,
-            "name": "Clube do Remo",
-            "shortName": "Clube do Remo",
-            "tla": "CRE",
-            "crest": "https://crests.football-data.org/4287.png",
-            "address": "Avenida Nazaré, 962, Bairro Nazaré Belém, PA 66035-170",
-            "website": "http://www.clubedoremo.com.br",
-            "founded": 1905,
-            "clubColors": "Navy Blue / White",
-            "venue": "Estádio Estadual Jornalista Edgar Augusto Proença",
-            "lastUpdated": "2023-09-09T10:24:14Z"
-          },
-          "playedMatches": 28,
-          "goals": 8,
-          "assists": 1,
-          "penalties": null
         }
       ]
     },
