@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:58:25.662151+00:00",
+  "generatedAt": "2026-12-01T05:57:13.795330+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -1948,6 +1948,37 @@
         },
         {
           "player": {
+            "id": 120679,
+            "name": "Nikola Krstović",
+            "firstName": "Nikola",
+            "lastName": "Krstović",
+            "dateOfBirth": "2000-04-05",
+            "nationality": "Montenegro",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-19T06:54:17Z"
+          },
+          "team": {
+            "id": 102,
+            "name": "Atalanta BC",
+            "shortName": "Atalanta",
+            "tla": "ATA",
+            "crest": "https://crests.football-data.org/102.png",
+            "address": "Corso Europa, 46, Zingonia Ciserano 24040",
+            "website": "http://www.atalanta.it",
+            "founded": 1904,
+            "clubColors": "Black / Blue",
+            "venue": "Stadio Atleti Azzurri d'Italia",
+            "lastUpdated": "2024-04-09T16:20:48Z"
+          },
+          "playedMatches": 13,
+          "goals": 8,
+          "assists": 2,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 169216,
             "name": "Antonio Raimondo",
             "firstName": "Antonio",
@@ -2041,37 +2072,6 @@
         },
         {
           "player": {
-            "id": 120679,
-            "name": "Nikola Krstović",
-            "firstName": "Nikola",
-            "lastName": "Krstović",
-            "dateOfBirth": "2000-04-05",
-            "nationality": "Montenegro",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-08-19T06:54:17Z"
-          },
-          "team": {
-            "id": 102,
-            "name": "Atalanta BC",
-            "shortName": "Atalanta",
-            "tla": "ATA",
-            "crest": "https://crests.football-data.org/102.png",
-            "address": "Corso Europa, 46, Zingonia Ciserano 24040",
-            "website": "http://www.atalanta.it",
-            "founded": 1904,
-            "clubColors": "Black / Blue",
-            "venue": "Stadio Atleti Azzurri d'Italia",
-            "lastUpdated": "2024-04-09T16:20:48Z"
-          },
-          "playedMatches": 12,
-          "goals": 7,
-          "assists": 2,
-          "penalties": null
-        },
-        {
-          "player": {
             "id": 215433,
             "name": "Francesco Esposito",
             "firstName": "Francesco",
@@ -2127,9 +2127,40 @@
             "venue": "Stadio Giuseppe Meazza",
             "lastUpdated": "2024-04-09T16:20:58Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 6,
           "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
+            "id": 3368,
+            "name": "Adrien Rabiot",
+            "firstName": "Adrien",
+            "lastName": "Rabiot",
+            "dateOfBirth": "1995-04-03",
+            "nationality": "France",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T11:16:30Z"
+          },
+          "team": {
+            "id": 98,
+            "name": "AC Milan",
+            "shortName": "Milan",
+            "tla": "MIL",
+            "crest": "https://crests.football-data.org/98.png",
+            "address": "Via Filippo Turati 3 Milano 20121",
+            "website": "http://www.acmilan.com",
+            "founded": 1899,
+            "clubColors": "Red / Black",
+            "venue": "Stadio Giuseppe Meazza",
+            "lastUpdated": "2024-04-09T16:20:58Z"
+          },
+          "playedMatches": 11,
+          "goals": 6,
+          "assists": 6,
           "penalties": null
         },
         {
@@ -2192,37 +2223,6 @@
           "playedMatches": 13,
           "goals": 6,
           "assists": 4,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 3368,
-            "name": "Adrien Rabiot",
-            "firstName": "Adrien",
-            "lastName": "Rabiot",
-            "dateOfBirth": "1995-04-03",
-            "nationality": "France",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:30Z"
-          },
-          "team": {
-            "id": 98,
-            "name": "AC Milan",
-            "shortName": "Milan",
-            "tla": "MIL",
-            "crest": "https://crests.football-data.org/98.png",
-            "address": "Via Filippo Turati 3 Milano 20121",
-            "website": "http://www.acmilan.com",
-            "founded": 1899,
-            "clubColors": "Red / Black",
-            "venue": "Stadio Giuseppe Meazza",
-            "lastUpdated": "2024-04-09T16:20:58Z"
-          },
-          "playedMatches": 10,
-          "goals": 5,
-          "assists": 6,
           "penalties": null
         },
         {
@@ -2406,7 +2406,7 @@
             "venue": "Sardegna Arena",
             "lastUpdated": "2024-04-09T16:20:43Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 5,
           "assists": null,
           "penalties": 1
@@ -2468,7 +2468,7 @@
             "venue": "Stadio Giuseppe Meazza",
             "lastUpdated": "2024-04-09T16:20:58Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 5,
           "assists": 1,
           "penalties": null
@@ -2722,7 +2722,7 @@
             "venue": "RCDE Stadium",
             "lastUpdated": "2024-07-29T17:09:12Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 7,
           "assists": null,
           "penalties": null
@@ -4414,10 +4414,10 @@
             "venue": "Estádio do Sport Lisboa e Benfica",
             "lastUpdated": "2024-11-06T20:07:52Z"
           },
-          "playedMatches": 11,
-          "goals": 11,
-          "assists": 3,
-          "penalties": 3
+          "playedMatches": 12,
+          "goals": 13,
+          "assists": 4,
+          "penalties": 4
         },
         {
           "player": {
@@ -4476,7 +4476,7 @@
             "venue": "Estádio do Sport Lisboa e Benfica",
             "lastUpdated": "2024-11-06T20:07:52Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 7,
           "assists": 4,
           "penalties": null
@@ -4569,7 +4569,7 @@
             "venue": "Estádio Municipal 22 de Junho",
             "lastUpdated": "2022-08-07T11:37:24Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 5,
           "assists": null,
           "penalties": 1
@@ -4662,7 +4662,7 @@
             "venue": "Estádio Municipal de Braga",
             "lastUpdated": "2022-02-19T08:44:56Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 5,
           "assists": 1,
           "penalties": null
