@@ -1,27 +1,300 @@
 {
-  "generatedAt": "2026-12-01T05:57:15.639817+00:00",
+  "generatedAt": "2026-12-02T02:55:45.123290+00:00",
   "source": "BBC Sport, The Guardian, ESPN",
   "articles": [
+    {
+      "title": "Neymar 'never wanted to leave' PSG after Mbappe fallout",
+      "summary": "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-02T00:07:32+00:00"
+    },
+    {
+      "title": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+      "summary": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T23:44:40+00:00"
+    },
+    {
+      "title": "Lampard praises 'invaluable' match-winner Thomas-Asante",
+      "summary": "Coventry City manager Frank Lampard praises Brandon Thomas-Asante's \"invaluable\" contribution after his two goals secure a \"big three points\" for the Sky Blues against Ipswich Town.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq8e09wkre1yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T23:08:31+00:00"
+    },
+    {
+      "title": "Thomas-Asante double earns Coventry win over Ipswich",
+      "summary": "Brandon Thomas-Asante's double secures a vital win for Coventry City over Ipswich Town in the Premier League. The Sky Blues move up to 14th place and six points clear of the relegation zone after the 2-0 victory.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T22:54:12+00:00"
+    },
+    {
+      "title": "Bayern still want Ngumoha deal - Wednesday's gossip",
+      "summary": "Bayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T22:51:38+00:00"
+    },
+    {
+      "title": "What did we learn from NI's friendlies against Greece?",
+      "summary": "BBC Sport NI explores some of the main talking points following Northern Ireland's double-header against Greece.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq1k9p4j13pzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T22:47:03+00:00"
+    },
+    {
+      "title": "Bullish Wilkinson says Wales can still reach World Cup",
+      "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T22:35:45+00:00"
+    },
+    {
+      "title": "Premier League news: Arteta insists Arsenal are ‘owed a lot’ over referee decisions",
+      "summary": "Manager points to several calls that have gone against Arsenal, while Xabi Alonso is wary of relegation scrap Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T22:30:02+00:00"
+    },
+    {
+      "title": "Thomas-Asante keeps up Coventry’s home comforts against stalling Ipswich",
+      "summary": "On the eve of this match, Gary O’Neil described how man-marking Frank Lampard was a thankless task as a midfielder, and on the sidelines the Coventry head coach again got the better of his opposite number, the pair the Premier League’s only English managers. Brandon Thomas-Asante recorded his first goals at the level, scoring in each half to maintain Coventr",
+      "url": "https://www.theguardian.com/football/2026/dec/01/coventry-ipswich-premier-league-match-report",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T22:05:03+00:00"
+    },
+    {
+      "title": "Scotland face struggle to qualify for Women’s World Cup after Vinberg lifts Sweden",
+      "summary": "Scotland 0-2 Sweden (Olsson 42, Vinberg 81) Hosts not guaranteed place even if they win second leg Melissa Andreatta passionately insisted it is “only half-time” as she praised her spirited side’s encouraging performance against Sweden, but even the most optimistic of Scotland fans will realise that their dreams of qualifying for the 2027 Women’s World Cup l",
+      "url": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T21:51:24+00:00"
+    },
+    {
+      "title": "Norway comeback sinks Wales in World Cup play-off",
+      "summary": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T21:39:47+00:00"
+    },
+    {
+      "title": "Have England made most of lengthy World Cup qualification?",
+      "summary": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T21:38:17+00:00"
+    },
+    {
+      "title": "Republic of Ireland's first-leg display 'deserves credit' - Ward",
+      "summary": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
+      "url": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T21:24:15+00:00"
+    },
+    {
+      "title": "Freedman in talks over Forest sporting director job",
+      "summary": "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65y190e0rnmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T20:55:47+00:00"
+    },
+    {
+      "title": "Football Daily",
+      "summary": "Reaction to Jason Wilcox's sacking from Manchester United.",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pqxdqh?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T20:11:00+00:00"
+    },
+    {
+      "title": "Wilcox the latest fall guy under Ratcliffe as exit exposes cracks at Manchester United | Jamie Jackson",
+      "summary": "Director of football was reduced to a well-paid minion by minority owner and his removal will not solve club’s ills Twenty-four hours before Jason Wilcox departed as director of football , Manchester United’s latest head coach said: “We need to build the right environment.” Mauricio Pochettino is correct. Most observers of the United circus see a club with m",
+      "url": "https://www.theguardian.com/football/2026/dec/01/wilcox-the-latest-fall-guy-under-ratcliffe-as-exit-exposes-cracks-at-manchester-united",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T19:55:53+00:00"
+    },
+    {
+      "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+      "summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T19:34:05+00:00"
+    },
+    {
+      "title": "England close on Women’s World Cup after Stanway double in Ukraine playoff",
+      "summary": "Ukraine 0-4 England (Olkhova 45og, Russo 63, Stanway 80 83) Stanway brace all but ensures place at Brazil 2027 England are 90 minutes away from securing their place at the Brazil World Cup, with Sarina Wiegman’s side taking a commanding four-goal&nbsp;lead over Ukraine into the second leg of their World Cup playoff at Wembley on Saturday. There is little to ",
+      "url": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T19:09:55+00:00"
+    },
+    {
+      "title": "Highlights: Northern Ireland beat Greece in friendly",
+      "summary": "Watch highlights as Northern Ireland beat Greece 4-1 in a friendly international at Inver Park.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm04wvn0n41po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T18:56:56+00:00"
+    },
+    {
+      "title": "Former Man Utd coach Binnion named Blackpool boss",
+      "summary": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T18:08:58+00:00"
+    },
+    {
+      "title": "Son of Celtic’s main shareholder uses AGM to launch stinging attack on Rodgers",
+      "summary": "Ross Desmond calls former manager ‘disingenuous’ Furious Celtic shareholders accuse board of arrogance The son of Celtic’s main shareholder has used the club’s annual general meeting to launch a stinging attack on Brendan Rodgers. Ross Desmond, whose father, Dermot, owns about 30% of Celtic, accused Rodgers of being “completely disingenuous” around the time ",
+      "url": "https://www.theguardian.com/football/2026/dec/01/son-of-celtics-main-shareholder-uses-agm-to-launch-stinging-attack-on-rodgers",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T17:26:13+00:00"
+    },
+    {
+      "title": "'Bellingham would never lie' - Mourinho defends red card",
+      "summary": "Jose Mourinho says Jude Bellingham \"would never lie\" to him as Real Madrid hope to have his red card against Alaves overturned.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw7v2men5pnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T17:21:50+00:00"
+    },
+    {
+      "title": "Chelsea fans 'entitled' to boo Fofana, says boss Alonso",
+      "summary": "Chelsea manager Xabi Alonso says their fans are \"entitled to those reactions\" after booing Wesley Fofana during Friday's loss at Nottingham Forest.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6gm3ny71ydxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T17:19:10+00:00"
+    },
+    {
+      "title": "Clubs could receive vital windfalls for developing Champions League stars",
+      "summary": "Early proposals made for compensation scheme at EFC Well over 1,000 lower-league clubs could benefit The clubs which develop men’s Champions League stars could receive much-needed windfalls under a plan to redistribute a portion of the proceeds from Uefa competitions. Early proposals for a compensation scheme, under which clubs would be reimbursed for bringi",
+      "url": "https://www.theguardian.com/football/2026/dec/01/clubs-could-receive-vital-windfalls-for-developing-champions-league-stars",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T16:44:54+00:00"
+    },
+    {
+      "title": "Man Utd director of football Wilcox leaves club",
+      "summary": "Manchester United director of football Jason Wilcox leaves the club after two and a half years with the Premier League strugglers.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T16:32:47+00:00"
+    },
+    {
+      "title": "Arsenal 'owed a lot' by VAR - Arteta",
+      "summary": "Mikel Arteta has said that Arsenal are \"still owed a lot\" of decisions in their favour after backlash against the Viktor Gyokeres handball incident.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj1dvzpd63zlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T16:26:36+00:00"
+    },
+    {
+      "title": "Why will Arteta not be on touchline for Brentford v Arsenal?",
+      "summary": "Our Ask Me Anything team explain how manager touchline bans work.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq808xl41kzgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T16:09:22+00:00"
+    },
+    {
+      "title": "Kenya part company with McCarthy seven months before Afcon",
+      "summary": "Kenya part company with head coach Benni McCarthy just seven months before the start of the 2027 Africa Cup of Nations, which the East African nation will co-host.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmlydk9yq94wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T16:01:05+00:00"
+    },
+    {
+      "title": "Littler would pick Man Utd staying up over third world title",
+      "summary": "Luke Littler says he would prefer Manchester United avoiding Premier League relegation to winning a third world darts title in a row.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cwp9dk587v43o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T13:21:28+00:00"
+    },
+    {
+      "title": "Entire world needs VAR explanation - Maresca",
+      "summary": "Manchester City manager Enzo Maresca says the \"entire world\" needs an explanation about the descisions made during his side's 2-2 draw with Arsenal.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c63eg0jq2x24o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T11:39:46+00:00"
+    },
+    {
+      "title": "Manchester City need Pro Ref apology for sake of ‘entire world’, claims Maresca",
+      "summary": "City manager points to ‘something strange’ at Arsenal He urges Cherki to ‘work properly’ after dropping him Enzo Maresca has called on Pro Ref to apologise to Manchester City for the sake of “the entire world” after the club alleged the officials made five mistakes in the draw at Arsenal on Sunday. City, who host Leeds on Wednesday, believe they should have ",
+      "url": "https://www.theguardian.com/football/2026/dec/01/manchester-city-pro-ref-apology-entire-world-enzo-maresca-arsenal",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T10:52:56+00:00"
+    },
+    {
+      "title": "'Entire world' needs to see answers from VAR - Maresca",
+      "summary": "Manchester City manager Enzo Maresca says the \"entire world\" needs to see an explanation following his side's controversial draw at Arsenal on Sunday but the Italian says the club still \"trust\" the video assistant referee (VAR).",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwr5gzn49pjzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T10:48:48+00:00"
+    },
+    {
+      "title": "David Squires on … the drama getting out of hand in Arsenal’s grudge draw with City",
+      "summary": "Our cartoonist on VAR fun and games at the Emirates, Manchester United’s latest 4-0 thrashing, and more Buy a copy of a cartoon in our Print Shop David’s book, Chaos in the Box: buy it now Continue reading...",
+      "url": "https://www.theguardian.com/football/picture/2026/dec/01/david-squires-on-drama-arsenal-manchester-city-handball-controversy",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T10:48:40+00:00"
+    },
+    {
+      "title": "Managers to be allowed VAR-style challenges to refereeing decisions in EFL Trophy",
+      "summary": "Each manager allowed at least two challenges per tie Football Video Support system to be used from January A VAR-style system which allows managers to challenge referees’ decisions will be piloted in an English Football League competition from January. Football Video Support (FVS) will be used for all 15 ties of the Jersey Mike’s Trophy from the last 16 unti",
+      "url": "https://www.theguardian.com/football/2026/dec/01/managers-var-style-challenges-referee-decisions-efl-trophy-football-video-support-fvs",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T10:32:09+00:00"
+    },
+    {
+      "title": "What next for Arsenal after Slegers' departure?",
+      "summary": "Arsenal have no manager and are 12 points off the top of the Women's Super League. Where do they go from here?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxvg27glmqmdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T10:30:36+00:00"
+    },
+    {
+      "title": "USWNT World Cup squad projection: who will Emma Hayes take to Brazil?",
+      "summary": "Now that the US have officially qualified for the World Cup, we take a first look at who could be on the squad The United States’ place in next summer’s Women’s World Cup is now official. As a result, head coach Emma Hayes is facing some difficult squad decisions. She can enjoy more freedom than to choose specialists, as the 2027 installment is the first Wom",
+      "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-womens-world-cup-squad-projection-roster",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T10:00:20+00:00"
+    },
+    {
+      "title": "Man City's guilty verdict and the growing concerns of their players",
+      "summary": "BBC Sport speaks to a number of sources connected to the Manchester City squad in an attempt to build a picture of what players are feeling about the club's guilty verdict.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm702j22zwp3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T09:20:30+00:00"
+    },
+    {
+      "title": "Kyra Cooney-Cross braces for ‘emotional’ Matildas homecoming after mother’s death",
+      "summary": "Midfielder to play in home town for first time since her mother died Australia host Colombia in second friendly in Geelong on Wednesday Kyra Cooney-Cross is steeling herself for an emotional homecoming with the Matildas in front of dozens of family and friends. The Arsenal young gun’s life was upended when her mother, Jessica, was diagnosed with a rare and a",
+      "url": "https://www.theguardian.com/football/2026/dec/01/arsenal-kyra-cooney-cross-matildas-emotional-homecoming-vs-colombia-mother-cancer",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T07:06:22+00:00"
+    },
+    {
+      "title": "How Sirius went from ultimate choke to last-gasp Swedish title triumph",
+      "summary": "After losing seemingly unassailable lead, Uppsala team’s dramatic last-day redemption seals first championship to leave rivals Hammarby disconsolate As the news came through that the final whistle had gone in Västerås, Sirius’s players rushed towards the away end like a giant dark blue wave. Arms windmilling, fists pumping, grown men jumping gleefully into e",
+      "url": "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T07:00:18+00:00"
+    },
+    {
+      "title": "After yet more VAR controversy - is a challenge system the answer?",
+      "summary": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-01T06:47:55+00:00"
+    },
+    {
+      "title": "Southampton win Spygate showdown and Cambridge savage Posh | Football Weekly – video",
+      "summary": "Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Continue reading...",
+      "url": "https://www.theguardian.com/football/video/2026/dec/01/southampton-win-spygate-showdown-and-cambridge-savage-posh-football-weekly-video",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-01T05:55:05+00:00"
+    },
     {
       "title": "Ange Postecoglou calls up Cristiano Ronaldo Jr to train with father’s Al-Nassr team",
       "summary": "16-year-old trains on pitch as father works out in gym Ronaldo Jr aims to play alongside five-time Ballon d’Or winner, 41 Cristiano Ronaldo Junior, the son of the veteran Portuguese star, has trained with his father’s Saudi team Al-Nassr, according to photos published on the club’s website. It marks the first time that Ronaldo Jr, 16, has trained with Al-Nas",
       "url": "https://www.theguardian.com/football/2026/dec/01/cristiano-ronaldo-jr-trains-with-senior-al-nassr-team",
       "source": "The Guardian",
       "publishedAt": "2026-11-30T23:49:08+00:00"
-    },
-    {
-      "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
-      "summary": "Tottenham forward Richarlison is the subject of more interest from Premier League clubs, Brighton eye two rising stars from Barcelona, Brentford are keen on Polish striker Wiktor Nowak, plus more.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T22:31:20+00:00"
-    },
-    {
-      "title": "Football Daily",
-      "summary": "Mark Chapman is joined by Chris Sutton, Andros Townsend and Rory Smith.",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pqpyml?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T21:23:00+00:00"
     },
     {
       "title": "VAR is not going to go away and it may have just done Manchester City a favour | Barney Ronay",
@@ -31,74 +304,11 @@
       "publishedAt": "2026-11-30T21:00:40+00:00"
     },
     {
-      "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
-      "summary": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at last year's annual general meeting were \"twisted\".",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T20:06:34+00:00"
-    },
-    {
-      "title": "A World Cup walkover? Five big questions before England’s playoff against Ukraine",
-      "summary": "The Lionesses are firm favourites but Sarina Wiegman has much to ponder as injuries have opened the door for less experienced players Without wanting to be disrespectful to Ukraine, how have we ended up in a position where the 2023 World Cup runners-up and reigning European champions are playing such a mismatched tie to determine their 2027 World Cup fate? I",
-      "url": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-30T19:20:01+00:00"
-    },
-    {
-      "title": "BBC Women's Football Weekly",
-      "summary": "Ben Haines, Fran Kirby, Lisa Evans & Nia Jones preview a big week of World Cup play-offs!",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pqplqd?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T19:14:00+00:00"
-    },
-    {
-      "title": "Millwall release Baker-Boaitey after social media posts",
-      "summary": "Millwall terminate the contract of forward Benicio Baker-Boaitey after social media posts critical of senior figures at the club.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnp3nxlpeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T19:00:59+00:00"
-    },
-    {
-      "title": "VAR-style manager challenges set for EFL Trophy trial",
-      "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T18:59:27+00:00"
-    },
-    {
       "title": "The making of Yassir Zabiri: how Racing Santander found La Liga’s latest sensation",
       "summary": "A chance conversation on a flight to Uruguay, a three-minute video and a loan move to northern Spain has transformed the career of the striker Lounging in his chair and chewing gum like this was no big deal, carton of milk to his right, bottle of Coca-Cola to his left, Yassir Zabiri was asked how many goals he was going to get this season. It was summer in S",
       "url": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
       "source": "The Guardian",
       "publishedAt": "2026-11-30T18:31:18+00:00"
-    },
-    {
-      "title": "Tactics, January spending and financial fears as Man Utd face relegation fight",
-      "summary": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T18:28:53+00:00"
-    },
-    {
-      "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
-      "summary": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T18:08:40+00:00"
-    },
-    {
-      "title": "How to follow Women's World Cup play-off qualifiers on BBC",
-      "summary": "Our Ask Me Anything team tell you how to follow the Women's World Cup play-off qualifiers on the BBC.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T17:54:33+00:00"
-    },
-    {
-      "title": "Returning Grainger aims to prolong Wales' World Cup wait",
-      "summary": "Gemma Grainger came agonisingly close to taking Wales to their first Women's World Cup but now wants to end their hopes as Norway boss.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T16:42:14+00:00"
     },
     {
       "title": "Why Chelsea are backing Alonso despite another difficult run",
@@ -108,39 +318,11 @@
       "publishedAt": "2026-11-30T16:33:34+00:00"
     },
     {
-      "title": "Nice are enjoying a revival, but fans are still staying away",
-      "summary": "Six wins in the past eight league matches has left the president frustrated that fans only show up for big games By Get French Football News Nice’s 4-1 win against Troyes on Saturday was their sixth in eight league games, matching the number of wins achieved in their previous 36 matches. After last season’s horror show , there are green shoots of revival, bu",
-      "url": "https://www.theguardian.com/football/2026/nov/30/ligue-1-nice-revival-season-fans-big-games",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-30T15:41:20+00:00"
-    },
-    {
       "title": "Arsenal, Manchester City and the absurd pursuit of referee conspiracies",
       "summary": "VAR creates an unrealistic expectation of perfection, but it’s also clear there’s a need for better decision-making Sign up for our free newsletter here Refereeing discourse is the most tedious form of soccer discourse. It’s the last refuge of the desperate manager or fan: in this game of a million incidents, this one 50-50 call that went against us explains",
       "url": "https://www.theguardian.com/football/2026/nov/30/manchester-city-arsenal-premier-league-refereeing",
       "source": "The Guardian",
       "publishedAt": "2026-11-30T15:30:07+00:00"
-    },
-    {
-      "title": "Mauricio Pochettino warns Manchester United must halt ‘snowball’ of bad form",
-      "summary": "‘We need to improve in all areas,’ says head coach Two defenders and maybe a forward sought in January Mauricio Pochettino has called on Manchester United’s players to stop the “snowball” effect of their poor form and provide a platform to build on. The head coach is expecting to make signings in January, but admitted even bringing in the world’s best player",
-      "url": "https://www.theguardian.com/football/2026/nov/30/mauricio-pochettino-manchester-united-snowball-bad-form-january-signings",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-30T15:00:02+00:00"
-    },
-    {
-      "title": "Attempted murder investigation into Marseille violence",
-      "summary": "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T14:48:06+00:00"
-    },
-    {
-      "title": "Arsenal 2-2 Manchester City: a breathless and controversial cracker | Football Weekly – video",
-      "summary": "Max Rushden is joined by Barry Glendenning , Jonathan Wilson and Dan Bardell as Arsenal and Manchester City play out a 2-2 draw that ended with a controversial late decision Continue reading...",
-      "url": "https://www.theguardian.com/football/video/2026/nov/30/arsenal-2-2-manchester-city-a-breathless-and-controversial-cracker-football-weekly-video",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-30T13:56:57+00:00"
     },
     {
       "title": "Sutton's predictions v Radio 1 DJ Jack Saunders",
@@ -150,60 +332,11 @@
       "publishedAt": "2026-11-30T13:47:22+00:00"
     },
     {
-      "title": "West Ham's Bowen might face lengthy injury lay-off",
-      "summary": "West Ham captain Jarrod Bowen will have further scans on the injury sustained against Stoke, amid fears of an extended absence.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmp3vxq7y4yqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T13:35:18+00:00"
-    },
-    {
       "title": "Hamburg ‘zombie’ Mario Vuskovic finally returns from doping ban to deny Bayern",
       "summary": "Croatian defender spent four years out after testing positive for EPO and said the Bayern game was biggest of his life As the final whistle went an overwhelming wave of tiredness, relief and happiness washed over Mario Vuskovic. That might be considered normal when securing a goalless draw against Bayern Munich, but this was something else. “When the referee",
       "url": "https://www.theguardian.com/football/2026/nov/30/bundesliga-hamburg-mario-vuskovic-doping-ban-return-bayern-munich",
       "source": "The Guardian",
       "publishedAt": "2026-11-30T13:25:23+00:00"
-    },
-    {
-      "title": "Football Daily | Saints, sinners and a right old Spygate brouhaha against Boro",
-      "summary": "Sign up now! Sign up now! Sign up now? Sign up now! In the modern game it is essential for clubs to have a strong, marketable brand. Often this is thanks to overcomplicated consultants who want to redesign the badge for a six-figure fee and write kit launch nonsense that suggests the new puce away strip honours the local tradition of cheesemongers and puppet",
-      "url": "https://www.theguardian.com/football/2026/nov/30/football-daily-email-southampton-middlesbrough",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-30T13:24:54+00:00"
-    },
-    {
-      "title": "Inter Miami failed to build effectively around Messi. Now their 2026 is over",
-      "summary": "The defending champs’ ouster was the highlight of a wild weekend of action in the MLS playoffs Recounting all of the errors that brought mighty Inter Miami’s MLS Cup title defense to a swift end would be quite a task. So let’s focus on what they did right, before Columbus’s 1-0 win on Friday ended their season. For starters, they still employed Lionel Messi.",
-      "url": "https://www.theguardian.com/football/2026/nov/30/inter-miami-lionel-messi-mls-playoffs-recap",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-30T13:00:54+00:00"
-    },
-    {
-      "title": "Meet the former shoe salesman who is inspiring Serie A’s surprise package",
-      "summary": "Massimiliano Alvini used to plan sales trips so he could watch Italy’s best coaches and now his free-scoring Frosinone side are a revelation All eyes have been on Rome in Serie A this season . With a third of the campaign behind us, the top two teams in the standings hail from Italy’s capital. Neither has lost yet. Gennaro Gattuso’s Lazio, arguably the most ",
-      "url": "https://www.theguardian.com/football/2026/nov/30/frosinone-massimiliano-alvini-serie-a",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-30T12:56:48+00:00"
-    },
-    {
-      "title": "Morocco and Senegal face off again at African football awards",
-      "summary": "Morocco and Senegal dominate the men's categories at the 2026 Confederation of African Football awards, which will be held in Lagos on Wednesday.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6808d2krmelo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T12:40:53+00:00"
-    },
-    {
-      "title": "Police charge Hearts fan over alleged hate crime at Celtic match",
-      "summary": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
-      "url": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T09:57:40+00:00"
-    },
-    {
-      "title": "Brazil legend Neymar passes 500 career goals",
-      "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T08:07:46+00:00"
     },
     {
       "title": "Premier League: 10 talking points from the weekend’s action",
@@ -213,144 +346,11 @@
       "publishedAt": "2026-11-30T08:00:33+00:00"
     },
     {
-      "title": "In-form McBurnie leading 'surprise package' Hull's rise",
-      "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T07:37:15+00:00"
-    },
-    {
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmp3vep47pk0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T06:13:33+00:00"
-    },
-    {
-      "title": "Did 'brilliant' Maddison mean to score direct from corner?",
-      "summary": "Match of the Day's Shay Given analyses James Maddison's performance for Tottenham in their 2-0 win against Sunderland, as the midfielder found the net twice, including a magnificent strike directly from a corner.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9zr51lmpj88o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T00:21:19+00:00"
-    },
-    {
-      "title": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
-      "summary": "Match of the Day's Shay Given believes that Arsenal's second goal should not have stood, as he says Gabriel fouled Man City goalkeeper Gianluigi Donnarumma in an incident that was checked by VAR.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-30T00:05:05+00:00"
-    },
-    {
       "title": "'Clear as day!' - pundits baffled by Gyokeres handball call",
       "summary": "Match of the Day's Gabby Logan, Conor Coady and Shay Given question the decision not to award a penalty for handball by Viktor Gyokeres in Arsenal's draw with Man City.",
       "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnjw29lw8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-11-30T00:05:03+00:00"
-    },
-    {
-      "title": "Gyökeres hands us the perfect finale to a Premier League age of rage classic | Barney Ronay",
-      "summary": "Humdinger between Arsenal and Manchester City was the ideal game for now, with everything happening but nothing changing Was this a great game of football? By the end of a gripping, fine-margins, occasionally very funny afternoon at the Emirates, it definitely felt like a great something or other. But what exactly? Entertainmo-ball? Real‑time herd-rage creat",
-      "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-29T21:50:01+00:00"
-    },
-    {
-      "title": "Watch highlights as Hearts beat Celtic in Scottish Premiership",
-      "summary": "Watch highlights as Heart of Midlothian defeat Celtic 3-1 to move into third place in the Scottish Premiership, with the visitors left trailing leaders Rangers by two points.",
-      "url": "https://www.bbc.co.uk/sport/videos/cmrlg2n5egpxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-29T21:20:47+00:00"
-    },
-    {
-      "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
-      "summary": "Manchester City will make an official complaint about a number of key decisions in their draw at Arsenal. Were they right?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-29T20:44:18+00:00"
-    },
-    {
-      "title": "Raphinha scores hat-trick in five-star Barcelona win",
-      "summary": "Raphinha stars for Barcelona as they thrash Deportivo in their La Liga clash, leaving Hansi Flick's side five points clear at the top of the table following Real Madrid's loss to Alaves.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-29T20:12:13+00:00"
-    },
-    {
-      "title": "Everton hold Liverpool in entertaining Merseyside derby",
-      "summary": "Everton fight back after Dominik Szoboszlai gives Liverpool an early lead, putting on an impressive display at the Hill Dickinson Stadium to claim a well-earned point in another Merseyside derby spectacle.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-29T20:00:29+00:00"
-    },
-    {
-      "title": "Arsenal and Man City play out controversy-filled draw",
-      "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-29T20:00:10+00:00"
-    },
-    {
-      "title": "Maddison stars in Spurs victory over 10-man Sunderland",
-      "summary": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a struggling Sunderland were down to10 men for much of the game following Thomas Meunier's straight red card.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-29T20:00:07+00:00"
-    },
-    {
-      "title": "Hull hold off late Palace push for back-to-back wins",
-      "summary": "Hull City survive a late scare from Crystal Palace to earn back-to-back league wins and spoil Thomas Frank's first home league game in charge.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-29T20:00:02+00:00"
-    },
-    {
-      "title": "Newcastle earn needed win against high-flying Brighton",
-      "summary": "Newcastle earn their first victory in four games in a resolute performance against Brighton, inflicting the Seagulls' first home defeat of the season and their second league loss in a row.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-11-29T19:59:57+00:00"
-    },
-    {
-      "title": "Newcastle hold on after Barnes’s early penalty and bring Brighton back down to earth",
-      "summary": "Another defeat for Brighton. Their dream sequence is grinding to a halt. A resetting of targets is in order, fantasies of a title challenge slipping from reality. Champions League football next season remains very much on, though losing their last game before December, a calendar month where Fabian Hürzeler is yet to enjoy victory, was untimely. Had Sergej J",
-      "url": "https://www.theguardian.com/football/2026/nov/29/brighton-newcastle-premier-league-match-report",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-29T16:25:20+00:00"
-    },
-    {
-      "title": "Maddison scores direct from a corner as Tottenham win at 10-man Sunderland",
-      "summary": "Once again, this fixture proved synonymous with suffering and sadness. The only difference was that, this time, Tottenham were the team inflicting the wounds. Almost eight months on from Roberto De Zerbi’s first game in charge of a then relegation-threatened Spurs, which ended in a debilitating 1-0 defeat here that left players in the away dressing room clos",
-      "url": "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-29T16:23:49+00:00"
-    },
-    {
-      "title": "McBurnie on target again for Hull to give Crystal Palace and Frank sinking feeling",
-      "summary": "A match that began in autumn sunshine ended in wintry darkness and you don’t need the mind of a poet to see a message for Crystal Palace there. After conceding three goals to a promoted side for the third time this season, Palace remain rooted to the bottom of the table and Thomas Frank’s honeymoon as manager is definitively over. The Dane was already castin",
-      "url": "https://www.theguardian.com/football/2026/nov/29/crystal-palace-hull-premier-league-match-report",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-29T16:17:49+00:00"
-    },
-    {
-      "title": "Brilliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
-      "summary": "Marco Rose knows his Bournemouth side will get “no trophy” for being Europe’s most in-form side after they extended their winning run to 11 in all competitions with victory at Fulham. That, combined with Real Madrid’s defeat by Alavés on Saturday, ending their own 10-match winning streak, means that no team in Europe’s top five leagues now has a longer unbro",
-      "url": "https://www.theguardian.com/football/2026/nov/29/fulham-bournemouth-premier-league-match-report",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-29T16:17:21+00:00"
-    },
-    {
-      "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
-      "summary": "Liverpool head coach says draw ‘not a good point for us’ David Moyes pleased with ‘a committed performance’ Andoni Iraola lamented a lack of “cleanness and sharpness” from Liverpool as their impressive recent run came to a halt in the 249th Merseyside derby at Everton. Dominik Szoboszlai appeared to have set Liverpool on course for a fourth successive win in",
-      "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-29T15:54:34+00:00"
-    },
-    {
-      "title": "Ramsey and Wilshere reunite to see Luton and Oxford deliver breathless draw",
-      "summary": "Former teammates turned rival managers are making their mark, but a striker older than both sealed point Jack Wilshere and Aaron Ramsey were keen to divert the attention away from themselves in the buildup to Saturday’s clash between two of the form sides in League One. At the full-time whistle after a breathless 2-2 draw between Luton and Oxford, with multi",
-      "url": "https://www.theguardian.com/football/2026/nov/29/jack-wilshere-aaron-ramsey-luton-oxford-league-one",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-29T07:55:03+00:00"
     }
   ]
 }
