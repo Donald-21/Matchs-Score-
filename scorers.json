@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:55:43.940341+00:00",
+  "generatedAt": "2026-12-03T02:36:24.133046+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -32,8 +32,8 @@
             "venue": "Etihad Stadium",
             "lastUpdated": "2022-02-10T19:48:37Z"
           },
-          "playedMatches": 12,
-          "goals": 10,
+          "playedMatches": 13,
+          "goals": 11,
           "assists": null,
           "penalties": null
         },
@@ -63,7 +63,7 @@
             "venue": "Anfield",
             "lastUpdated": "2022-02-10T19:30:22Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 7,
           "assists": null,
           "penalties": null
@@ -94,9 +94,9 @@
             "venue": "Goodison Park",
             "lastUpdated": "2022-02-10T19:47:42Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 6,
-          "assists": 1,
+          "assists": 2,
           "penalties": null
         },
         {
@@ -125,10 +125,41 @@
             "venue": "Vitality Stadium",
             "lastUpdated": "2024-08-29T08:54:34Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 6,
           "assists": 1,
           "penalties": null
+        },
+        {
+          "player": {
+            "id": 8076,
+            "name": "Harvey Barnes",
+            "firstName": "Harvey",
+            "lastName": "Barnes",
+            "dateOfBirth": "1997-12-09",
+            "nationality": "England",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-15T09:25:44Z"
+          },
+          "team": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "shortName": "Newcastle",
+            "tla": "NEW",
+            "crest": "https://crests.football-data.org/67.png",
+            "address": "Sports Direct Arena Newcastle upon Tyne NE1 4ST",
+            "website": "http://www.nufc.co.uk",
+            "founded": 1881,
+            "clubColors": "Black / White",
+            "venue": "St. James' Park",
+            "lastUpdated": "2022-09-28T18:51:07Z"
+          },
+          "playedMatches": 13,
+          "goals": 6,
+          "assists": 2,
+          "penalties": 1
         },
         {
           "player": {
@@ -156,7 +187,7 @@
             "venue": "Villa Park",
             "lastUpdated": "2022-04-03T16:22:14Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 6,
           "assists": 1,
           "penalties": null
@@ -187,10 +218,41 @@
             "venue": "Vitality Stadium",
             "lastUpdated": "2024-08-29T08:54:34Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 6,
           "assists": 5,
           "penalties": null
+        },
+        {
+          "player": {
+            "id": 4359,
+            "name": "Oliver McBurnie",
+            "firstName": "Oliver",
+            "lastName": "McBurnie",
+            "dateOfBirth": "1996-06-04",
+            "nationality": "Scotland",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-15T09:25:44Z"
+          },
+          "team": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "shortName": "Hull City",
+            "tla": "HUL",
+            "crest": "https://crests.football-data.org/322.png",
+            "address": "Walton Street Hull HU3 6HU",
+            "website": "http://www.hullcitytigers.com",
+            "founded": 1904,
+            "clubColors": "Orange / Black",
+            "venue": "Kingston Communications Stadium",
+            "lastUpdated": "2022-02-22T14:19:00Z"
+          },
+          "playedMatches": 13,
+          "goals": 6,
+          "assists": 3,
+          "penalties": 2
         },
         {
           "player": {
@@ -249,7 +311,7 @@
             "venue": "Stamford Bridge",
             "lastUpdated": "2022-02-10T19:24:40Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 5,
           "assists": 2,
           "penalties": null
@@ -280,7 +342,7 @@
             "venue": "Etihad Stadium",
             "lastUpdated": "2022-02-10T19:48:37Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 5,
           "assists": 2,
           "penalties": null
@@ -311,40 +373,9 @@
             "venue": "Elland Road",
             "lastUpdated": "2022-02-10T19:27:14Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 5,
           "assists": 2,
-          "penalties": 1
-        },
-        {
-          "player": {
-            "id": 4359,
-            "name": "Oliver McBurnie",
-            "firstName": "Oliver",
-            "lastName": "McBurnie",
-            "dateOfBirth": "1996-06-04",
-            "nationality": "Scotland",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:25:44Z"
-          },
-          "team": {
-            "id": 322,
-            "name": "Hull City AFC",
-            "shortName": "Hull City",
-            "tla": "HUL",
-            "crest": "https://crests.football-data.org/322.png",
-            "address": "Walton Street Hull HU3 6HU",
-            "website": "http://www.hullcitytigers.com",
-            "founded": 1904,
-            "clubColors": "Orange / Black",
-            "venue": "Kingston Communications Stadium",
-            "lastUpdated": "2022-02-22T14:19:00Z"
-          },
-          "playedMatches": 12,
-          "goals": 5,
-          "assists": 3,
           "penalties": 1
         },
         {
@@ -373,7 +404,7 @@
             "venue": "Emirates Stadium",
             "lastUpdated": "2022-02-10T19:48:56Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 4,
           "assists": 1,
           "penalties": null
@@ -404,7 +435,7 @@
             "venue": "Griffin Park",
             "lastUpdated": "2022-04-03T16:24:00Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 4,
           "assists": 1,
           "penalties": null
@@ -435,7 +466,7 @@
             "venue": "The American Express Community Stadium",
             "lastUpdated": "2024-07-29T17:18:23Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 4,
           "assists": 4,
           "penalties": 2
@@ -466,7 +497,7 @@
             "venue": "Griffin Park",
             "lastUpdated": "2022-04-03T16:24:00Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 4,
           "assists": null,
           "penalties": null
@@ -497,7 +528,7 @@
             "venue": "Old Trafford",
             "lastUpdated": "2022-02-10T19:27:46Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 4,
           "assists": 2,
           "penalties": 2
@@ -528,41 +559,10 @@
             "venue": "Old Trafford",
             "lastUpdated": "2022-02-10T19:27:46Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 4,
-          "assists": null,
+          "assists": 1,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 8076,
-            "name": "Harvey Barnes",
-            "firstName": "Harvey",
-            "lastName": "Barnes",
-            "dateOfBirth": "1997-12-09",
-            "nationality": "England",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:25:44Z"
-          },
-          "team": {
-            "id": 67,
-            "name": "Newcastle United FC",
-            "shortName": "Newcastle",
-            "tla": "NEW",
-            "crest": "https://crests.football-data.org/67.png",
-            "address": "Sports Direct Arena Newcastle upon Tyne NE1 4ST",
-            "website": "http://www.nufc.co.uk",
-            "founded": 1881,
-            "clubColors": "Black / White",
-            "venue": "St. James' Park",
-            "lastUpdated": "2022-09-28T18:51:07Z"
-          },
-          "playedMatches": 12,
-          "goals": 4,
-          "assists": 2,
-          "penalties": 1
         },
         {
           "player": {
@@ -590,7 +590,7 @@
             "venue": "Elland Road",
             "lastUpdated": "2022-02-10T19:27:14Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 4,
           "assists": null,
           "penalties": null
@@ -2536,10 +2536,10 @@
             "venue": "Camp Nou",
             "lastUpdated": "2024-07-29T17:09:22Z"
           },
-          "playedMatches": 13,
-          "goals": 18,
+          "playedMatches": 14,
+          "goals": 19,
           "assists": 2,
-          "penalties": 3
+          "penalties": 4
         },
         {
           "player": {
@@ -2567,7 +2567,7 @@
             "venue": "Estadio Santiago Bernabéu",
             "lastUpdated": "2022-02-19T08:59:31Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 14,
           "assists": 3,
           "penalties": 3
@@ -2629,8 +2629,8 @@
             "venue": "Camp Nou",
             "lastUpdated": "2024-07-29T17:09:22Z"
           },
-          "playedMatches": 14,
-          "goals": 11,
+          "playedMatches": 15,
+          "goals": 12,
           "assists": 11,
           "penalties": 1
         },
@@ -2846,7 +2846,7 @@
             "venue": "Estadio Wanda Metropolitano",
             "lastUpdated": "2026-07-04T11:58:34Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 6,
           "assists": 4,
           "penalties": null
@@ -2939,7 +2939,7 @@
             "venue": "Estadio Wanda Metropolitano",
             "lastUpdated": "2026-07-04T11:58:34Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 6,
           "assists": 2,
           "penalties": 4
@@ -3032,7 +3032,7 @@
             "venue": "Estadio Municipal de Anoeta",
             "lastUpdated": "2024-07-29T17:10:27Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 5,
           "assists": null,
           "penalties": null
@@ -5071,41 +5071,10 @@
             "venue": "Estadio Jornalista Mário Filho",
             "lastUpdated": "2022-04-06T13:13:43Z"
           },
-          "playedMatches": 37,
+          "playedMatches": 38,
           "goals": 21,
           "assists": 7,
           "penalties": 1
-        },
-        {
-          "player": {
-            "id": 1327,
-            "name": "Gabriel Barbosa",
-            "firstName": "",
-            "lastName": "Gabriel Barbosa",
-            "dateOfBirth": "1996-08-30",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-07-30T23:15:48Z"
-          },
-          "team": {
-            "id": 6685,
-            "name": "Santos FC",
-            "shortName": "Santos",
-            "tla": "SAN",
-            "crest": "https://crests.football-data.org/6685.png",
-            "address": "Rua Princesa Isabel S/N, Vila Belmiro Santos, SP 11075-501",
-            "website": "http://santosfc.com.br",
-            "founded": 1912,
-            "clubColors": "Black / White",
-            "venue": "Estádio Urbano Caldeira",
-            "lastUpdated": "2023-02-18T08:43:18Z"
-          },
-          "playedMatches": 30,
-          "goals": 16,
-          "assists": 4,
-          "penalties": 2
         },
         {
           "player": {
@@ -5133,10 +5102,41 @@
             "venue": "Estádio Governador Magalhães Pinto",
             "lastUpdated": "2022-04-10T11:03:46Z"
           },
-          "playedMatches": 30,
-          "goals": 15,
-          "assists": 2,
+          "playedMatches": 31,
+          "goals": 16,
+          "assists": 3,
           "penalties": 4
+        },
+        {
+          "player": {
+            "id": 1327,
+            "name": "Gabriel Barbosa",
+            "firstName": "",
+            "lastName": "Gabriel Barbosa",
+            "dateOfBirth": "1996-08-30",
+            "nationality": "Brazil",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2023-07-30T23:15:48Z"
+          },
+          "team": {
+            "id": 6685,
+            "name": "Santos FC",
+            "shortName": "Santos",
+            "tla": "SAN",
+            "crest": "https://crests.football-data.org/6685.png",
+            "address": "Rua Princesa Isabel S/N, Vila Belmiro Santos, SP 11075-501",
+            "website": "http://santosfc.com.br",
+            "founded": 1912,
+            "clubColors": "Black / White",
+            "venue": "Estádio Urbano Caldeira",
+            "lastUpdated": "2023-02-18T08:43:18Z"
+          },
+          "playedMatches": 31,
+          "goals": 16,
+          "assists": 5,
+          "penalties": 2
         },
         {
           "player": {
@@ -5164,7 +5164,7 @@
             "venue": "Estadio Jornalista Mário Filho",
             "lastUpdated": "2022-04-06T13:13:43Z"
           },
-          "playedMatches": 36,
+          "playedMatches": 37,
           "goals": 14,
           "assists": 9,
           "penalties": null
@@ -5226,7 +5226,7 @@
             "venue": "Estádio Manoel Barradas",
             "lastUpdated": "2023-02-18T08:33:29Z"
           },
-          "playedMatches": 28,
+          "playedMatches": 29,
           "goals": 12,
           "assists": 3,
           "penalties": null
@@ -5257,7 +5257,7 @@
             "venue": "Arena do Grêmio",
             "lastUpdated": "2023-02-18T08:42:52Z"
           },
-          "playedMatches": 35,
+          "playedMatches": 36,
           "goals": 11,
           "assists": 2,
           "penalties": 2
@@ -5288,7 +5288,7 @@
             "venue": "Estádio Governador Magalhães Pinto",
             "lastUpdated": "2022-04-10T11:03:46Z"
           },
-          "playedMatches": 33,
+          "playedMatches": 34,
           "goals": 11,
           "assists": 7,
           "penalties": null
@@ -5319,7 +5319,7 @@
             "venue": "Estádio Governador Roberto Santos",
             "lastUpdated": "2024-10-28T10:09:10Z"
           },
-          "playedMatches": 34,
+          "playedMatches": 35,
           "goals": 11,
           "assists": 2,
           "penalties": 5
@@ -5381,7 +5381,7 @@
             "venue": "Estádio Nilton Santos",
             "lastUpdated": "2023-02-18T08:43:47Z"
           },
-          "playedMatches": 26,
+          "playedMatches": 27,
           "goals": 10,
           "assists": 2,
           "penalties": null
@@ -5412,10 +5412,41 @@
             "venue": "Allianz Parque",
             "lastUpdated": "2022-04-06T13:14:55Z"
           },
-          "playedMatches": 32,
+          "playedMatches": 33,
           "goals": 10,
           "assists": 1,
           "penalties": 1
+        },
+        {
+          "player": {
+            "id": 169022,
+            "name": "Breno Lopes",
+            "firstName": "",
+            "lastName": "Breno Lopes",
+            "dateOfBirth": "1996-01-24",
+            "nationality": "Brazil",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2023-07-30T23:15:44Z"
+          },
+          "team": {
+            "id": 4241,
+            "name": "Coritiba FBC",
+            "shortName": "Coritiba",
+            "tla": "COR",
+            "crest": "https://crests.football-data.org/4241.png",
+            "address": "Rua Ubaldino do Amaral 37, Alto da Glória Curitiba, PR 80060-195",
+            "website": "http://www.coritiba.com.br",
+            "founded": 1909,
+            "clubColors": "Green / White",
+            "venue": "Estádio Major Antônio Couto Pereira",
+            "lastUpdated": "2023-02-18T08:43:33Z"
+          },
+          "playedMatches": 34,
+          "goals": 10,
+          "assists": 2,
+          "penalties": null
         },
         {
           "player": {
@@ -5443,7 +5474,7 @@
             "venue": "Estádio Urbano Caldeira",
             "lastUpdated": "2023-02-18T08:43:18Z"
           },
-          "playedMatches": 18,
+          "playedMatches": 19,
           "goals": 10,
           "assists": 4,
           "penalties": 5
@@ -5512,37 +5543,6 @@
         },
         {
           "player": {
-            "id": 169022,
-            "name": "Breno Lopes",
-            "firstName": "",
-            "lastName": "Breno Lopes",
-            "dateOfBirth": "1996-01-24",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-07-30T23:15:44Z"
-          },
-          "team": {
-            "id": 4241,
-            "name": "Coritiba FBC",
-            "shortName": "Coritiba",
-            "tla": "COR",
-            "crest": "https://crests.football-data.org/4241.png",
-            "address": "Rua Ubaldino do Amaral 37, Alto da Glória Curitiba, PR 80060-195",
-            "website": "http://www.coritiba.com.br",
-            "founded": 1909,
-            "clubColors": "Green / White",
-            "venue": "Estádio Major Antônio Couto Pereira",
-            "lastUpdated": "2023-02-18T08:43:33Z"
-          },
-          "playedMatches": 33,
-          "goals": 9,
-          "assists": 2,
-          "penalties": null
-        },
-        {
-          "player": {
             "id": 16154,
             "name": "Pedro Rocha",
             "firstName": "",
@@ -5567,9 +5567,40 @@
             "venue": "Estádio Major Antônio Couto Pereira",
             "lastUpdated": "2023-02-18T08:43:33Z"
           },
-          "playedMatches": 36,
+          "playedMatches": 37,
           "goals": 9,
           "assists": 1,
+          "penalties": null
+        },
+        {
+          "player": {
+            "id": 192626,
+            "name": "Kaio César",
+            "firstName": "",
+            "lastName": "Kaio Andrade",
+            "dateOfBirth": "2004-02-15",
+            "nationality": "Brazil",
+            "section": "Right Winger",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2024-11-01T22:50:30Z"
+          },
+          "team": {
+            "id": 1779,
+            "name": "SC Corinthians Paulista",
+            "shortName": "Corinthians",
+            "tla": "COR",
+            "crest": "https://crests.football-data.org/1779.png",
+            "address": "Rua São Jorge 777, Tatuapé São Paulo, SP 03087-000",
+            "website": "http://www.corinthians.com.br",
+            "founded": 1910,
+            "clubColors": "Black / White",
+            "venue": "Neo Química Arena",
+            "lastUpdated": "2024-07-29T17:24:47Z"
+          },
+          "playedMatches": 27,
+          "goals": 9,
+          "assists": 3,
           "penalties": null
         },
         {
@@ -5598,41 +5629,10 @@
             "venue": "Estádio José Maria de Campos Maia",
             "lastUpdated": "2023-07-31T08:47:23Z"
           },
-          "playedMatches": 29,
+          "playedMatches": 30,
           "goals": 8,
           "assists": null,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 29012,
-            "name": "Jorge Carrascal",
-            "firstName": "Jorge",
-            "lastName": "Carrascal",
-            "dateOfBirth": "1998-05-25",
-            "nationality": "Colombia",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2024-06-06T15:58:18Z"
-          },
-          "team": {
-            "id": 1783,
-            "name": "CR Flamengo",
-            "shortName": "Flamengo",
-            "tla": "FLA",
-            "crest": "https://crests.football-data.org/1783.png",
-            "address": "null Rio de Janeiro, RJ null",
-            "website": "https://www.flamengo.com.br/pagina-inicial-basquete",
-            "founded": 1919,
-            "clubColors": "Red / Black / White",
-            "venue": "Estadio Jornalista Mário Filho",
-            "lastUpdated": "2022-04-06T13:13:43Z"
-          },
-          "playedMatches": 30,
-          "goals": 8,
-          "assists": 9,
-          "penalties": 1
         }
       ]
     },
