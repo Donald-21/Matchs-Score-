@@ -1,16 +1,233 @@
 {
-  "generatedAt": "2026-12-03T02:36:25.539927+00:00",
+  "generatedAt": "2026-12-04T04:33:27.946132+00:00",
   "source": "BBC Sport, The Guardian, ESPN",
   "articles": [
     {
-      "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
-      "summary": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "publishedAt": "2026-12-03T00:36:57+00:00"
+      "publishedAt": "2026-12-04T00:04:54+00:00"
     },
     {
-      "title": "Five days, 12 games, 48 goals - what can we learn from Premiership chaos?",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "Alonso should unleash Estêvão, Bamford reveals ‘toxic’ Leeds lockout and will Everton’s wide men create a goal? Xabi Alonso was saved by a player who has struggled to earn his trust this season. It has not been easy for Estêvão Willian since Alonso arrived at Stamford Bridge, the 19-year-old has often watched from the bench, but he is pushing for a start aga",
+      "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-10-things-to-look-out-for-this-weekend",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-04T00:01:29+00:00"
+    },
+    {
+      "title": "MLS announces new season format: Our view on single-table, divisions and playoffs",
+      "summary": "The new regular season will see a somewhat balanced schedule take hold across the league, but with some strange wrinkles Major League Soccer’s regular season has (yet another) new format. Starting with the 2027-28 season, the league’s 30 teams will ditch the Eastern and Western conferences and compete in a single table, with teams playing home-and-home again",
+      "url": "https://www.theguardian.com/football/2026/dec/03/mls-format-playoffs-regular-season-divisions-roundtable",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-03T22:54:17+00:00"
+    },
+    {
+      "title": "Who is talking rubbish? Sutton's predictions v Count Binface",
+      "summary": "BBC Sport football expert Chris Sutton takes on intergalactic space warrior Count Binface, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T22:53:08+00:00"
+    },
+    {
+      "title": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
+      "summary": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he really needed was in the stands.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T22:46:44+00:00"
+    },
+    {
+      "title": "Bergvall rescues a point for Spurs against Fulham",
+      "summary": "In-form striker Rodrigo Muniz gives Fulham the lead in the first half, before three changes at the break by Roberto De Zerbi inspire Spurs to fight back for a draw through Lukas Bergvall's deflected effort.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T22:34:40+00:00"
+    },
+    {
+      "title": "Liverpool opener included mistake, Pro Ref tells Sunderland",
+      "summary": "Sunderland say Pro Ref has admitted there was a \"mistake\" in the build-up to Liverpool's opening goal in the Black Cats' 2-1 defeat at Anfield.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T22:13:20+00:00"
+    },
+    {
+      "title": "Euro Leagues",
+      "summary": "Could Bayern lose the Bundesliga title this season, and who are the 'French Wrexham'?",
+      "url": "https://www.bbc.co.uk/sounds/play/p0prct0v?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T22:07:00+00:00"
+    },
+    {
+      "title": "Bergvall’s slice of luck salvages point for Tottenham against wasteful Fulham",
+      "summary": "Tottenham’s level remains difficult to judge. They are showing more fight under Roberto de Zerbi and the European places are within reach. On the other hand Spurs are not flowing in attack, are yet to find their strongest starting XI and were unable to build momentum against Fulham, who should have left N17 with a rare win after playing the sharper football ",
+      "url": "https://www.theguardian.com/football/2026/dec/03/tottenham-fulham-premier-league-match-report",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-03T22:00:21+00:00"
+    },
+    {
+      "title": "Endrick asks to leave Real Madrid - Friday's gossip",
+      "summary": "Endrick asks to leave Real Madrid amid interest from AC Milan, Manchester United expect at least three departures in January and Chelsea are set to offer Alex Scott a long-term contract.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwj3kvxxp4k7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T21:46:13+00:00"
+    },
+    {
+      "title": "Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed",
+      "summary": "No apology to City in relation to their five complaints Forest unhappy; Sunderland ‘sad’ over Pro Ref decisions Pro Ref has told Manchester City the video assistant referee decision not to&nbsp;recommend an on-field review after a potential handball offence by Arsenal’s Viktor Gyökeres on ­Sunday&nbsp;was wrong. The body that oversees elite ­refereeing in En",
+      "url": "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-03T21:44:09+00:00"
+    },
+    {
+      "title": "Senior Fifa executive raised concerns about Gianni Infantino tax arrangement",
+      "summary": "‘Uncomfortable’ with Fifa paying president’s $4m US bill Email reveals disquiet of Fifa’s then No 3, Kevin Lamour Fifa’s third-in-command expressed serious concerns about Gianni Infantino’s tax arrangements before last summer’s World Cup, saying a proposal that the governing body pay the president’s $4m (£3.1m) US bill in full made him feel “uncomfortable” a",
+      "url": "https://www.theguardian.com/football/2026/dec/03/senior-fifa-executive-concerns-gianni-infantino-tax-arrangement",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-03T21:07:48+00:00"
+    },
+    {
+      "title": "The big boys are out of the MLS playoffs – and it’s all strangely comforting",
+      "summary": "To many of us who miss the league’s old, weird ways, the recent postseason shocks feel like a warm blanket Sign up for our free newsletter here A funny thing happens when you write about sports for a living: you’re sometimes paid to stay up late with co-workers, and the ensuing work-related group chat can devolve into something less professional and more per",
+      "url": "https://www.theguardian.com/football/2026/dec/03/the-big-boys-are-out-of-the-mls-playoffs-and-its-all-strangely-comforting",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-03T20:19:11+00:00"
+    },
+    {
+      "title": "A bad month for VAR - but has it actually got worse?",
+      "summary": "It has been a month of VAR controversy in the Premier League, topped by the Viktor Gyokeres saga. Is it getting worse?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyew1d45xjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T19:02:55+00:00"
+    },
+    {
+      "title": "‘Mauricio has a huge personality’: former players on excelling under Pochettino",
+      "summary": "Former charges at Espanyol and Spurs say Argentinian can succeed at Manchester United if the squad embrace his methods Mauricio Pochettino is doing what he can to mould Manchester United’s players in his image, a difficult mid-season process at a club mired in the relegation zone with its stars devoid of confidence. The 54-year-old has transformed teams in t",
+      "url": "https://www.theguardian.com/football/2026/dec/03/mauricio-pochettino-personality-former-players-manchester-united",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-03T17:00:20+00:00"
+    },
+    {
+      "title": "Football Daily | Jog on, bonito: Brazilian relegation battle grinds to a halt as giants felled",
+      "summary": "Sign up now! Sign up now! Sign up now? Sign up now! The Premier League served up a lively midweek programme, with Chelsea escaping to victory , Mikel Arteta getting vexed , and Manchester United experimenting with two offside traps against Newcastle . Bournemouth v Brighton also took place. It’s still early December, though, with an absurd amount of football",
+      "url": "https://www.theguardian.com/football/2026/dec/03/brazilian-relegation-battle-botafogo-gremio-internacional-football-daily-newsletter",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-03T16:43:46+00:00"
+    },
+    {
+      "title": "Cardiff boss sickened by racist abuse of Cabango",
+      "summary": "Cardiff City head coach Brian Barry-Murphy condemns racist abuse of Swansea City defender Ben Cabango following Sunday's south Wales derby.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T16:15:58+00:00"
+    },
+    {
+      "title": "New Swansea boss offers Williams coaching role",
+      "summary": "New Swansea City head coach Freyr Alexandersson has held talks with ex-interim boss Ashley Williams to join his staff.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crjeq1wqpy3zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T16:14:38+00:00"
+    },
+    {
+      "title": "From plastic pitch to PSG - Askou's transformational year",
+      "summary": "A year on from a stalemate at Falkirk, Toulouse boss Jens Berthel Askou faces PSG in Ligue 1. The Dane tells BBC Scotland about a transformational 12 months.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqy7rnmxn014o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T15:42:26+00:00"
+    },
+    {
+      "title": "Deadpool v Wolverine: Hugh Jackman nears Norwich stake before Wrexham clash",
+      "summary": "Ryan Reynolds’ Wrexham visit Carrow Road on Saturday Jackman on the verge of ownership stake with Canaries The last time Wolverine and Deadpool were seen together they were fighting the Time Ripper on Earth-10005. On Saturday they will be backing rivals in our part of the multiverse, when Norwich face Wrexham in the equally significant battle for a Champions",
+      "url": "https://www.theguardian.com/football/2026/dec/03/deadpool-v-wolverine-derby-hugh-jackman-nears-stake-norwich-wrexham-championship",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-03T14:43:43+00:00"
+    },
+    {
+      "title": "Lamine Yamal out for a month with hamstring injury",
+      "summary": "Barcelona forward Lamine Yamal is ruled out until at least the new year with a hamstring injury.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jg8dymdko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T14:27:23+00:00"
+    },
+    {
+      "title": "£65 for seven matches - Women's World Cup praised for not pricing out fans",
+      "summary": "With tickets working out at under £10 per game, Fifa's ticket pricing for next year's Women's World Cup in Brazil is receiving plaudits.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx29pk5nplvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T14:24:16+00:00"
+    },
+    {
+      "title": "Kilmarnock sack manager McCann - reaction, analysis & have your say",
+      "summary": "Kilmarnock sack manager Neil McCann after less than a year in charge with the club rooted to the bottom of the Scottish Premiership.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnwr38lkno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T14:12:17+00:00"
+    },
+    {
+      "title": "Robbie Savage can move on from Cambridge beating Posh but I’m still enjoying it | Max Rushden",
+      "summary": "Peterborough manager was presenting 606 the day after Cambridge’s first win at their arch-rivals in 32 years, which suits me just fine Until last weekend, Cambridge United hadn’t won at their arch-rivals Peterborough since 3 December 1994. A 2-0 win in the FA Cup. It’s so long ago I couldn’t remember being there until I watched a Look East report on YouTube ",
+      "url": "https://www.theguardian.com/football/2026/dec/03/robbie-savage-cambridge-peterborough",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-03T13:32:40+00:00"
+    },
+    {
+      "title": "How Genk goalkeepers became envy of Europe",
+      "summary": "Europe's top clubs all want to know how Genk have become so prolific in producing impressive young goalkeepers.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T13:16:31+00:00"
+    },
+    {
+      "title": "Players call for voting rights on Fifa Council",
+      "summary": "More than 40 current and former footballers call for a Players' Council to have permanent voting rights within the Fifa Council to allow the \"voices of players and fans\" to help shape the future of football.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgdn7d4le5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T12:40:59+00:00"
+    },
+    {
+      "title": "Pro Ref admits VAR error over Gyokeres handball",
+      "summary": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T11:08:51+00:00"
+    },
+    {
+      "title": "Fifpro calls for 14-day post-season ‘blackout’ rest period for all professional players",
+      "summary": "Union’s annual report highlights heavy workload Call for creation of players’ council for voice in Fifa Professional footballers should be guaranteed a 14-day “blackout” period at the end of every season, when they are neither working nor contactable by their employers, the international players’ union has said. Fifpro’s annual report on player workload is p",
+      "url": "https://www.theguardian.com/football/2026/dec/03/fifpro-annual-report-workload-blackout-professional-players",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-03T11:00:48+00:00"
+    },
+    {
+      "title": "What are the latest comeback wins in Premier League history?",
+      "summary": "Chelsea's dramatic win over Crystal Palace saw them produce one of the latest comebacks in Premier League history.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm2mylmn5m6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T10:38:12+00:00"
+    },
+    {
+      "title": "Clarke 'one phone call away' from return to management",
+      "summary": "Steve Clarke has no regrets about stepping down as Scotland head coach and is \"enjoying my time out\" but admits he is \"one phone call away\" from a return to football management.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6lym1x7y0m2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T10:20:25+00:00"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr3wg725jnzxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-03T06:38:14+00:00"
+    },
+    {
+      "title": "Gil and Harrison send Revs over Union as LAFC and Son’s season ends in St Louis: MLS roundup",
+      "summary": "New England advance to face Columbus Crew St Louis City will play at FC Dallas in Western semi-final San Jose Earthquakes advance with win over Houston Carles Gil drove in a brilliant 89th-minute free-kick to send the New England Revolution advanced to the Eastern Conference semifinals with ⁠a 2-1 victory over the Philadelphia Union on Wednesday night in Fox",
+      "url": "https://www.theguardian.com/football/2026/dec/02/mls-playoffs-roundup-revolution-philadelphia-union-lafc-st-louis-earthquakes-dynamo",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-03T05:34:27+00:00"
+    },
+    {
+      "title": "Twelve games, 48 goals - five days of chaos in the Scottish Premiership",
       "summary": "The Scottish Premiership has been wildly unpredictable this season, but what have we learned from the 48 goals in 12 games across the past five days?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
@@ -31,13 +248,6 @@
       "publishedAt": "2026-12-03T00:16:50+00:00"
     },
     {
-      "title": "Football Daily",
-      "summary": "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle.",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pr57kc?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-03T00:05:00+00:00"
-    },
-    {
       "title": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
       "summary": "Danny Murphy talking on if Dominik Szoboszlai keep the ball in play just before Liverpool opened the scoring against Sunderland on Match of the Day.",
       "url": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o?at_medium=RSS&at_campaign=rss",
@@ -50,20 +260,6 @@
       "url": "https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-02T23:59:13+00:00"
-    },
-    {
-      "title": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
-      "summary": "Bradley Barcola is Liverpool's hero with last-gasp winner against Sunderland - but are the Black Cats right to be upset with the Reds' opening goal?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T23:58:36+00:00"
-    },
-    {
-      "title": "European football: Lamine Yamal leads Barcelona to crucial win over Atlético",
-      "summary": "Barcelona 2-1 Atlético, Real Sociedad 0-4 Real Madrid Dortmund and Leverkusen crash out of German Cup Lamine Yamal led Barcelona to a 2-1 win over Atlético Madrid on Wednesday, but went off early as his side moved six points clear at the top of La Liga. Raphinha converted a first-half penalty won by Lamine Yamal after a brilliant dribble, and then the Spain ",
-      "url": "https://www.theguardian.com/football/2026/dec/02/european-football-real-madrid-sociedad-barcelona-atletico-la-liga",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-02T23:56:50+00:00"
     },
     {
       "title": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
@@ -81,24 +277,17 @@
     },
     {
       "title": "Scottish Premiership: Durán double leads Celtic comeback, Rangers win again",
-      "summary": "Dundee 1-3 Celtic, Rangers 3-0 Dundee United Third-placed Hearts ease to 4-1 win over Aberdeen Camilo Durán scored twice as Celtic came from behind to beat Dundee at Dens Park, while Scottish Premiership leaders Rangers saw off Dundee United at Ibrox. The Colombian striker took his goal tally for the season to 18 as the defending champions stayed two points ",
+      "summary": "Dundee 1-3 Celtic, Rangers 3-0 Dundee United Third-placed Hearts ease to 4-1 win over Aberdeen Camilo Durán scored twice as Celtic came from behind to beat Dundee at Dens Park, while the Scottish Premiership leaders Rangers saw off Dundee United at Ibrox. The Colombian striker took his goal tally for the season to 18 as the defending champions stayed two poi",
       "url": "https://www.theguardian.com/football/2026/dec/02/scottish-premiership-dundee-celtic-rangers-dundee-united-hearts-aberdeen",
       "source": "The Guardian",
       "publishedAt": "2026-12-02T23:18:05+00:00"
     },
     {
-      "title": "Estevao's escape act drags Chelsea manager Alonso back from crisis point",
+      "title": "Estevao's escape act drags Chelsea's Alonso back from crisis point",
       "summary": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-02T23:13:46+00:00"
-    },
-    {
-      "title": "Bournemouth's 11-game winning streak ends against Brighton",
-      "summary": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmqlqk5064edo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T23:09:51+00:00"
     },
     {
       "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
@@ -106,55 +295,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-02T23:05:43+00:00"
-    },
-    {
-      "title": "Teenager Madjo scores winner as Villa come from behind to beat Everton",
-      "summary": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm4gnelrn81lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T23:00:02+00:00"
-    },
-    {
-      "title": "Man Utd woes continue with defeat at Newcastle",
-      "summary": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T22:43:32+00:00"
-    },
-    {
-      "title": "Arsenal drop points at Brentford after late Ouattara strike",
-      "summary": "Arsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to rescue a late point for Brentford.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T22:38:37+00:00"
-    },
-    {
-      "title": "McBurnie scores again as Hull come from behind to draw with Forest",
-      "summary": "Hull go three unbeaten as they share the spoils with a Nottingham Forest side that are struggling to put together results, as Oli McBurnie's penalty deep in first half stoppage time cancels out Ryan Yates' goal.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck5y1qg4g2qro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T22:31:35+00:00"
-    },
-    {
-      "title": "Barcola's stoppage-time winner sinks spirited Sunderland",
-      "summary": "Bradley Barcola scores his first Premier League goal to snatch a dramatic late win for Liverpool which heaps more woe on struggling Sunderland.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0pdq9y4wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T22:31:31+00:00"
-    },
-    {
-      "title": "Man City end winless run with victory over Leeds",
-      "summary": "Erling Haaland moves up to second on Manchester City's all-time goalscoring list after helping his side return to winning ways with victory over Leeds United.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmkg59zr303xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T22:31:27+00:00"
-    },
-    {
-      "title": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion",
-      "summary": "Chelsea strike twice in stoppage time to secure a dramatic victory just as Crystal Palace stood on their brink of their first Premier League win under new manager Thomas Frank.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr8948xy92y9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T22:31:21+00:00"
     },
     {
       "title": "Innocent Bellingham 'in prison' after losing appeal - Mourinho",
@@ -185,13 +325,6 @@
       "publishedAt": "2026-12-02T22:20:14+00:00"
     },
     {
-      "title": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win",
-      "summary": "As, late in the second half, Manchester United forfeited possession in a dangerous area and, yet again, Newcastle attacked, Mauricio Pochettino spun on his heels, faced the away dugout and shook his head. After three Premier League games and three defeats, 10 goals conceded and just one scored, he and his staff are starting to appreciate the sheer scale of t",
-      "url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-02T22:18:21+00:00"
-    },
-    {
       "title": "Chelsea’s last-gasp turnaround sinks Palace and blows doors off at the Bridge",
       "summary": "Xabi Alonso described it as an “explosion”; the noise, the relief, the sheer delight that engulfed Stamford Bridge after two added-time goals turned defeat into victory for his side. A win against Crystal Palace has not put all Chelsea’s woes behind them – for much of this match they were all too present in fact – but it’s a start and it could prove catharti",
       "url": "https://www.theguardian.com/football/2026/dec/02/chelsea-crystal-palace-premier-league-match-report",
@@ -199,15 +332,8 @@
       "publishedAt": "2026-12-02T22:04:39+00:00"
     },
     {
-      "title": "McBurnie extends fine scoring form as Hull share spoils with Nottingham Forest",
-      "summary": "Amid all the significant ramifications in play at the top and bottom of the Premier League table on Wednesday night, for Hull and Nottingham Forest this was a significant evening. Avoiding being dragged into a relegation battle would constitute a success for both clubs given Forest’s travails of last season and the fact that Hull were playing in the Champion",
-      "url": "https://www.theguardian.com/football/2026/dec/02/hull-nottingham-forest-premier-league-match-report",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-02T22:03:05+00:00"
-    },
-    {
       "title": "Bradley Barcola’s first league goal lifts Liverpool to late win over Sunderland",
-      "summary": "The first Premier League goal of Bradley Barcola’s Liverpool career sent Andoni Iraola soaring into the Anfield sky and Sunderland to the depths of despair. It was a rescue act and a 95th‑minute winner combined. Misgivings were growing over both the £123m winger’s end product and the Liverpool performance when Alexis Mac&nbsp;Allister’s stoppage-time shot de",
+      "summary": "The first Premier League goal of Bradley Barcola’s Liverpool career sent Andoni Iraola soaring into the Anfield sky and Sunderland to the depths of despair. It was a rescue act and a 95th‑minute winner combined. Misgivings were growing over both the £123m winger’s end product and the Liverpool performance when Alexis Mac Allister’s stoppage-time shot deflect",
       "url": "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report",
       "source": "The Guardian",
       "publishedAt": "2026-12-02T21:53:30+00:00"
@@ -220,137 +346,11 @@
       "publishedAt": "2026-12-02T21:50:10+00:00"
     },
     {
-      "title": "Actor Jackman 'on verge of Norwich investment'",
-      "summary": "The Greatest Showman star has been a keen supporter of the Championship side since he was a boy.",
-      "url": "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T21:12:25+00:00"
-    },
-    {
-      "title": "Liverpool offer Mac Allister new deal - Thursday's gossip",
-      "summary": "Liverpool offer Alexis Mac Allister a new deal, AC Milan are ready to make a bid for Real Madrid's Endrick, plus more.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqm2l1rlgkpwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T20:16:50+00:00"
-    },
-    {
-      "title": "Ronaldo 'nervous' when son joined Al-Nassr training",
-      "summary": "Al-Nassr coach Ange Postecoglou says Cristiano Ronaldo was \"a bit nervous\" as his eldest son trained with the club's first team this week.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c62058lj3dj8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T20:15:30+00:00"
-    },
-    {
-      "title": "Boy, 10, removed from stadium over alleged racial abuse",
-      "summary": "Police are investigating the allegation during Grimsby Town's match against Colchester United.",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T18:53:51+00:00"
-    },
-    {
-      "title": "Grimsby ban 10-year-old boy ejected from stadium after report of racial abuse",
-      "summary": "Colchester’s Moses Sesay reported abuse in first half Visiting club say two players cut when window smashed A 10-year-old boy was removed from Grimsby’s game at home to Colchester, with an appropriate adult, after a report of racial abuse towards a visiting player. Colchester’s manager, Danny Cowley, said after Tuesday’s match that Moses Sesay had reported d",
-      "url": "https://www.theguardian.com/football/2026/dec/02/colchester-grimsby-two-players-cut-smashed-glass-one-racially-abused",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-02T17:18:30+00:00"
-    },
-    {
-      "title": "Caf shifting focus from 'extraordinary situation' in Afcon final",
-      "summary": "After months of controversy following the 2025 Afcon final, one of the continent's top football officials says it is time to move on from an \"extraordinary situation\".",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxj051nm788qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T15:54:46+00:00"
-    },
-    {
-      "title": "Premier League panel backs Yoro red despite FA overturning ban",
-      "summary": "The Premier League's Key Match Incidents Panel rules that referee Sam Barrott was correct to send off Manchester United's Leny Yoro against Liverpool.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T13:26:56+00:00"
-    },
-    {
-      "title": "Another Copa América in the US proves world soccer’s priority is money, not growth",
-      "summary": "The tournament’s return to the United States in 2028 make sense if what you care about is profit rather than serving the sport’s best values When some South American national team captain lifts the Copa América trophy in the summer of 2028, he will probably do so in a leviathan NFL stadium. Same as when the bulky silver cup was hoisted aloft in 2024 and in 2",
-      "url": "https://www.theguardian.com/football/2026/dec/02/another-copa-america-in-the-us-proves-world-soccers-priority-is-money-not-growth",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-02T13:25:14+00:00"
-    },
-    {
-      "title": "Northampton sack boss Hogg after poor start",
-      "summary": "Northampton Town sack manager Chris Hogg after a poor start to the season leaves the Cobblers near the League Two relegation zone.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T12:40:23+00:00"
-    },
-    {
       "title": "Next generation can drive Lionesses to glory but expect bumps along the way",
       "summary": "England are a team in transition with World Cup on the horizon and injuries are accelerating the process When the confetti was cleared from the Mall after the trophy parade in the wake of England’s battling run to a second consecutive European title in 2025, a new cycle began. There are ebbs and flows to every&nbsp;team, with players needing to be moved out,",
       "url": "https://www.theguardian.com/football/2026/dec/02/england-lionesses-next-generation-womens-world-cup-transition",
       "source": "The Guardian",
       "publishedAt": "2026-12-02T11:16:15+00:00"
-    },
-    {
-      "title": "Ex-Wales boss Coleman named Lithuania head coach",
-      "summary": "Former Wales manager Chris Coleman has been appointed head coach of Lithuania.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw23jereknexo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T10:39:31+00:00"
-    },
-    {
-      "title": "Lack of cutting edge proves costly for 'surprised' Scotland",
-      "summary": "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T07:11:04+00:00"
-    },
-    {
-      "title": "Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
-      "summary": "A fantastic Jamaica performance saw the Reggae Girlz get their first-ever goal and win against the US A well-organized, composed Jamaica side scored their first-ever goal against the United States and the Americans’ late push for an equalizer never bore fruit as Emma Hayes’s side took a shock 1-0 defeat to the Reggae Girlz on Tuesday night in the Concacaf W ",
-      "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-02T04:13:06+00:00"
-    },
-    {
-      "title": "Thomas-Asante keeps up Coventry’s home comforts against stalling Ipswich",
-      "summary": "On the eve of this match, Gary O’Neil described how man-marking Frank Lampard was a thankless task as a midfielder, and on the sidelines the Coventry head coach again got the better of his opposite number, the pair the Premier League’s only English managers. Brandon Thomas-Asante recorded his first goals at the level, scoring in each half to maintain Coventr",
-      "url": "https://www.theguardian.com/football/2026/dec/01/coventry-ipswich-premier-league-match-report",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-01T22:05:03+00:00"
-    },
-    {
-      "title": "Scotland face struggle to qualify for Women’s World Cup after Vinberg lifts Sweden",
-      "summary": "Scotland 0-2 Sweden (Olsson 42, Vinberg 81) Hosts not guaranteed place even if they win second leg Melissa Andreatta passionately insisted it is “only half-time” as she praised her spirited side’s encouraging performance against Sweden, but even the most optimistic of Scotland fans will realise that their dreams of qualifying for the 2027 Women’s World Cup l",
-      "url": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-01T21:51:24+00:00"
-    },
-    {
-      "title": "Son of Celtic’s main shareholder uses AGM to launch stinging attack on Rodgers",
-      "summary": "Ross Desmond calls former manager ‘disingenuous’ Furious Celtic shareholders accuse board of arrogance The son of Celtic’s main shareholder has used the club’s annual general meeting to launch a stinging attack on Brendan Rodgers. Ross Desmond, whose father, Dermot, owns about 30% of Celtic, accused Rodgers of being “completely disingenuous” around the time ",
-      "url": "https://www.theguardian.com/football/2026/dec/01/son-of-celtics-main-shareholder-uses-agm-to-launch-stinging-attack-on-rodgers",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-01T17:26:13+00:00"
-    },
-    {
-      "title": "Clubs could receive vital windfalls for developing Champions League stars",
-      "summary": "Early proposals made for compensation scheme at EFC Well over 1,000 lower-league clubs could benefit The clubs which develop men’s Champions League stars could receive much-needed windfalls under a plan to redistribute a portion of the proceeds from Uefa competitions. Early proposals for a compensation scheme, under which clubs would be reimbursed for bringi",
-      "url": "https://www.theguardian.com/football/2026/dec/01/clubs-could-receive-vital-windfalls-for-developing-champions-league-stars",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-01T16:44:54+00:00"
-    },
-    {
-      "title": "How Sirius went from ultimate choke to last-gasp Swedish title triumph",
-      "summary": "After losing seemingly unassailable lead, Uppsala team’s dramatic last-day redemption seals first championship to leave rivals Hammarby disconsolate As the news came through that the final whistle had gone in Västerås, Sirius’s players rushed towards the away end like a giant dark blue wave. Arms windmilling, fists pumping, grown men jumping gleefully into e",
-      "url": "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-01T07:00:18+00:00"
-    },
-    {
-      "title": "The making of Yassir Zabiri: how Racing Santander found La Liga’s latest sensation",
-      "summary": "A chance conversation on a flight to Uruguay, a three-minute video and a loan move to northern Spain has transformed the career of the striker Lounging in his chair and chewing gum like this was no big deal, carton of milk to his right, bottle of Coca-Cola to his left, Yassir Zabiri was asked how many goals he was going to get this season. It was summer in S",
-      "url": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
-      "source": "The Guardian",
-      "publishedAt": "2026-11-30T18:31:18+00:00"
     }
   ]
 }
