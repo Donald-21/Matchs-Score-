@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:03:47.950272+00:00",
+  "generatedAt": "2026-12-04T22:39:13.972539+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -937,9 +937,40 @@
             "venue": "London Stadium",
             "lastUpdated": "2022-02-19T08:09:25Z"
           },
-          "playedMatches": 8,
+          "playedMatches": 9,
           "goals": 7,
           "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
+            "id": 4223,
+            "name": "Patrick Bamford",
+            "firstName": "Patrick",
+            "lastName": "Bamford",
+            "dateOfBirth": "1993-09-05",
+            "nationality": "England",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-15T09:33:22Z"
+          },
+          "team": {
+            "id": 356,
+            "name": "Sheffield United FC",
+            "shortName": "Sheffield Utd",
+            "tla": "SHE",
+            "crest": "https://crests.football-data.org/356.png",
+            "address": "Bramall Lane Sheffield, Yorkshire S2 4SU",
+            "website": "http://www.sufc.co.uk",
+            "founded": null,
+            "clubColors": "Red / White / Black",
+            "venue": "Bramall Lane",
+            "lastUpdated": "2024-07-29T17:17:53Z"
+          },
+          "playedMatches": 9,
+          "goals": 7,
+          "assists": 2,
           "penalties": null
         },
         {
@@ -1033,37 +1064,6 @@
           "playedMatches": 5,
           "goals": 6,
           "assists": 3,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 4223,
-            "name": "Patrick Bamford",
-            "firstName": "Patrick",
-            "lastName": "Bamford",
-            "dateOfBirth": "1993-09-05",
-            "nationality": "England",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:33:22Z"
-          },
-          "team": {
-            "id": 356,
-            "name": "Sheffield United FC",
-            "shortName": "Sheffield Utd",
-            "tla": "SHE",
-            "crest": "https://crests.football-data.org/356.png",
-            "address": "Bramall Lane Sheffield, Yorkshire S2 4SU",
-            "website": "http://www.sufc.co.uk",
-            "founded": null,
-            "clubColors": "Red / White / Black",
-            "venue": "Bramall Lane",
-            "lastUpdated": "2024-07-29T17:17:53Z"
-          },
-          "playedMatches": 8,
-          "goals": 6,
-          "assists": 2,
           "penalties": null
         },
         {
@@ -1322,6 +1322,37 @@
         },
         {
           "player": {
+            "id": 113765,
+            "name": "Michael Olise",
+            "firstName": "Michael",
+            "lastName": "Olise",
+            "dateOfBirth": "2001-12-12",
+            "nationality": "France",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T11:16:30Z"
+          },
+          "team": {
+            "id": 5,
+            "name": "FC Bayern München",
+            "shortName": "Bayern",
+            "tla": "FCB",
+            "crest": "https://crests.football-data.org/5.png",
+            "address": "Säbenerstr. 51 München 81547",
+            "website": "http://www.fcbayern.de",
+            "founded": 1900,
+            "clubColors": "Red / White / Blue",
+            "venue": "Allianz Arena",
+            "lastUpdated": "2024-07-09T17:26:37Z"
+          },
+          "playedMatches": 11,
+          "goals": 7,
+          "assists": 3,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 192207,
             "name": "Younes Ebnoutalib",
             "firstName": "Younes",
@@ -1411,37 +1442,6 @@
           "playedMatches": 11,
           "goals": 7,
           "assists": null,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 113765,
-            "name": "Michael Olise",
-            "firstName": "Michael",
-            "lastName": "Olise",
-            "dateOfBirth": "2001-12-12",
-            "nationality": "France",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:30Z"
-          },
-          "team": {
-            "id": 5,
-            "name": "FC Bayern München",
-            "shortName": "Bayern",
-            "tla": "FCB",
-            "crest": "https://crests.football-data.org/5.png",
-            "address": "Säbenerstr. 51 München 81547",
-            "website": "http://www.fcbayern.de",
-            "founded": 1900,
-            "clubColors": "Red / White / Blue",
-            "venue": "Allianz Arena",
-            "lastUpdated": "2024-07-09T17:26:37Z"
-          },
-          "playedMatches": 10,
-          "goals": 6,
-          "assists": 3,
           "penalties": null
         },
         {
@@ -1749,7 +1749,7 @@
             "venue": "Benteler-Arena",
             "lastUpdated": "2022-07-12T12:09:44Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 5,
           "assists": null,
           "penalties": null
@@ -1780,7 +1780,7 @@
             "venue": "Allianz Arena",
             "lastUpdated": "2024-07-09T17:26:37Z"
           },
-          "playedMatches": 7,
+          "playedMatches": 8,
           "goals": 4,
           "assists": 1,
           "penalties": null
@@ -1910,7 +1910,7 @@
             "venue": "Stadio Olimpico",
             "lastUpdated": "2025-02-17T16:53:31Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 13,
           "assists": 3,
           "penalties": null
@@ -2313,7 +2313,7 @@
             "venue": "Stadio Olimpico",
             "lastUpdated": "2025-02-17T16:53:31Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 5,
           "assists": 3,
           "penalties": null
@@ -2344,7 +2344,7 @@
             "venue": "Stadio Olimpico",
             "lastUpdated": "2025-02-17T16:53:31Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 5,
           "assists": 1,
           "penalties": null
@@ -2667,6 +2667,37 @@
         },
         {
           "player": {
+            "id": 180218,
+            "name": "Roberto Fernández",
+            "firstName": "",
+            "lastName": "Roberto Fernández",
+            "dateOfBirth": "2002-07-03",
+            "nationality": "Spain",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-09T17:00:03Z"
+          },
+          "team": {
+            "id": 80,
+            "name": "RCD Espanyol de Barcelona",
+            "shortName": "Espanyol",
+            "tla": "ESP",
+            "crest": "https://crests.football-data.org/80.png",
+            "address": "Avenida Baix Llobregat, 100 Cornellà de Llobregat 08940",
+            "website": "http://www.rcdespanyol.com",
+            "founded": 1900,
+            "clubColors": "Blue / White",
+            "venue": "RCDE Stadium",
+            "lastUpdated": "2024-07-29T17:09:12Z"
+          },
+          "playedMatches": 15,
+          "goals": 8,
+          "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 214533,
             "name": "Fermín López",
             "firstName": "",
@@ -2694,37 +2725,6 @@
           "playedMatches": 13,
           "goals": 8,
           "assists": 5,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 180218,
-            "name": "Roberto Fernández",
-            "firstName": "",
-            "lastName": "Roberto Fernández",
-            "dateOfBirth": "2002-07-03",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-08-09T17:00:03Z"
-          },
-          "team": {
-            "id": 80,
-            "name": "RCD Espanyol de Barcelona",
-            "shortName": "Espanyol",
-            "tla": "ESP",
-            "crest": "https://crests.football-data.org/80.png",
-            "address": "Avenida Baix Llobregat, 100 Cornellà de Llobregat 08940",
-            "website": "http://www.rcdespanyol.com",
-            "founded": 1900,
-            "clubColors": "Blue / White",
-            "venue": "RCDE Stadium",
-            "lastUpdated": "2024-07-29T17:09:12Z"
-          },
-          "playedMatches": 14,
-          "goals": 7,
-          "assists": null,
           "penalties": null
         },
         {
@@ -2757,6 +2757,37 @@
           "goals": 7,
           "assists": 2,
           "penalties": null
+        },
+        {
+          "player": {
+            "id": 11113,
+            "name": "Lucas Boyé",
+            "firstName": "Lucas",
+            "lastName": "Boyé",
+            "dateOfBirth": "1996-02-28",
+            "nationality": "Argentina",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2024-08-05T08:21:33Z"
+          },
+          "team": {
+            "id": 263,
+            "name": "Deportivo Alavés",
+            "shortName": "Alavés",
+            "tla": "ALA",
+            "crest": "https://crests.football-data.org/263.png",
+            "address": "Mendizorroza, Paseo Cervantes, s/n Vitoria 01007",
+            "website": "http://www.alaves.com",
+            "founded": 1921,
+            "clubColors": "Blue / White",
+            "venue": "Estadio de Mendizorroza",
+            "lastUpdated": "2022-02-19T08:23:45Z"
+          },
+          "playedMatches": 14,
+          "goals": 7,
+          "assists": 1,
+          "penalties": 2
         },
         {
           "player": {
@@ -2880,37 +2911,6 @@
           "playedMatches": 14,
           "goals": 6,
           "assists": null,
-          "penalties": 1
-        },
-        {
-          "player": {
-            "id": 11113,
-            "name": "Lucas Boyé",
-            "firstName": "Lucas",
-            "lastName": "Boyé",
-            "dateOfBirth": "1996-02-28",
-            "nationality": "Argentina",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2024-08-05T08:21:33Z"
-          },
-          "team": {
-            "id": 263,
-            "name": "Deportivo Alavés",
-            "shortName": "Alavés",
-            "tla": "ALA",
-            "crest": "https://crests.football-data.org/263.png",
-            "address": "Mendizorroza, Paseo Cervantes, s/n Vitoria 01007",
-            "website": "http://www.alaves.com",
-            "founded": 1921,
-            "clubColors": "Blue / White",
-            "venue": "Estadio de Mendizorroza",
-            "lastUpdated": "2022-02-19T08:23:45Z"
-          },
-          "playedMatches": 13,
-          "goals": 6,
-          "assists": 1,
           "penalties": 1
         },
         {
@@ -3125,7 +3125,7 @@
             "venue": "Estadio de Mendizorroza",
             "lastUpdated": "2022-02-19T08:23:45Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 4,
           "assists": 5,
           "penalties": null
@@ -3293,6 +3293,37 @@
         },
         {
           "player": {
+            "id": 33154,
+            "name": "Ferrán Torres",
+            "firstName": "",
+            "lastName": "Ferran Torres",
+            "dateOfBirth": "2000-02-29",
+            "nationality": "Spain",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-09T17:00:05Z"
+          },
+          "team": {
+            "id": 524,
+            "name": "Paris Saint-Germain FC",
+            "shortName": "PSG",
+            "tla": "PSG",
+            "crest": "https://crests.football-data.org/524.png",
+            "address": "24, rue de Commandant Guibaud Paris 7501",
+            "website": "http://www.psg.fr",
+            "founded": 1904,
+            "clubColors": "Red / Blue / White",
+            "venue": "Parc des Princes",
+            "lastUpdated": "2022-02-10T19:07:11Z"
+          },
+          "playedMatches": 13,
+          "goals": 6,
+          "assists": 1,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 128242,
             "name": "Cameron Archer",
             "firstName": "Cameron",
@@ -3348,7 +3379,7 @@
             "venue": "Stadium Municipal",
             "lastUpdated": "2026-07-04T12:07:20Z"
           },
-          "playedMatches": 10,
+          "playedMatches": 11,
           "goals": 6,
           "assists": 2,
           "penalties": 3
@@ -3445,37 +3476,6 @@
           "goals": 5,
           "assists": 9,
           "penalties": 3
-        },
-        {
-          "player": {
-            "id": 33154,
-            "name": "Ferrán Torres",
-            "firstName": "",
-            "lastName": "Ferran Torres",
-            "dateOfBirth": "2000-02-29",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-08-09T17:00:05Z"
-          },
-          "team": {
-            "id": 524,
-            "name": "Paris Saint-Germain FC",
-            "shortName": "PSG",
-            "tla": "PSG",
-            "crest": "https://crests.football-data.org/524.png",
-            "address": "24, rue de Commandant Guibaud Paris 7501",
-            "website": "http://www.psg.fr",
-            "founded": 1904,
-            "clubColors": "Red / Blue / White",
-            "venue": "Parc des Princes",
-            "lastUpdated": "2022-02-10T19:07:11Z"
-          },
-          "playedMatches": 12,
-          "goals": 5,
-          "assists": 1,
-          "penalties": null
         },
         {
           "player": {
@@ -3751,7 +3751,7 @@
             "venue": "Stadium Municipal",
             "lastUpdated": "2026-07-04T12:07:20Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 4,
           "assists": 1,
           "penalties": null
@@ -3762,6 +3762,37 @@
       "competition": "Eredivisie",
       "season": "2026-08-07",
       "scorers": [
+        {
+          "player": {
+            "id": 41302,
+            "name": "Brynjolfur Darri Willumsson",
+            "firstName": "Brynjólfur",
+            "lastName": "Willumsson",
+            "dateOfBirth": "2000-08-12",
+            "nationality": "Iceland",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": 10,
+            "lastUpdated": "2026-07-22T15:39:08Z"
+          },
+          "team": {
+            "id": 677,
+            "name": "FC Groningen",
+            "shortName": "Groningen",
+            "tla": "GRO",
+            "crest": "https://crests.football-data.org/677.png",
+            "address": "Boumaboulevard 41 Groningen 9701 BJ",
+            "website": "http://www.fcgroningen.nl",
+            "founded": 1921,
+            "clubColors": "Green / White",
+            "venue": "Hitachi Capital Mobility Stadion",
+            "lastUpdated": "2022-03-22T10:10:56Z"
+          },
+          "playedMatches": 15,
+          "goals": 10,
+          "assists": 1,
+          "penalties": null
+        },
         {
           "player": {
             "id": 188914,
@@ -3788,7 +3819,7 @@
             "venue": "Hitachi Capital Mobility Stadion",
             "lastUpdated": "2022-03-22T10:10:56Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 10,
           "assists": 3,
           "penalties": 1
@@ -3822,37 +3853,6 @@
           "playedMatches": 14,
           "goals": 9,
           "assists": 2,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 41302,
-            "name": "Brynjolfur Darri Willumsson",
-            "firstName": "Brynjólfur",
-            "lastName": "Willumsson",
-            "dateOfBirth": "2000-08-12",
-            "nationality": "Iceland",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": 10,
-            "lastUpdated": "2026-07-22T15:39:08Z"
-          },
-          "team": {
-            "id": 677,
-            "name": "FC Groningen",
-            "shortName": "Groningen",
-            "tla": "GRO",
-            "crest": "https://crests.football-data.org/677.png",
-            "address": "Boumaboulevard 41 Groningen 9701 BJ",
-            "website": "http://www.fcgroningen.nl",
-            "founded": 1921,
-            "clubColors": "Green / White",
-            "venue": "Hitachi Capital Mobility Stadion",
-            "lastUpdated": "2022-03-22T10:10:56Z"
-          },
-          "playedMatches": 14,
-          "goals": 9,
-          "assists": 1,
           "penalties": null
         },
         {
@@ -4445,7 +4445,7 @@
             "venue": "Estádio José Alvalade",
             "lastUpdated": "2022-07-26T17:38:53Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 9,
           "assists": 1,
           "penalties": 2
@@ -5003,7 +5003,7 @@
             "venue": "Estádio José Alvalade",
             "lastUpdated": "2022-07-26T17:38:53Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 3,
           "assists": 1,
           "penalties": null
