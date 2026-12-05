@@ -1,7 +1,84 @@
 {
-  "generatedAt": "2026-12-04T22:39:15.252881+00:00",
+  "generatedAt": "2026-12-05T08:02:28.851711+00:00",
   "source": "BBC Sport, The Guardian, ESPN",
   "articles": [
+    {
+      "title": "Who am I? Guess WSL star No 14",
+      "summary": "Work out the identity of today's player in as few attempts as possible.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-05T07:31:09+00:00"
+    },
+    {
+      "title": "Man-management is harder without full control of your club - Pulis",
+      "summary": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-05T07:12:34+00:00"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your football knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-05T06:53:35+00:00"
+    },
+    {
+      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+      "summary": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-05T06:47:58+00:00"
+    },
+    {
+      "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
+      "summary": "The footballer on how he got back to playing and finding a purpose in life after the 2016 disaster, which killed 71 of the 77 people on board “I had to learn to do everything all over again,” Alan Ruschel says. “I had to relearn how to walk, how to run, how to fall and how to get up. I had to relearn everything, everything, everything – absolutely everything",
+      "url": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-05T06:00:21+00:00"
+    },
+    {
+      "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
+      "summary": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-04T23:36:57+00:00"
+    },
+    {
+      "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
+      "summary": "Bradford City beat seventh-tier Wimborne Town 2-0 in the second round of the FA Cup to advance to the third round.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-04T23:23:04+00:00"
+    },
+    {
+      "title": "European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
+      "summary": "Olise strike helps Bayern reclaim top spot in Bundesliga Pobega earns Bologna 1-0 win against Roma in Serie A Bayern Munich scraped past promoted Paderborn 1-0 on Friday to ⁠reclaim top spot in the Bundesliga, with third-choice goalkeeper Sven Ulreich delivering a man-of- the-match performance on a ⁠rare start. They also built on their 6-1 midweek German Cup",
+      "url": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-04T23:05:26+00:00"
+    },
+    {
+      "title": "European giants eye Donnarumma - Saturday's gossip",
+      "summary": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-04T22:51:24+00:00"
+    },
+    {
+      "title": "Van Dijk feels club museum visit helps players learn ‘good things and tragedy’ at Liverpool",
+      "summary": "Captain organised tour for entire first-team squad Trey Nyoni rewarded for form with six-year contract Virgil van Dijk has explained his thinking behind organising a visit to Liverpool’s museum for the first-team squad, saying he hopes new players will draw inspiration from the six European Cups on display and learn more about Hillsborough and the club’s con",
+      "url": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-04T22:34:18+00:00"
+    },
+    {
+      "title": "Premier League news: Maresca tells Pro Ref to release tapes; Moyes restricted in hunt for striker",
+      "summary": "Enzo Maresca has called for the VAR audio recordings from last weekend’s Arsenal match to be released, while David Moyes says Everton need reinforcements up front Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-news-the-talk-manchester-city-arsenal-tottenham",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-04T22:31:02+00:00"
+    },
     {
       "title": "Saudi official Alalshikh to revive interest in Derby takeover",
       "summary": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
@@ -57,13 +134,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-team-news-predicted-lineups-weekend",
       "source": "The Guardian",
       "publishedAt": "2026-12-04T18:12:32+00:00"
-    },
-    {
-      "title": "Football Daily",
-      "summary": "The TCV team, minus John Murray, look ahead to two big derbies in the Premier League.",
-      "url": "https://www.bbc.co.uk/sounds/play/m00352d9?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-04T17:42:00+00:00"
     },
     {
       "title": "Sunderland in choppy waters as Jaissle eyes ‘big chance’ to end Newcastle’s wait",
@@ -129,13 +199,6 @@
       "publishedAt": "2026-12-04T15:37:59+00:00"
     },
     {
-      "title": "Van Dijk feels club museum visit helps players learn ‘good things and tragedy’ at Liverpool",
-      "summary": "Captain organised tour for entire first-team squad Trey Nyoni rewarded for form with six-year contract Virgil van Dijk has explained his thinking behind organising a visit to Liverpool’s museum for the first-team squad, saying he hopes new players will draw inspiration from the six European Cups on display and learn more about Hillsborough and the club’s con",
-      "url": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-04T15:32:24+00:00"
-    },
-    {
       "title": "How Brighton-style data helped Swans hire new boss",
       "summary": "Who is Freyr Alexandersson? Swansea City's new head coach introduces himself - and the Swans explain how a Brighton-inspired data company helped them find him.",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o?at_medium=RSS&at_campaign=rss",
@@ -171,13 +234,6 @@
       "publishedAt": "2026-12-04T14:58:17+00:00"
     },
     {
-      "title": "Premier League news: Maresca tells Pro Ref to release tapes; Dowman not being loaned out",
-      "summary": "Enzo Maresca has called for the VAR audio recordings from last weekend’s Arsenal match to be released, while Mikel Arteta says Max Dowman will not be loaned out in January Continue reading...",
-      "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-news-the-talk-manchester-city-arsenal-tottenham",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-04T14:41:40+00:00"
-    },
-    {
       "title": "England unthinkable without 150-cap Bronze",
       "summary": "Lucy Bronze is in line to make her 150th appearance for her country as England look to confirm their place in the 2027 Women's World Cup on Saturday.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
@@ -192,13 +248,6 @@
       "publishedAt": "2026-12-04T13:33:18+00:00"
     },
     {
-      "title": "Hunger of young squad key to Rangers' success - McInnes",
-      "summary": "Manager Derek McInnes believes the hunger in his young squad has propelled Rangers to their 16-match unbeaten run.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e0nwn9ypo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-04T12:21:17+00:00"
-    },
-    {
       "title": "Two WSL players apologise for racist language",
       "summary": "WSL players Caitlin Dijkstra and Marisa Olislagers, alongside Netherlands team-mate Janou Levels, apologise for using racist language in historic social media comments.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
@@ -211,20 +260,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c705n7kz725o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-04T11:34:05+00:00"
-    },
-    {
-      "title": "'New chapter' for Gateshead as takeover completed",
-      "summary": "Gateshead FC confirms that a takeover of the club by a US private investment group has been completed.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cry86y2e87wno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-04T10:11:30+00:00"
-    },
-    {
-      "title": "Lucrative FA Cup run helping Dover plan for future",
-      "summary": "Dover chairman Jim Parmeter and goalkeeper Mitch Walker look ahead to Saturday's lucrative FA Cup second round tie with former winners Leicester City.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm5y12xj1ly8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-04T08:07:34+00:00"
     },
     {
       "title": "Ángel Díaz: from training with Alexis Sánchez to becoming a Wimborne FA Cup hero",
@@ -283,13 +318,6 @@
       "publishedAt": "2026-12-03T22:00:21+00:00"
     },
     {
-      "title": "Endrick asks to leave Real Madrid - Friday's gossip",
-      "summary": "Endrick asks to leave Real Madrid amid interest from AC Milan, Manchester United expect at least three departures in January and Chelsea are set to offer Alex Scott a long-term contract.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwj3kvxxp4k7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-03T21:46:13+00:00"
-    },
-    {
       "title": "Senior Fifa executive raised concerns about Gianni Infantino tax arrangement",
       "summary": "‘Uncomfortable’ with Fifa paying president’s $4m US bill Email reveals disquiet of Fifa’s then No 3, Kevin Lamour Fifa’s third-in-command expressed serious concerns about Gianni Infantino’s tax arrangements before last summer’s World Cup, saying a proposal that the governing body pay the president’s $4m (£3.1m) US bill in full made him feel “uncomfortable” a",
       "url": "https://www.theguardian.com/football/2026/dec/03/senior-fifa-executive-concerns-gianni-infantino-tax-arrangement",
@@ -323,34 +351,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/03/robbie-savage-cambridge-peterborough",
       "source": "The Guardian",
       "publishedAt": "2026-12-03T13:32:40+00:00"
-    },
-    {
-      "title": "Fifpro calls for 14-day post-season ‘blackout’ rest period for all professional players",
-      "summary": "Union’s annual report highlights heavy workload Call for creation of players’ council for voice in Fifa Professional footballers should be guaranteed a 14-day “blackout” period at the end of every season, when they are neither working nor contactable by their employers, the international players’ union has said. Fifpro’s annual report on player workload is p",
-      "url": "https://www.theguardian.com/football/2026/dec/03/fifpro-annual-report-workload-blackout-professional-players",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-03T11:00:48+00:00"
-    },
-    {
-      "title": "Murphy praises 'phenomenal' Haaland after he reaches 100 home goals for City",
-      "summary": "Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams call Erling Haaland \"devastating\" as he reaches 100 home goals for Manchester City.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cvj6l9le4k06o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-03T00:26:35+00:00"
-    },
-    {
-      "title": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
-      "summary": "Danny Murphy talking on if Dominik Szoboszlai keep the ball in play just before Liverpool opened the scoring against Sunderland on Match of the Day.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T23:59:19+00:00"
-    },
-    {
-      "title": "Are Man Utd genuinely one of the worst three teams in the league?",
-      "summary": "Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams discuss Man Utd's terrible start to the season, their poor defending against Newcastle and whether or not they are genuine relegation candidates.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-02T23:59:13+00:00"
     }
   ]
 }
