@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:02:46.780580+00:00",
+  "generatedAt": "2026-12-07T00:26:03.166834+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -1725,6 +1725,37 @@
         },
         {
           "player": {
+            "id": 183780,
+            "name": "Maurice Krattenmacher",
+            "firstName": "Maurice",
+            "lastName": "Krattenmacher",
+            "dateOfBirth": "2005-08-11",
+            "nationality": "Germany",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-20T16:51:42Z"
+          },
+          "team": {
+            "id": 719,
+            "name": "SV 07 Elversberg",
+            "shortName": "Elversberg",
+            "tla": "ELV",
+            "crest": "https://crests.football-data.org/719.png",
+            "address": "St. Ingberter Straße 8 Spiesen-Elversberg 66583",
+            "website": "http://www.sv07elversberg.de",
+            "founded": 1907,
+            "clubColors": "Black / White",
+            "venue": "Ursapharm-Arena an der Kaiserlinde",
+            "lastUpdated": "2022-07-22T08:44:52Z"
+          },
+          "playedMatches": 12,
+          "goals": 5,
+          "assists": 2,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 176617,
             "name": "Stefano Marino",
             "firstName": "Stefano",
@@ -1841,37 +1872,6 @@
             "clubColors": "Green / White",
             "venue": "Weserstadion",
             "lastUpdated": "2024-07-29T17:13:29Z"
-          },
-          "playedMatches": 12,
-          "goals": 4,
-          "assists": 1,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 82442,
-            "name": "Joseph Scally",
-            "firstName": "Joe",
-            "lastName": "Scally",
-            "dateOfBirth": "2002-12-31",
-            "nationality": "USA",
-            "section": "Defence",
-            "position": null,
-            "shirtNumber": 25,
-            "lastUpdated": "2026-06-01T11:16:31Z"
-          },
-          "team": {
-            "id": 18,
-            "name": "Borussia Mönchengladbach",
-            "shortName": "M'gladbach",
-            "tla": "BMG",
-            "crest": "https://crests.football-data.org/18.png",
-            "address": "Hennes-Weisweiler-Allee 1 Mönchengladbach 41179",
-            "website": "http://www.borussia.de",
-            "founded": 1900,
-            "clubColors": "Black / White / Green",
-            "venue": "Stadion im Borussia-Park",
-            "lastUpdated": "2023-02-28T07:59:45Z"
           },
           "playedMatches": 12,
           "goals": 4,
@@ -2127,7 +2127,7 @@
             "venue": "Stadio Giuseppe Meazza",
             "lastUpdated": "2024-04-09T16:20:58Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 6,
           "assists": null,
           "penalties": null
@@ -2158,7 +2158,7 @@
             "venue": "Stadio Giuseppe Meazza",
             "lastUpdated": "2024-04-09T16:20:58Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 6,
           "assists": 6,
           "penalties": null
@@ -2468,7 +2468,7 @@
             "venue": "Stadio Giuseppe Meazza",
             "lastUpdated": "2024-04-09T16:20:58Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 5,
           "assists": 1,
           "penalties": null
@@ -2760,6 +2760,37 @@
         },
         {
           "player": {
+            "id": 213278,
+            "name": "Álex Baena",
+            "firstName": "",
+            "lastName": "Álex Baena",
+            "dateOfBirth": "2001-07-20",
+            "nationality": "Spain",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T11:16:30Z"
+          },
+          "team": {
+            "id": 78,
+            "name": "Club Atlético de Madrid",
+            "shortName": "Atleti",
+            "tla": "ATL",
+            "crest": "https://crests.football-data.org/78.png",
+            "address": "Paseo Virgen del Puerto, 67 Madrid 28005",
+            "website": "http://www.clubatleticodemadrid.com",
+            "founded": 1903,
+            "clubColors": "Red / White / Blue",
+            "venue": "Estadio Wanda Metropolitano",
+            "lastUpdated": "2026-07-04T11:58:34Z"
+          },
+          "playedMatches": 16,
+          "goals": 7,
+          "assists": 4,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 115175,
             "name": "Sergio Camello",
             "firstName": "",
@@ -2853,13 +2884,13 @@
         },
         {
           "player": {
-            "id": 213278,
-            "name": "Álex Baena",
+            "id": 16739,
+            "name": "Alejandro Grimaldo",
             "firstName": "",
-            "lastName": "Álex Baena",
-            "dateOfBirth": "2001-07-20",
+            "lastName": "Álex Grimaldo",
+            "dateOfBirth": "1995-09-20",
             "nationality": "Spain",
-            "section": "Midfield",
+            "section": "Defence",
             "position": null,
             "shirtNumber": null,
             "lastUpdated": "2026-06-01T11:16:30Z"
@@ -2877,10 +2908,10 @@
             "venue": "Estadio Wanda Metropolitano",
             "lastUpdated": "2026-07-04T11:58:34Z"
           },
-          "playedMatches": 15,
-          "goals": 6,
-          "assists": 4,
-          "penalties": null
+          "playedMatches": 16,
+          "goals": 7,
+          "assists": 2,
+          "penalties": 5
         },
         {
           "player": {
@@ -2977,37 +3008,6 @@
         },
         {
           "player": {
-            "id": 16739,
-            "name": "Alejandro Grimaldo",
-            "firstName": "",
-            "lastName": "Álex Grimaldo",
-            "dateOfBirth": "1995-09-20",
-            "nationality": "Spain",
-            "section": "Defence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:30Z"
-          },
-          "team": {
-            "id": 78,
-            "name": "Club Atlético de Madrid",
-            "shortName": "Atleti",
-            "tla": "ATL",
-            "crest": "https://crests.football-data.org/78.png",
-            "address": "Paseo Virgen del Puerto, 67 Madrid 28005",
-            "website": "http://www.clubatleticodemadrid.com",
-            "founded": 1903,
-            "clubColors": "Red / White / Blue",
-            "venue": "Estadio Wanda Metropolitano",
-            "lastUpdated": "2026-07-04T11:58:34Z"
-          },
-          "playedMatches": 15,
-          "goals": 6,
-          "assists": 2,
-          "penalties": 4
-        },
-        {
-          "player": {
             "id": 125010,
             "name": "Jude Bellingham",
             "firstName": "Jude",
@@ -3035,6 +3035,37 @@
           "playedMatches": 15,
           "goals": 5,
           "assists": 4,
+          "penalties": null
+        },
+        {
+          "player": {
+            "id": 171964,
+            "name": "Giuliano Simeone",
+            "firstName": "Giuliano",
+            "lastName": "Simeone",
+            "dateOfBirth": "2002-12-18",
+            "nationality": "Argentina",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-23T06:28:32Z"
+          },
+          "team": {
+            "id": 78,
+            "name": "Club Atlético de Madrid",
+            "shortName": "Atleti",
+            "tla": "ATL",
+            "crest": "https://crests.football-data.org/78.png",
+            "address": "Paseo Virgen del Puerto, 67 Madrid 28005",
+            "website": "http://www.clubatleticodemadrid.com",
+            "founded": 1903,
+            "clubColors": "Red / White / Blue",
+            "venue": "Estadio Wanda Metropolitano",
+            "lastUpdated": "2026-07-04T11:58:34Z"
+          },
+          "playedMatches": 16,
+          "goals": 5,
+          "assists": 3,
           "penalties": null
         },
         {
@@ -3098,37 +3129,6 @@
           "goals": 5,
           "assists": 5,
           "penalties": 2
-        },
-        {
-          "player": {
-            "id": 8474,
-            "name": "Mariano Díaz",
-            "firstName": "Mariano",
-            "lastName": "Díaz",
-            "dateOfBirth": "1993-08-01",
-            "nationality": "Dominican Republic",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-08-09T17:00:04Z"
-          },
-          "team": {
-            "id": 263,
-            "name": "Deportivo Alavés",
-            "shortName": "Alavés",
-            "tla": "ALA",
-            "crest": "https://crests.football-data.org/263.png",
-            "address": "Mendizorroza, Paseo Cervantes, s/n Vitoria 01007",
-            "website": "http://www.alaves.com",
-            "founded": 1921,
-            "clubColors": "Blue / White",
-            "venue": "Estadio de Mendizorroza",
-            "lastUpdated": "2022-02-19T08:23:45Z"
-          },
-          "playedMatches": 15,
-          "goals": 4,
-          "assists": 5,
-          "penalties": null
         }
       ]
     },
@@ -3164,7 +3164,7 @@
           },
           "playedMatches": 10,
           "goals": 11,
-          "assists": null,
+          "assists": 1,
           "penalties": 5
         },
         {
@@ -3193,7 +3193,7 @@
             "venue": "Orange Vélodrome",
             "lastUpdated": "2022-02-19T08:35:12Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 9,
           "assists": 4,
           "penalties": 1
@@ -3255,7 +3255,7 @@
             "venue": "Stade de Nice",
             "lastUpdated": "2022-02-19T08:51:11Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 9,
           "assists": 2,
           "penalties": 2
@@ -4483,6 +4483,37 @@
         },
         {
           "player": {
+            "id": 146109,
+            "name": "Georgios Koutsias",
+            "firstName": "Georgios",
+            "lastName": "Koutsias",
+            "dateOfBirth": "2004-02-08",
+            "nationality": "Greece",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2025-10-22T09:45:30Z"
+          },
+          "team": {
+            "id": 5531,
+            "name": "FC Famalicão",
+            "shortName": "Famalicão",
+            "tla": "FAM",
+            "crest": "https://crests.football-data.org/5531.png",
+            "address": "null Vila Nova de Famalicão null",
+            "website": "http://www.fcfamalicao.pt",
+            "founded": 1931,
+            "clubColors": "Blue / White",
+            "venue": "Estádio Municipal 22 de Junho",
+            "lastUpdated": "2022-08-07T11:37:24Z"
+          },
+          "playedMatches": 13,
+          "goals": 7,
+          "assists": null,
+          "penalties": 2
+        },
+        {
+          "player": {
             "id": 150519,
             "name": "Gabriel Veiga",
             "firstName": "",
@@ -4576,37 +4607,6 @@
         },
         {
           "player": {
-            "id": 146109,
-            "name": "Georgios Koutsias",
-            "firstName": "Georgios",
-            "lastName": "Koutsias",
-            "dateOfBirth": "2004-02-08",
-            "nationality": "Greece",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2025-10-22T09:45:30Z"
-          },
-          "team": {
-            "id": 5531,
-            "name": "FC Famalicão",
-            "shortName": "Famalicão",
-            "tla": "FAM",
-            "crest": "https://crests.football-data.org/5531.png",
-            "address": "null Vila Nova de Famalicão null",
-            "website": "http://www.fcfamalicao.pt",
-            "founded": 1931,
-            "clubColors": "Blue / White",
-            "venue": "Estádio Municipal 22 de Junho",
-            "lastUpdated": "2022-08-07T11:37:24Z"
-          },
-          "playedMatches": 12,
-          "goals": 5,
-          "assists": null,
-          "penalties": 1
-        },
-        {
-          "player": {
             "id": 182080,
             "name": "Leandro Antonetti",
             "firstName": "Leandro",
@@ -4693,7 +4693,7 @@
             "venue": "Estádio Municipal do Fontelo",
             "lastUpdated": "2025-12-31T21:03:20Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 5,
           "assists": 1,
           "penalties": null

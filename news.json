@@ -1,20 +1,209 @@
 {
-  "generatedAt": "2026-12-06T18:02:48.317736+00:00",
+  "generatedAt": "2026-12-07T00:26:04.111714+00:00",
   "source": "BBC Sport, The Guardian, ESPN",
   "articles": [
     {
-      "title": "Tottenham v Arsenal: Premier League – live",
-      "summary": "⚽️ Premier League updates from 4.30pm GMT ⚽️ Live scoreboard | Follow us on Instagram Roberto De Zerbi’s thoughts [On starting Luca Williams-Barnett] He deserves to play. Age is not important in football – experience is important but the qualities and the personality are more important. He’s from our academy so we are all proud. [On what his team needs to do",
-      "url": "https://www.theguardian.com/football/live/2026/dec/06/tottenham-v-arsenal-premier-league-live",
+      "title": "Barnet avoid upset with extra-time victory over Plymouth Parkway",
+      "summary": "Charlie Lakin scored a 112th-minute for Barnet as the League Two leaders beat seventh-tier Plymouth Parkway 1-0 in the second round of the FA Cup.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c67021pn72w8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-07T00:12:23+00:00"
+    },
+    {
+      "title": "Are we finally seeing the best of De Zerbi's Spurs?",
+      "summary": "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-07T00:03:40+00:00"
+    },
+    {
+      "title": "Were Sunderland 'lucky' with penalty decisions?",
+      "summary": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-07T00:03:34+00:00"
+    },
+    {
+      "title": "Can anyone catch Arsenal in Premier League title race?",
+      "summary": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T23:45:07+00:00"
+    },
+    {
+      "title": "European football: Betis strike late to seal incredible 6-5 win over Atlético",
+      "summary": "Atlético and Real Madrid drop points in pursuit of Barça Fan clashes mar Dortmund win, Lazio draw with Atalanta Ez Abde struck in the final seconds to earn Real Betis a sensational 6-5 victory at Atlético Madrid in one of the wildest matches in La Liga history. Marc Pubill and Giuliano Simeone fired the hosts into an early two-goal lead but Isco pulled one b",
+      "url": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
       "source": "The Guardian",
-      "publishedAt": "2026-12-06T17:49:50+00:00"
+      "publishedAt": "2026-12-06T23:27:30+00:00"
+    },
+    {
+      "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+      "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T23:27:20+00:00"
+    },
+    {
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T22:06:07+00:00"
+    },
+    {
+      "title": "‘Disguised funding’ and ‘unreliable witnesses’: Premier League’s full verdict on Manchester City’s rule breaches",
+      "summary": "The 958-page document of the commission considering the charges brought against City has shed more light on its findings On Sunday afternoon came the latest instalment in the case overshadowing this football season when the Premier League published a 958-page document containing the “full decision” of an independent judicial commission considering more than ",
+      "url": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-06T22:00:07+00:00"
+    },
+    {
+      "title": "Kroupi on Arsenal's radar - Monday's gossip",
+      "summary": "Arsenal have Eli Junior Kroupi and Antonio Nusa on their radar, Bayern Munich are leading the race for Phil Foden, Chelsea want to keep hold of Estevao, plus more.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T21:38:23+00:00"
+    },
+    {
+      "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+      "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T21:31:26+00:00"
+    },
+    {
+      "title": "Belgium or Germany await Wales in Euro 2028 qualifying",
+      "summary": "Co-hosts Wales will face the winner of the Nations League quarter-final between Belgium and Germany in Euro 2028 qualifying.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T21:05:30+00:00"
+    },
+    {
+      "title": "Hibs & Rangers ready for dry run before Hampden final",
+      "summary": "Hibernian and Rangers meet at Ibrox in the Scottish Premiership on Monday in a dress rehearsal for Sunday's Premier Sports Cup final.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2x6k7n6d3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T20:19:00+00:00"
     },
     {
       "title": "FA Cup second round: Stevenage manager apologises after sorry loss to Exeter",
       "summary": "League Two Exeter win 3-1; Dover 0-5 Leicester; Sunday: Salisbury 0-3 Blackpool; Fylde 2-4 Luton Exeter’s manager, Matt Taylor, hailed his side for a superb performance in knocking League One Stevenage out of the FA Cup with a 3-1 win at St James Park. Having seen off Huddersfield in round one, it was the second time the League Two side had beaten higher-lea",
       "url": "https://www.theguardian.com/football/2026/dec/05/fa-cup-second-round-stevenage-exeter-leyton-orient-shrewsbury-burton",
       "source": "The Guardian",
-      "publishedAt": "2026-12-06T17:14:57+00:00"
+      "publishedAt": "2026-12-06T20:08:33+00:00"
+    },
+    {
+      "title": "Hulme penalty earns Sunderland Tyne-Wear derby victory",
+      "summary": "Trai Hume's first-half penalty gives Sunderland a 1-0 win over Newcastle United in a dramatic Tyne-Wear derby.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T20:00:18+00:00"
+    },
+    {
+      "title": "Fulham twice come from behind to draw with Everton",
+      "summary": "Fulham twice come from behind through goals from Hugo Larsson and Kenny Tete to draw 2-2 with Everton at the Hill Dickinson Stadium.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T20:00:15+00:00"
+    },
+    {
+      "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+      "summary": "Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T20:00:11+00:00"
+    },
+    {
+      "title": "Crewe earn extra-time victory over nine-man Plymouth",
+      "summary": "League Two Crewe advance to the third round of the FA Cup as they beat nine-man Plymouth of League One 3-2 after extra-time.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmvg2p673lg4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T19:55:59+00:00"
+    },
+    {
+      "title": "Players are 'disappointed' and 'frustrated' after Arsenal draw - De Zerbi",
+      "summary": "Tottenham Hotspur head coach Roberto De Zerbi says he is \"disappointed\" his side did not \"win the game\" after a late goal from Arsenal's Gabriel denied Spurs a first north London derby victory since 2022.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwy7rml7z65zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T19:46:28+00:00"
+    },
+    {
+      "title": "Arsenal performance 'incredible' but team must 'improve' - Arteta",
+      "summary": "Arsenal manager Mikel Arteta praises his sides \"incredible\" performance after their 1-1 draw away to Tottenham extends their lead at the top of the Premier League to four points.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T19:30:57+00:00"
+    },
+    {
+      "title": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos",
+      "summary": "Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle full-back came on as a substitute and conceded a penalty before being sent off.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T19:26:15+00:00"
+    },
+    {
+      "title": "O'Neill content with NI's Euro 2028 qualifying group",
+      "summary": "Northern Ireland boss Michael O'Neill says he is \"relatively pleased\" with their five-team Euro 2028 qualifying group that will contain either Netherlands or Portugal.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqp864n998eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T19:25:38+00:00"
+    },
+    {
+      "title": "Man City spent £420m on players after learning of charges verdict",
+      "summary": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T19:23:54+00:00"
+    },
+    {
+      "title": "Tuchel optimistic over Kane’s fitness and England’s Euro 2028 qualifying draw",
+      "summary": "Captain expected to return for Nations League tie with Norway Three Lions could face Sweden in Euro 2028 qualifiers Thomas Tuchel expects Harry Kane to win his race against time to face Norway in March but the head coach admitted it was “painful” to see England’s in-form captain ruled out for several months after having ankle surgery a fortnight ago. Kane ha",
+      "url": "https://www.theguardian.com/football/2026/dec/06/england-sweden-israel-norway-euro-2028-qualifiers-graham-potter",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-06T18:57:30+00:00"
+    },
+    {
+      "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+      "summary": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T18:56:29+00:00"
+    },
+    {
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T18:46:09+00:00"
+    },
+    {
+      "title": "Gabriel rescues derby point for Arsenal after Kudus’s spectacular Spurs strike",
+      "summary": "For the first time in a number of years, Tottenham brought hope into this bitter neighbour spat. They were in form, Roberto De Zerbi’s methods taking effect and the question that burned was whether they could free themselves from Arsenal’s vice-like grip. Mikel Arteta had overseen seven wins and a draw in the previous eight north London derbies. This fixture",
+      "url": "https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-06T18:36:05+00:00"
+    },
+    {
+      "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
+      "summary": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T18:29:57+00:00"
+    },
+    {
+      "title": "Luton score four in FA Cup win over Fylde",
+      "summary": "Jack Wilshere's Luton Town reach the FA Cup third round with a 4-2 victory over National League side Fylde.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T18:26:09+00:00"
+    },
+    {
+      "title": "Co-hosts Scotland draw Denmark & Switzerland in Euro 2028 qualifying",
+      "summary": "Scotland will face Denmark, Switzerland, Latvia and Malta in Euro 2028 qualifying as the co-hosts attempt to reach their own tournament.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwg5r4728r92o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-06T18:06:02+00:00"
     },
     {
       "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
@@ -39,7 +228,7 @@
     },
     {
       "title": "Sunderland take derby glory as 10-man Newcastle rue Amar Dedic antics",
-      "summary": "Fortune has spent much of this season frowning on Sunderland but at least their latest trip to Tyneside proved as reliably therapeutic as usual. The UK has had seven prime ministers since Newcastle last beat their Wearside neighbours in a league match and an extraordinary run stretching back to 2011 continued thanks to a combination of Trai Hume’s decisive p",
+      "summary": "Fortune has spent much of this season frowning on Sunderland, but at least their latest trip to Tyneside proved as reliably therapeutic as usual. The UK has had seven prime ministers since Newcastle last beat their Wearside neighbours in a league match and an extraordinary run stretching back to 2011 continued with a combination of Trai Hume’s decisive penal",
       "url": "https://www.theguardian.com/football/2026/dec/06/newcastle-sunderland-premier-league-match-report",
       "source": "The Guardian",
       "publishedAt": "2026-12-06T16:23:04+00:00"
@@ -52,25 +241,11 @@
       "publishedAt": "2026-12-06T16:15:59+00:00"
     },
     {
-      "title": "Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
-      "summary": "Document says ‘highest level’ at club knew about the scheme City: ruling has ‘clear material errors, of law, principle and fact’ The independent commission that found Manchester City guilty of more than 100 breaches of financial rules in September concluded that at least eight senior figures at the club were aware they were operating a disguised funding sche",
-      "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-06T14:51:44+00:00"
-    },
-    {
       "title": "Blackpool into round three with victory over Salisbury",
       "summary": "Blackpool are into the third round of the FA cup with a 3-0 victory over Salisbury, despite a spirited effort from the sixth-tier side.",
       "url": "https://www.bbc.co.uk/sport/football/videos/cmrlgeyjj9dro?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-06T14:35:30+00:00"
-    },
-    {
-      "title": "All you need to know about 2027 Women's World Cup",
-      "summary": "Our Ask Me Anything team take a look at everything you need to know for the 2027 Women's World Cup.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/clyk6wpppxeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-06T14:08:57+00:00"
     },
     {
       "title": "Championship roundup: Wolves put four past Southampton to go top; Stoke beat QPR",
@@ -80,13 +255,6 @@
       "publishedAt": "2026-12-06T14:07:33+00:00"
     },
     {
-      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-      "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-06T12:58:27+00:00"
-    },
-    {
       "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
       "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
@@ -94,39 +262,11 @@
       "publishedAt": "2026-12-06T11:59:19+00:00"
     },
     {
-      "title": "What does missing World Cup mean for women's football in Scotland?",
-      "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-06T11:31:32+00:00"
-    },
-    {
       "title": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’",
       "summary": "Coventry match kick-off was delayed by 95 minutes Co-owner refuses to say whether family will leave club Avram Glazer has said he did not blame Manchester United fans for trying to stop Saturday’s fixture against Coventry, though the co-owner was “disappointed” by the actions of more than 100 supporters. On Saturday morning, a group of disgruntled fans tried",
       "url": "https://www.theguardian.com/football/2026/dec/06/manchester-united-coventry-protest-glazer-family-jim-ratcliffe",
       "source": "The Guardian",
       "publishedAt": "2026-12-06T10:51:43+00:00"
-    },
-    {
-      "title": "Plymouth Parkway - a Middle East takeover without the millions",
-      "summary": "Plymouth Parkway's Kuwaiti owner Muizz Mirza tells BBC Sport why he feels his model for the club will bring success.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqj9m7zvpk2mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-06T08:35:58+00:00"
-    },
-    {
-      "title": "Wales feel the pain at someone else's party",
-      "summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-06T08:22:02+00:00"
-    },
-    {
-      "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
-      "summary": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-06T08:16:02+00:00"
     },
     {
       "title": "Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça",
@@ -143,46 +283,11 @@
       "publishedAt": "2026-12-06T08:00:50+00:00"
     },
     {
-      "title": "How Kinsky became Tottenham's 'warrior' goalkeeper",
-      "summary": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-06T07:45:34+00:00"
-    },
-    {
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv2d91jn5y9jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-06T06:57:35+00:00"
-    },
-    {
-      "title": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
-      "summary": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-06T00:41:29+00:00"
-    },
-    {
       "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
       "summary": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
       "url": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-05T23:55:17+00:00"
-    },
-    {
-      "title": "'Main man' Calvert-Lewin finding his 'sweet spot'",
-      "summary": "Match of the Day's Jermain Defoe discusses the resurgence of Dominic Calvert-Lewin after the Leeds United striker scored twice in his side's 2-1 win over Ipswich Town.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmvg21042n2qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T23:54:53+00:00"
-    },
-    {
-      "title": "'No other team has our spirit' - Andrews on Man City draw",
-      "summary": "Brentford manager Keith Andrews believes his side showed a \"never say die\" attitude after a late equaliser earned them a point at home against Manchester City.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwj05nlp0nvvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T23:21:46+00:00"
     },
     {
       "title": "European football: Inter salvage point in wild 4-4 draw; Barcelona ease nine points clear",
@@ -192,81 +297,11 @@
       "publishedAt": "2026-12-05T23:10:57+00:00"
     },
     {
-      "title": "Forest and Brighton both miss chances in goalless draw",
-      "summary": "Nottingham Forest and Brighton pick up a point each after a goalless draw at the City Ground in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9p837g6pdx3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T22:46:33+00:00"
-    },
-    {
-      "title": "Calvert-Lewin double sees Leeds overcome Ipswich",
-      "summary": "Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmewv8e0794ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T22:46:16+00:00"
-    },
-    {
-      "title": "Hull end Bournemouth's unbeaten run with ruthless away victory",
-      "summary": "Hull end Bournemouth's 12-game unbeaten run with a goal in each half to win 2-0 at the Vitality Stadium.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c64gn31kq0ywo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T22:45:46+00:00"
-    },
-    {
-      "title": "Villa fight back from three goals down to earn draw against Palace",
-      "summary": "Aston Villa produce a stunning recovery from 3-0 down with 11 minutes left to salvage a point against Crystal Palace.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c68081zp1x78o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T22:45:26+00:00"
-    },
-    {
-      "title": "Chelsea impress in victory over 10-man Liverpool",
-      "summary": "Chelsea register successive Premier League wins for the first time since mid-October after cruising to a 3-0 win over 10-man Liverpool at Stamford Bridge.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwp802gmzl7qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T22:45:10+00:00"
-    },
-    {
-      "title": "Brentford's Igor Thiago snatches late equaliser against Man City",
-      "summary": "A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T22:39:11+00:00"
-    },
-    {
-      "title": "Man Utd claim first win under Pochettino against Coventry",
-      "summary": "Manchester United secure their first Premier League win since August with a decisive 3-1 win against Coventry. Kick-off was delayed by 95 minutes due to an earlier fan protest.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T22:31:04+00:00"
-    },
-    {
       "title": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
       "summary": "Shores breaks 1-1 deadlock in the 73rd minute Ashley Sanchez adds third in 3-1 win over Mexico US finish with 10 after Claire Hutton injury Evelyn Shores scored the go-ahead goal in the 73rd minute as the United States beat Mexico 3-1 to finish third at the Concacaf W Championship on Saturday. Rose Lavelle and Ashley Sanchez also scored for the US, who have ",
       "url": "https://www.theguardian.com/football/2026/dec/05/uswnt-mexico-concacaf-w-championship-third-place-evelyn-shores",
       "source": "The Guardian",
       "publishedAt": "2026-12-05T22:28:32+00:00"
-    },
-    {
-      "title": "Foden future uncertain at Man City - Sunday's gossip",
-      "summary": "Phil Foden faces a battle for his Manchester City future, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T21:55:54+00:00"
-    },
-    {
-      "title": "Chesterfield ease past Cheltenham to progress in the FA Cup",
-      "summary": "Two goals from Josh Koroma help send Chesterfield into the third round of the FA Cup for the fourth time in six years as they swept aside Cheltenham Town.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g7y68v5zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T21:29:11+00:00"
-    },
-    {
-      "title": "Leicester put five past non-league Dover to reach third round",
-      "summary": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T20:10:12+00:00"
     },
     {
       "title": "Wilcox’s fall proves denizens of directors’ box are just as expendable as managers | Jonathan Wilson",
@@ -283,39 +318,11 @@
       "publishedAt": "2026-12-05T19:56:12+00:00"
     },
     {
-      "title": "Brighton’s dip goes on as De Cuyper fails to break Nottingham Forest deadlock",
-      "summary": "Brighton’s Premier League dip continued with a stalemate at Nottingham Forest. After an electric – and freescoring – start to the season, the points and goals have dried up for Fabian Hürzeler’s side. The City Ground draw was their fourth match without a goal and any optimistic hopes of a title challenge took another hit. Maxim De Cuyper struck a post and mi",
-      "url": "https://www.theguardian.com/football/2026/dec/05/nottingham-forest-brighton-premier-league-match-report",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-05T19:51:50+00:00"
-    },
-    {
       "title": "Scottish Premiership: Celtic take over at the top after demolition of St Johnstone",
       "summary": "Hearts put five past St Mirren to maintain challenge Dundee United and Dundee win at the death Celtic stormed back to the top of the Premiership with a 5-1 thrashing of St Johnstone at Celtic Park. Celtic struggled to break down a dogged defence until the 53rd minute when Matty Foulds scored an own goal and Camilo Durán netted a penalty Foulds conceded five ",
       "url": "https://www.theguardian.com/football/2026/dec/05/scottish-premiership-celtic-hearts",
       "source": "The Guardian",
       "publishedAt": "2026-12-05T19:51:30+00:00"
-    },
-    {
-      "title": "Pochettino credits players after 'tough' day",
-      "summary": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the job.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T19:40:41+00:00"
-    },
-    {
-      "title": "Grimsby score stoppage-time winner to beat Oldham",
-      "summary": "Andy Cook scores a stoppage-time winner for Grimsby as they beat Oldham 3-2 in the second round of the FA Cup.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm742wp33013o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T18:34:42+00:00"
-    },
-    {
-      "title": "York put six past Carlisle to reach third round",
-      "summary": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-05T18:31:23+00:00"
     },
     {
       "title": "Xabi Alonso’s Chelsea show true colours at last with Emegha at their beating heart | Jonathan WIlson",
@@ -344,13 +351,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
       "source": "The Guardian",
       "publishedAt": "2026-12-05T14:39:32+00:00"
-    },
-    {
-      "title": "De Zerbi is forging steel and style to offer Spurs hope before Arsenal test",
-      "summary": "Italian manager knows what it is like to watch Tottenham win the derby but champions have fearsome recent record Roberto De Zerbi knows how it feels when the Tottenham Hotspur Stadium is rocking and the team put Arsenal to the sword in the north London derby. The manager was in attendance when it last happened – as a fan. It was May 2022 and the Italian was ",
-      "url": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-05T08:00:21+00:00"
     }
   ]
 }
