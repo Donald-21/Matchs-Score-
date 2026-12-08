@@ -4034,7 +4034,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 15680,
+          "name": "Irfan Peljto",
+          "type": "REFEREE",
+          "nationality": "Bosnia and Herzegovina"
+        }
+      ]
     },
     {
       "area": {
@@ -4093,7 +4100,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 57878,
+          "name": "Andrea Colombo",
+          "type": "REFEREE",
+          "nationality": "Italy"
+        }
+      ]
     },
     {
       "area": {
@@ -31785,5 +31799,5 @@
     }
   ],
   "count": 689,
-  "fetchedAt": "2026-12-08T05:17:05.053663+00:00"
+  "fetchedAt": "2026-12-08T16:59:05.991500+00:00"
 }
