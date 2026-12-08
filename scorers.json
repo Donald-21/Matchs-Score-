@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:46:03.851201+00:00",
+  "generatedAt": "2026-12-08T04:33:02.909693+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -2196,6 +2196,37 @@
         },
         {
           "player": {
+            "id": 157538,
+            "name": "Mateo Pellegrino",
+            "firstName": "Mateo",
+            "lastName": "Pellegrino",
+            "dateOfBirth": "2001-10-22",
+            "nationality": "Argentina",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-19T06:54:16Z"
+          },
+          "team": {
+            "id": 99,
+            "name": "ACF Fiorentina",
+            "shortName": "Fiorentina",
+            "tla": "FIO",
+            "crest": "https://crests.football-data.org/99.png",
+            "address": "Viale Manfredo Fanti 4 Firenze 50137",
+            "website": "http://www.acffiorentina.it",
+            "founded": 1926,
+            "clubColors": "Purple / White",
+            "venue": "Stadio Artemio Franchi",
+            "lastUpdated": "2024-04-09T16:20:54Z"
+          },
+          "playedMatches": 14,
+          "goals": 6,
+          "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 171448,
             "name": "Tijjani Noslin",
             "firstName": "Tijjani",
@@ -2406,9 +2437,9 @@
             "venue": "Sardegna Arena",
             "lastUpdated": "2024-04-09T16:20:43Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 5,
-          "assists": null,
+          "assists": 1,
           "penalties": 1
         },
         {
@@ -2471,37 +2502,6 @@
           "playedMatches": 14,
           "goals": 5,
           "assists": 1,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 128007,
-            "name": "Gustav Isaksen",
-            "firstName": "Gustav",
-            "lastName": "Isaksen",
-            "dateOfBirth": "2001-04-19",
-            "nationality": "Denmark",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-08-19T06:54:16Z"
-          },
-          "team": {
-            "id": 110,
-            "name": "SS Lazio",
-            "shortName": "Lazio",
-            "tla": "LAZ",
-            "crest": "https://crests.football-data.org/110.png",
-            "address": "Via di Santa Cornelia, 1000 Formello 00060",
-            "website": "http://www.sslazio.it",
-            "founded": 1900,
-            "clubColors": "White / Sky Blue",
-            "venue": "Stadio Olimpico",
-            "lastUpdated": "2024-04-09T16:20:32Z"
-          },
-          "playedMatches": 14,
-          "goals": 5,
-          "assists": 2,
           "penalties": null
         }
       ]
@@ -2877,7 +2877,7 @@
             "venue": "Estadio La Rosaleda",
             "lastUpdated": "2022-07-26T17:35:29Z"
           },
-          "playedMatches": 10,
+          "playedMatches": 11,
           "goals": 7,
           "assists": 1,
           "penalties": null
@@ -3008,6 +3008,37 @@
         },
         {
           "player": {
+            "id": 213043,
+            "name": "Isaac",
+            "firstName": "",
+            "lastName": "Isaac Romero",
+            "dateOfBirth": "2000-05-18",
+            "nationality": "Spain",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-09T17:00:06Z"
+          },
+          "team": {
+            "id": 559,
+            "name": "Sevilla FC",
+            "shortName": "Sevilla FC",
+            "tla": "SEV",
+            "crest": "https://crests.football-data.org/559.png",
+            "address": "Calle Sevilla Fútbol Club, s/n Sevilla 41005",
+            "website": "http://www.sevillafc.es",
+            "founded": 1905,
+            "clubColors": "White / Red",
+            "venue": "Estadio Ramón Sánchez Pizjuán",
+            "lastUpdated": "2024-07-29T17:09:57Z"
+          },
+          "playedMatches": 14,
+          "goals": 5,
+          "assists": 2,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 125010,
             "name": "Jude Bellingham",
             "firstName": "Jude",
@@ -3098,37 +3129,6 @@
           "goals": 5,
           "assists": 1,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 2294,
-            "name": "Álex Berenguer",
-            "firstName": "",
-            "lastName": "Álex Berenguer",
-            "dateOfBirth": "1995-07-04",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-08-09T17:00:05Z"
-          },
-          "team": {
-            "id": 77,
-            "name": "Athletic Club",
-            "shortName": "Athletic",
-            "tla": "ATH",
-            "crest": "https://crests.football-data.org/77.png",
-            "address": "Ibaigane, Alameda Mazarredo, 23 Bilbao 48009",
-            "website": "http://www.athletic-club.eus",
-            "founded": 1898,
-            "clubColors": "Red / White / Black",
-            "venue": "San Mamés",
-            "lastUpdated": "2022-03-06T09:31:27Z"
-          },
-          "playedMatches": 15,
-          "goals": 5,
-          "assists": 5,
-          "penalties": 2
         }
       ]
     },
@@ -4731,6 +4731,37 @@
         },
         {
           "player": {
+            "id": 175723,
+            "name": "Dawda Camara",
+            "firstName": "Dawda",
+            "lastName": "Camara",
+            "dateOfBirth": "2002-11-04",
+            "nationality": "Mali",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2023-05-01T19:23:39Z"
+          },
+          "team": {
+            "id": 7822,
+            "name": "FC Alverca",
+            "shortName": "Alverca",
+            "tla": "ALV",
+            "crest": "https://crests.football-data.org/7822.png",
+            "address": "null Alverca do Ribatejo null",
+            "website": "http://www.fcalverca.pt/",
+            "founded": 1939,
+            "clubColors": null,
+            "venue": "Campo Futebol Clube Alverca",
+            "lastUpdated": "2026-10-22T09:44:28Z"
+          },
+          "playedMatches": 9,
+          "goals": 5,
+          "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 1760,
             "name": "André Silva",
             "firstName": "",
@@ -4855,37 +4886,6 @@
         },
         {
           "player": {
-            "id": 175723,
-            "name": "Dawda Camara",
-            "firstName": "Dawda",
-            "lastName": "Camara",
-            "dateOfBirth": "2002-11-04",
-            "nationality": "Mali",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-05-01T19:23:39Z"
-          },
-          "team": {
-            "id": 7822,
-            "name": "FC Alverca",
-            "shortName": "Alverca",
-            "tla": "ALV",
-            "crest": "https://crests.football-data.org/7822.png",
-            "address": "null Alverca do Ribatejo null",
-            "website": "http://www.fcalverca.pt/",
-            "founded": 1939,
-            "clubColors": null,
-            "venue": "Campo Futebol Clube Alverca",
-            "lastUpdated": "2026-10-22T09:44:28Z"
-          },
-          "playedMatches": 8,
-          "goals": 4,
-          "assists": null,
-          "penalties": null
-        },
-        {
-          "player": {
             "id": 249135,
             "name": "Walace",
             "firstName": "",
@@ -4972,7 +4972,7 @@
             "venue": "P.D. Comendador Joaquim de Almeida Freitas",
             "lastUpdated": "2023-03-05T07:40:05Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 3,
           "assists": null,
           "penalties": null
