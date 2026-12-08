@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:33:02.914822+00:00",
+  "generatedAt": "2026-12-08T18:45:39.877032+00:00",
   "competitions": {
     "PL": {
       "competition": "Premier League",
@@ -3672,6 +3672,25 @@
         {
           "position": 15,
           "team": {
+            "id": 94,
+            "name": "Villarreal CF",
+            "shortName": "Villarreal",
+            "tla": "VIL",
+            "crest": "https://crests.football-data.org/94.png"
+          },
+          "playedGames": 6,
+          "form": null,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "points": 9,
+          "goalsFor": 11,
+          "goalsAgainst": 15,
+          "goalDifference": -4
+        },
+        {
+          "position": 16,
+          "team": {
             "id": 5,
             "name": "FC Bayern München",
             "shortName": "Bayern",
@@ -3689,7 +3708,7 @@
           "goalDifference": 6
         },
         {
-          "position": 16,
+          "position": 17,
           "team": {
             "id": 613,
             "name": "Fenerbahçe SK",
@@ -3708,7 +3727,7 @@
           "goalDifference": -4
         },
         {
-          "position": 17,
+          "position": 18,
           "team": {
             "id": 10,
             "name": "VfB Stuttgart",
@@ -3727,7 +3746,7 @@
           "goalDifference": 1
         },
         {
-          "position": 18,
+          "position": 19,
           "team": {
             "id": 78,
             "name": "Club Atlético de Madrid",
@@ -3746,7 +3765,7 @@
           "goalDifference": 1
         },
         {
-          "position": 19,
+          "position": 20,
           "team": {
             "id": 66,
             "name": "Manchester United FC",
@@ -3765,7 +3784,26 @@
           "goalDifference": 0
         },
         {
-          "position": 20,
+          "position": 21,
+          "team": {
+            "id": 5720,
+            "name": "Viking FK",
+            "shortName": "Viking",
+            "tla": "VIK",
+            "crest": "https://crests.football-data.org/5720.png"
+          },
+          "playedGames": 6,
+          "form": null,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "points": 7,
+          "goalsFor": 11,
+          "goalsAgainst": 13,
+          "goalDifference": -2
+        },
+        {
+          "position": 22,
           "team": {
             "id": 5721,
             "name": "FK Bodø/Glimt",
@@ -3784,7 +3822,7 @@
           "goalDifference": -4
         },
         {
-          "position": 21,
+          "position": 23,
           "team": {
             "id": 2016,
             "name": "LASK Linz",
@@ -3803,7 +3841,7 @@
           "goalDifference": 0
         },
         {
-          "position": 22,
+          "position": 24,
           "team": {
             "id": 503,
             "name": "FC Porto",
@@ -3822,7 +3860,7 @@
           "goalDifference": 0
         },
         {
-          "position": 23,
+          "position": 25,
           "team": {
             "id": 721,
             "name": "RB Leipzig",
@@ -3841,26 +3879,7 @@
           "goalDifference": -4
         },
         {
-          "position": 24,
-          "team": {
-            "id": 94,
-            "name": "Villarreal CF",
-            "shortName": "Villarreal",
-            "tla": "VIL",
-            "crest": "https://crests.football-data.org/94.png"
-          },
-          "playedGames": 5,
-          "form": null,
-          "won": 2,
-          "draw": 0,
-          "lost": 3,
-          "points": 6,
-          "goalsFor": 9,
-          "goalsAgainst": 14,
-          "goalDifference": -5
-        },
-        {
-          "position": 25,
+          "position": 26,
           "team": {
             "id": 100,
             "name": "AS Roma",
@@ -3879,7 +3898,7 @@
           "goalDifference": 2
         },
         {
-          "position": 26,
+          "position": 27,
           "team": {
             "id": 1887,
             "name": "FK Shakhtar Donetsk",
@@ -3896,25 +3915,6 @@
           "goalsFor": 4,
           "goalsAgainst": 5,
           "goalDifference": -1
-        },
-        {
-          "position": 27,
-          "team": {
-            "id": 5720,
-            "name": "Viking FK",
-            "shortName": "Viking",
-            "tla": "VIK",
-            "crest": "https://crests.football-data.org/5720.png"
-          },
-          "playedGames": 5,
-          "form": null,
-          "won": 1,
-          "draw": 1,
-          "lost": 3,
-          "points": 4,
-          "goalsFor": 9,
-          "goalsAgainst": 12,
-          "goalDifference": -3
         },
         {
           "position": 28,
@@ -4001,15 +4001,15 @@
             "tla": "FEY",
             "crest": "https://crests.football-data.org/675.png"
           },
-          "playedGames": 5,
+          "playedGames": 6,
           "form": null,
           "won": 1,
           "draw": 0,
-          "lost": 4,
+          "lost": 5,
           "points": 3,
-          "goalsFor": 4,
-          "goalsAgainst": 12,
-          "goalDifference": -8
+          "goalsFor": 5,
+          "goalsAgainst": 14,
+          "goalDifference": -9
         },
         {
           "position": 33,
@@ -4020,15 +4020,15 @@
             "tla": "SAB",
             "crest": "https://crests.football-data.org/10233.png"
           },
-          "playedGames": 5,
+          "playedGames": 6,
           "form": null,
           "won": 1,
           "draw": 0,
-          "lost": 4,
+          "lost": 5,
           "points": 3,
-          "goalsFor": 5,
-          "goalsAgainst": 14,
-          "goalDifference": -9
+          "goalsFor": 6,
+          "goalsAgainst": 16,
+          "goalDifference": -10
         },
         {
           "position": 34,
