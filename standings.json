@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:58:58.970163+00:00",
+  "generatedAt": "2026-12-09T21:19:44.861518+00:00",
   "competitions": {
     "PL": {
       "competition": "Premier League",
@@ -1685,6 +1685,25 @@
         {
           "position": 6,
           "team": {
+            "id": 77,
+            "name": "Athletic Club",
+            "shortName": "Athletic",
+            "tla": "ATH",
+            "crest": "https://crests.football-data.org/77.png"
+          },
+          "playedGames": 15,
+          "form": null,
+          "won": 6,
+          "draw": 5,
+          "lost": 4,
+          "points": 23,
+          "goalsFor": 25,
+          "goalsAgainst": 16,
+          "goalDifference": 9
+        },
+        {
+          "position": 7,
+          "team": {
             "id": 92,
             "name": "Real Sociedad de Fútbol",
             "shortName": "Real Sociedad",
@@ -1702,7 +1721,7 @@
           "goalDifference": -8
         },
         {
-          "position": 7,
+          "position": 8,
           "team": {
             "id": 94,
             "name": "Villarreal CF",
@@ -1718,25 +1737,6 @@
           "points": 21,
           "goalsFor": 24,
           "goalsAgainst": 20,
-          "goalDifference": 4
-        },
-        {
-          "position": 8,
-          "team": {
-            "id": 77,
-            "name": "Athletic Club",
-            "shortName": "Athletic",
-            "tla": "ATH",
-            "crest": "https://crests.football-data.org/77.png"
-          },
-          "playedGames": 14,
-          "form": null,
-          "won": 5,
-          "draw": 5,
-          "lost": 4,
-          "points": 20,
-          "goalsFor": 20,
-          "goalsAgainst": 16,
           "goalDifference": 4
         },
         {
@@ -1824,15 +1824,15 @@
             "tla": "RAY",
             "crest": "https://crests.football-data.org/87.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "form": null,
           "won": 5,
           "draw": 3,
-          "lost": 6,
+          "lost": 7,
           "points": 18,
           "goalsFor": 18,
-          "goalsAgainst": 23,
-          "goalDifference": -5
+          "goalsAgainst": 28,
+          "goalDifference": -10
         },
         {
           "position": 14,
@@ -2208,7 +2208,7 @@
             "name": "Le Mans FC",
             "shortName": "Le Mans",
             "tla": "LMF",
-            "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
+            "crest": "https://crests.football-data.org/535.png"
           },
           "playedGames": 13,
           "form": null,
@@ -3406,6 +3406,25 @@
         {
           "position": 1,
           "team": {
+            "id": 86,
+            "name": "Real Madrid CF",
+            "shortName": "Real Madrid",
+            "tla": "RMA",
+            "crest": "https://crests.football-data.org/86.png"
+          },
+          "playedGames": 6,
+          "form": null,
+          "won": 6,
+          "draw": 0,
+          "lost": 0,
+          "points": 18,
+          "goalsFor": 22,
+          "goalsAgainst": 10,
+          "goalDifference": 12
+        },
+        {
+          "position": 2,
+          "team": {
             "id": 81,
             "name": "FC Barcelona",
             "shortName": "Barça",
@@ -3421,25 +3440,6 @@
           "goalsFor": 20,
           "goalsAgainst": 8,
           "goalDifference": 12
-        },
-        {
-          "position": 2,
-          "team": {
-            "id": 86,
-            "name": "Real Madrid CF",
-            "shortName": "Real Madrid",
-            "tla": "RMA",
-            "crest": "https://crests.football-data.org/86.png"
-          },
-          "playedGames": 5,
-          "form": null,
-          "won": 5,
-          "draw": 0,
-          "lost": 0,
-          "points": 15,
-          "goalsFor": 18,
-          "goalsAgainst": 8,
-          "goalDifference": 10
         },
         {
           "position": 3,
@@ -3469,12 +3469,12 @@
             "tla": "COM",
             "crest": "https://crests.football-data.org/7397.png"
           },
-          "playedGames": 5,
+          "playedGames": 6,
           "form": null,
           "won": 4,
-          "draw": 0,
+          "draw": 1,
           "lost": 1,
-          "points": 12,
+          "points": 13,
           "goalsFor": 20,
           "goalsAgainst": 6,
           "goalDifference": 14
@@ -3488,12 +3488,12 @@
             "tla": "LIV",
             "crest": "https://crests.football-data.org/64.png"
           },
-          "playedGames": 5,
+          "playedGames": 6,
           "form": null,
           "won": 4,
-          "draw": 0,
+          "draw": 1,
           "lost": 1,
-          "points": 12,
+          "points": 13,
           "goalsFor": 17,
           "goalsAgainst": 10,
           "goalDifference": 7
@@ -3507,12 +3507,12 @@
             "tla": "BET",
             "crest": "https://crests.football-data.org/90.png"
           },
-          "playedGames": 5,
+          "playedGames": 6,
           "form": null,
           "won": 4,
-          "draw": 0,
+          "draw": 1,
           "lost": 1,
-          "points": 12,
+          "points": 13,
           "goalsFor": 10,
           "goalsAgainst": 6,
           "goalDifference": 4
@@ -3520,20 +3520,20 @@
         {
           "position": 7,
           "team": {
-            "id": 57,
-            "name": "Arsenal FC",
-            "shortName": "Arsenal",
-            "tla": "ARS",
-            "crest": "https://crests.football-data.org/57.png"
+            "id": 108,
+            "name": "FC Internazionale Milano",
+            "shortName": "Inter",
+            "tla": "INT",
+            "crest": "https://crests.football-data.org/108.png"
           },
-          "playedGames": 5,
+          "playedGames": 6,
           "form": null,
-          "won": 3,
-          "draw": 2,
-          "lost": 0,
-          "points": 11,
-          "goalsFor": 9,
-          "goalsAgainst": 4,
+          "won": 4,
+          "draw": 0,
+          "lost": 2,
+          "points": 12,
+          "goalsFor": 11,
+          "goalsAgainst": 6,
           "goalDifference": 5
         },
         {
@@ -3558,6 +3558,44 @@
         {
           "position": 9,
           "team": {
+            "id": 57,
+            "name": "Arsenal FC",
+            "shortName": "Arsenal",
+            "tla": "ARS",
+            "crest": "https://crests.football-data.org/57.png"
+          },
+          "playedGames": 6,
+          "form": null,
+          "won": 3,
+          "draw": 2,
+          "lost": 1,
+          "points": 11,
+          "goalsFor": 11,
+          "goalsAgainst": 8,
+          "goalDifference": 3
+        },
+        {
+          "position": 10,
+          "team": {
+            "id": 613,
+            "name": "Fenerbahçe SK",
+            "shortName": "Fenerbahçe",
+            "tla": "FEN",
+            "crest": "https://crests.football-data.org/613.png"
+          },
+          "playedGames": 6,
+          "form": null,
+          "won": 3,
+          "draw": 2,
+          "lost": 1,
+          "points": 11,
+          "goalsFor": 8,
+          "goalsAgainst": 11,
+          "goalDifference": -3
+        },
+        {
+          "position": 11,
+          "team": {
             "id": 58,
             "name": "Aston Villa FC",
             "shortName": "Aston Villa",
@@ -3575,7 +3613,7 @@
           "goalDifference": 5
         },
         {
-          "position": 10,
+          "position": 12,
           "team": {
             "id": 65,
             "name": "Manchester City FC",
@@ -3594,7 +3632,26 @@
           "goalDifference": 4
         },
         {
-          "position": 11,
+          "position": 13,
+          "team": {
+            "id": 78,
+            "name": "Club Atlético de Madrid",
+            "shortName": "Atleti",
+            "tla": "ATL",
+            "crest": "https://crests.football-data.org/78.png"
+          },
+          "playedGames": 6,
+          "form": null,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "points": 10,
+          "goalsFor": 7,
+          "goalsAgainst": 5,
+          "goalDifference": 2
+        },
+        {
+          "position": 14,
           "team": {
             "id": 4,
             "name": "Borussia Dortmund",
@@ -3602,18 +3659,18 @@
             "tla": "BVB",
             "crest": "https://crests.football-data.org/4.png"
           },
-          "playedGames": 5,
+          "playedGames": 6,
           "form": null,
           "won": 3,
           "draw": 1,
-          "lost": 1,
+          "lost": 2,
           "points": 10,
           "goalsFor": 8,
-          "goalsAgainst": 6,
-          "goalDifference": 2
+          "goalsAgainst": 7,
+          "goalDifference": 1
         },
         {
-          "position": 12,
+          "position": 15,
           "team": {
             "id": 610,
             "name": "Galatasaray SK",
@@ -3632,26 +3689,7 @@
           "goalDifference": 0
         },
         {
-          "position": 13,
-          "team": {
-            "id": 108,
-            "name": "FC Internazionale Milano",
-            "shortName": "Inter",
-            "tla": "INT",
-            "crest": "https://crests.football-data.org/108.png"
-          },
-          "playedGames": 5,
-          "form": null,
-          "won": 3,
-          "draw": 0,
-          "lost": 2,
-          "points": 9,
-          "goalsFor": 10,
-          "goalsAgainst": 6,
-          "goalDifference": 4
-        },
-        {
-          "position": 14,
+          "position": 16,
           "team": {
             "id": 851,
             "name": "Club Brugge KV",
@@ -3670,7 +3708,7 @@
           "goalDifference": 0
         },
         {
-          "position": 15,
+          "position": 17,
           "team": {
             "id": 94,
             "name": "Villarreal CF",
@@ -3689,7 +3727,7 @@
           "goalDifference": -3
         },
         {
-          "position": 16,
+          "position": 18,
           "team": {
             "id": 5,
             "name": "FC Bayern München",
@@ -3708,7 +3746,7 @@
           "goalDifference": 4
         },
         {
-          "position": 17,
+          "position": 19,
           "team": {
             "id": 66,
             "name": "Manchester United FC",
@@ -3727,26 +3765,45 @@
           "goalDifference": 0
         },
         {
-          "position": 18,
+          "position": 20,
           "team": {
-            "id": 613,
-            "name": "Fenerbahçe SK",
-            "shortName": "Fenerbahçe",
-            "tla": "FEN",
-            "crest": "https://crests.football-data.org/613.png"
+            "id": 1887,
+            "name": "FK Shakhtar Donetsk",
+            "shortName": "Shaktar",
+            "tla": "SHD",
+            "crest": "https://crests.football-data.org/1887.png"
           },
-          "playedGames": 5,
+          "playedGames": 6,
           "form": null,
           "won": 2,
-          "draw": 2,
-          "lost": 1,
-          "points": 8,
+          "draw": 1,
+          "lost": 3,
+          "points": 7,
           "goalsFor": 7,
-          "goalsAgainst": 11,
-          "goalDifference": -4
+          "goalsAgainst": 5,
+          "goalDifference": 2
         },
         {
-          "position": 19,
+          "position": 21,
+          "team": {
+            "id": 503,
+            "name": "FC Porto",
+            "shortName": "Porto",
+            "tla": "FCP",
+            "crest": "https://crests.football-data.org/503.png"
+          },
+          "playedGames": 6,
+          "form": null,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "points": 7,
+          "goalsFor": 7,
+          "goalsAgainst": 7,
+          "goalDifference": 0
+        },
+        {
+          "position": 21,
           "team": {
             "id": 10,
             "name": "VfB Stuttgart",
@@ -3754,37 +3811,18 @@
             "tla": "VFB",
             "crest": "https://crests.football-data.org/10.png"
           },
-          "playedGames": 5,
+          "playedGames": 6,
           "form": null,
           "won": 2,
           "draw": 1,
-          "lost": 2,
+          "lost": 3,
           "points": 7,
           "goalsFor": 7,
-          "goalsAgainst": 6,
-          "goalDifference": 1
+          "goalsAgainst": 7,
+          "goalDifference": 0
         },
         {
-          "position": 20,
-          "team": {
-            "id": 78,
-            "name": "Club Atlético de Madrid",
-            "shortName": "Atleti",
-            "tla": "ATL",
-            "crest": "https://crests.football-data.org/78.png"
-          },
-          "playedGames": 5,
-          "form": null,
-          "won": 2,
-          "draw": 1,
-          "lost": 2,
-          "points": 7,
-          "goalsFor": 6,
-          "goalsAgainst": 5,
-          "goalDifference": 1
-        },
-        {
-          "position": 21,
+          "position": 23,
           "team": {
             "id": 5720,
             "name": "Viking FK",
@@ -3803,7 +3841,7 @@
           "goalDifference": -2
         },
         {
-          "position": 22,
+          "position": 24,
           "team": {
             "id": 113,
             "name": "SSC Napoli",
@@ -3822,7 +3860,7 @@
           "goalDifference": -4
         },
         {
-          "position": 23,
+          "position": 25,
           "team": {
             "id": 721,
             "name": "RB Leipzig",
@@ -3841,7 +3879,26 @@
           "goalDifference": -4
         },
         {
-          "position": 24,
+          "position": 26,
+          "team": {
+            "id": 521,
+            "name": "Lille OSC",
+            "shortName": "Lille",
+            "tla": "LIL",
+            "crest": "https://crests.football-data.org/521.png"
+          },
+          "playedGames": 6,
+          "form": null,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "points": 7,
+          "goalsFor": 7,
+          "goalsAgainst": 11,
+          "goalDifference": -4
+        },
+        {
+          "position": 27,
           "team": {
             "id": 5721,
             "name": "FK Bodø/Glimt",
@@ -3849,18 +3906,18 @@
             "tla": "FK",
             "crest": "https://crests.football-data.org/5721.png"
           },
-          "playedGames": 5,
+          "playedGames": 6,
           "form": null,
           "won": 2,
           "draw": 1,
-          "lost": 2,
+          "lost": 3,
           "points": 7,
           "goalsFor": 5,
-          "goalsAgainst": 9,
-          "goalDifference": -4
+          "goalsAgainst": 11,
+          "goalDifference": -6
         },
         {
-          "position": 25,
+          "position": 28,
           "team": {
             "id": 100,
             "name": "AS Roma",
@@ -3879,7 +3936,7 @@
           "goalDifference": 2
         },
         {
-          "position": 26,
+          "position": 29,
           "team": {
             "id": 2016,
             "name": "LASK Linz",
@@ -3887,56 +3944,37 @@
             "tla": "LIN",
             "crest": "https://crests.football-data.org/2016.png"
           },
-          "playedGames": 5,
+          "playedGames": 6,
           "form": null,
           "won": 2,
           "draw": 0,
-          "lost": 3,
+          "lost": 4,
           "points": 6,
           "goalsFor": 10,
-          "goalsAgainst": 10,
-          "goalDifference": 0
-        },
-        {
-          "position": 27,
-          "team": {
-            "id": 503,
-            "name": "FC Porto",
-            "shortName": "Porto",
-            "tla": "FCP",
-            "crest": "https://crests.football-data.org/503.png"
-          },
-          "playedGames": 5,
-          "form": null,
-          "won": 2,
-          "draw": 0,
-          "lost": 3,
-          "points": 6,
-          "goalsFor": 7,
-          "goalsAgainst": 7,
-          "goalDifference": 0
-        },
-        {
-          "position": 28,
-          "team": {
-            "id": 1887,
-            "name": "FK Shakhtar Donetsk",
-            "shortName": "Shaktar",
-            "tla": "SHD",
-            "crest": "https://crests.football-data.org/1887.png"
-          },
-          "playedGames": 5,
-          "form": null,
-          "won": 1,
-          "draw": 1,
-          "lost": 3,
-          "points": 4,
-          "goalsFor": 4,
-          "goalsAgainst": 5,
+          "goalsAgainst": 11,
           "goalDifference": -1
         },
         {
-          "position": 29,
+          "position": 30,
+          "team": {
+            "id": 546,
+            "name": "Racing Club de Lens",
+            "shortName": "RC Lens",
+            "tla": "RCL",
+            "crest": "https://crests.football-data.org/546.png"
+          },
+          "playedGames": 6,
+          "form": null,
+          "won": 2,
+          "draw": 0,
+          "lost": 4,
+          "points": 6,
+          "goalsFor": 7,
+          "goalsAgainst": 19,
+          "goalDifference": -12
+        },
+        {
+          "position": 31,
           "team": {
             "id": 930,
             "name": "SK Slavia Praha",
@@ -3955,26 +3993,7 @@
           "goalDifference": -3
         },
         {
-          "position": 30,
-          "team": {
-            "id": 521,
-            "name": "Lille OSC",
-            "shortName": "Lille",
-            "tla": "LIL",
-            "crest": "https://crests.football-data.org/521.png"
-          },
-          "playedGames": 5,
-          "form": null,
-          "won": 1,
-          "draw": 1,
-          "lost": 3,
-          "points": 4,
-          "goalsFor": 6,
-          "goalsAgainst": 11,
-          "goalDifference": -5
-        },
-        {
-          "position": 31,
+          "position": 32,
           "team": {
             "id": 674,
             "name": "PSV",
@@ -3982,18 +4001,18 @@
             "tla": "PSV",
             "crest": "https://crests.football-data.org/674.png"
           },
-          "playedGames": 5,
+          "playedGames": 6,
           "form": null,
           "won": 1,
           "draw": 1,
-          "lost": 3,
+          "lost": 4,
           "points": 4,
           "goalsFor": 4,
-          "goalsAgainst": 9,
-          "goalDifference": -5
+          "goalsAgainst": 10,
+          "goalDifference": -6
         },
         {
-          "position": 32,
+          "position": 33,
           "team": {
             "id": 1899,
             "name": "PAE AEK",
@@ -4012,7 +4031,7 @@
           "goalDifference": -7
         },
         {
-          "position": 33,
+          "position": 34,
           "team": {
             "id": 675,
             "name": "Feyenoord Rotterdam",
@@ -4031,7 +4050,7 @@
           "goalDifference": -9
         },
         {
-          "position": 34,
+          "position": 35,
           "team": {
             "id": 10233,
             "name": "Sabah FK",
@@ -4050,25 +4069,6 @@
           "goalDifference": -11
         },
         {
-          "position": 35,
-          "team": {
-            "id": 546,
-            "name": "Racing Club de Lens",
-            "shortName": "RC Lens",
-            "tla": "RCL",
-            "crest": "https://crests.football-data.org/546.png"
-          },
-          "playedGames": 5,
-          "form": null,
-          "won": 1,
-          "draw": 0,
-          "lost": 4,
-          "points": 3,
-          "goalsFor": 5,
-          "goalsAgainst": 19,
-          "goalDifference": -14
-        },
-        {
           "position": 36,
           "team": {
             "id": 7509,
@@ -4077,15 +4077,15 @@
             "tla": "SBA",
             "crest": "https://crests.football-data.org/7509.png"
           },
-          "playedGames": 5,
+          "playedGames": 6,
           "form": null,
           "won": 0,
           "draw": 0,
-          "lost": 5,
+          "lost": 6,
           "points": 0,
           "goalsFor": 1,
-          "goalsAgainst": 19,
-          "goalDifference": -18
+          "goalsAgainst": 22,
+          "goalDifference": -21
         }
       ]
     },

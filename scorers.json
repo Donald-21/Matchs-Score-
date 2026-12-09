@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:58:58.966551+00:00",
+  "generatedAt": "2026-12-09T21:19:44.854519+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -3008,6 +3008,37 @@
         },
         {
           "player": {
+            "id": 2294,
+            "name": "Álex Berenguer",
+            "firstName": "",
+            "lastName": "Álex Berenguer",
+            "dateOfBirth": "1995-07-04",
+            "nationality": "Spain",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-09T17:00:05Z"
+          },
+          "team": {
+            "id": 77,
+            "name": "Athletic Club",
+            "shortName": "Athletic",
+            "tla": "ATH",
+            "crest": "https://crests.football-data.org/77.png",
+            "address": "Ibaigane, Alameda Mazarredo, 23 Bilbao 48009",
+            "website": "http://www.athletic-club.eus",
+            "founded": 1898,
+            "clubColors": "Red / White / Black",
+            "venue": "San Mamés",
+            "lastUpdated": "2022-03-06T09:31:27Z"
+          },
+          "playedMatches": 15,
+          "goals": 6,
+          "assists": 6,
+          "penalties": 2
+        },
+        {
+          "player": {
             "id": 213043,
             "name": "Isaac",
             "firstName": "",
@@ -3097,37 +3128,6 @@
           "playedMatches": 16,
           "goals": 5,
           "assists": 3,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 180282,
-            "name": "Brugui",
-            "firstName": "",
-            "lastName": "Roger Brugué",
-            "dateOfBirth": "1996-11-04",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2024-08-25T09:45:46Z"
-          },
-          "team": {
-            "id": 88,
-            "name": "Levante UD",
-            "shortName": "Levante",
-            "tla": "LEV",
-            "crest": "https://crests.football-data.org/88.png",
-            "address": "Calle San Vicente de Paúl, 44 Valencia 46019",
-            "website": "http://www.levanteud.com",
-            "founded": 1909,
-            "clubColors": "Crimson / Blue",
-            "venue": "Estadio Ciudad de Valencia",
-            "lastUpdated": "2024-07-29T17:11:36Z"
-          },
-          "playedMatches": 14,
-          "goals": 5,
-          "assists": 1,
           "penalties": null
         }
       ]
@@ -5642,6 +5642,37 @@
       "scorers": [
         {
           "player": {
+            "id": 3374,
+            "name": "Kylian Mbappé",
+            "firstName": "Kylian",
+            "lastName": "Mbappé",
+            "dateOfBirth": "1998-12-20",
+            "nationality": "France",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T11:16:30Z"
+          },
+          "team": {
+            "id": 86,
+            "name": "Real Madrid CF",
+            "shortName": "Real Madrid",
+            "tla": "RMA",
+            "crest": "https://crests.football-data.org/86.png",
+            "address": "Avenida Concha Espina, 1 Madrid 28036",
+            "website": "http://www.realmadrid.com",
+            "founded": 1902,
+            "clubColors": "White / Purple",
+            "venue": "Estadio Santiago Bernabéu",
+            "lastUpdated": "2022-02-19T08:59:31Z"
+          },
+          "playedMatches": 6,
+          "goals": 8,
+          "assists": 2,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 177321,
             "name": "Nicolo Tresoldi",
             "firstName": "Nicolo",
@@ -5670,37 +5701,6 @@
           "goals": 6,
           "assists": null,
           "penalties": 2
-        },
-        {
-          "player": {
-            "id": 3374,
-            "name": "Kylian Mbappé",
-            "firstName": "Kylian",
-            "lastName": "Mbappé",
-            "dateOfBirth": "1998-12-20",
-            "nationality": "France",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:30Z"
-          },
-          "team": {
-            "id": 86,
-            "name": "Real Madrid CF",
-            "shortName": "Real Madrid",
-            "tla": "RMA",
-            "crest": "https://crests.football-data.org/86.png",
-            "address": "Avenida Concha Espina, 1 Madrid 28036",
-            "website": "http://www.realmadrid.com",
-            "founded": 1902,
-            "clubColors": "White / Purple",
-            "venue": "Estadio Santiago Bernabéu",
-            "lastUpdated": "2022-02-19T08:59:31Z"
-          },
-          "playedMatches": 5,
-          "goals": 6,
-          "assists": 2,
-          "penalties": null
         },
         {
           "player": {
@@ -5790,7 +5790,7 @@
             "venue": "Stadio Giuseppe Sinigaglia",
             "lastUpdated": "2025-02-17T16:52:41Z"
           },
-          "playedMatches": 5,
+          "playedMatches": 6,
           "goals": 6,
           "assists": 1,
           "penalties": null
@@ -5883,7 +5883,7 @@
             "venue": "Signal Iduna Park",
             "lastUpdated": "2022-02-25T16:50:16Z"
           },
-          "playedMatches": 5,
+          "playedMatches": 6,
           "goals": 4,
           "assists": null,
           "penalties": 1
@@ -5914,7 +5914,7 @@
             "venue": "Mercedes-Benz Arena",
             "lastUpdated": "2026-01-26T10:51:52Z"
           },
-          "playedMatches": 5,
+          "playedMatches": 6,
           "goals": 4,
           "assists": null,
           "penalties": null
@@ -6131,7 +6131,38 @@
             "venue": "Estadio Santiago Bernabéu",
             "lastUpdated": "2022-02-19T08:59:31Z"
           },
-          "playedMatches": 5,
+          "playedMatches": 6,
+          "goals": 3,
+          "assists": 1,
+          "penalties": null
+        },
+        {
+          "player": {
+            "id": 119460,
+            "name": "Ayase Ueda",
+            "firstName": "Ayase",
+            "lastName": "Ueda",
+            "dateOfBirth": "1998-08-28",
+            "nationality": "Japan",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": 36,
+            "lastUpdated": "2026-06-03T10:06:38Z"
+          },
+          "team": {
+            "id": 521,
+            "name": "Lille OSC",
+            "shortName": "Lille",
+            "tla": "LIL",
+            "crest": "https://crests.football-data.org/521.png",
+            "address": "Grand Rue 59, 780 Camphin-en-Pévèle Lille null",
+            "website": "http://www.losc.fr",
+            "founded": 1944,
+            "clubColors": "White / Red",
+            "venue": "Stade Pierre-Mauroy",
+            "lastUpdated": "2024-07-29T17:19:48Z"
+          },
+          "playedMatches": 4,
           "goals": 3,
           "assists": null,
           "penalties": null
@@ -6223,37 +6254,6 @@
             "clubColors": "Red / White",
             "venue": "Anfield",
             "lastUpdated": "2022-02-10T19:30:22Z"
-          },
-          "playedMatches": 5,
-          "goals": 3,
-          "assists": null,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 33154,
-            "name": "Ferrán Torres",
-            "firstName": "",
-            "lastName": "Ferran Torres",
-            "dateOfBirth": "2000-02-29",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-08-09T17:00:05Z"
-          },
-          "team": {
-            "id": 524,
-            "name": "Paris Saint-Germain FC",
-            "shortName": "PSG",
-            "tla": "PSG",
-            "crest": "https://crests.football-data.org/524.png",
-            "address": "24, rue de Commandant Guibaud Paris 7501",
-            "website": "http://www.psg.fr",
-            "founded": 1904,
-            "clubColors": "Red / Blue / White",
-            "venue": "Parc des Princes",
-            "lastUpdated": "2022-02-10T19:07:11Z"
           },
           "playedMatches": 6,
           "goals": 3,
