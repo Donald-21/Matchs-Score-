@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:45:39.872120+00:00",
+  "generatedAt": "2026-12-09T05:58:58.966551+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -659,7 +659,7 @@
             "lastUpdated": "2022-02-19T08:58:41Z"
           },
           "playedMatches": 7,
-          "goals": 15,
+          "goals": 16,
           "assists": null,
           "penalties": null
         },
@@ -690,7 +690,7 @@
             "lastUpdated": "2022-02-19T08:59:02Z"
           },
           "playedMatches": 9,
-          "goals": 12,
+          "goals": 13,
           "assists": 3,
           "penalties": 3
         },
@@ -724,6 +724,37 @@
           "goals": 11,
           "assists": 1,
           "penalties": null
+        },
+        {
+          "player": {
+            "id": 176016,
+            "name": "August Priske",
+            "firstName": "August",
+            "lastName": "Priske",
+            "dateOfBirth": "2004-03-23",
+            "nationality": "Denmark",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-04-22T09:42:10Z"
+          },
+          "team": {
+            "id": 332,
+            "name": "Birmingham City FC",
+            "shortName": "Birmingham",
+            "tla": "BIR",
+            "crest": "https://crests.football-data.org/332.png",
+            "address": "St. Andrew's Stadium Birmingham B9 4RL",
+            "website": "http://www.bcfc.com",
+            "founded": 1875,
+            "clubColors": "Blue / White",
+            "venue": "St Andrew's Trillion Trophy Stadium",
+            "lastUpdated": "2022-02-20T08:43:10Z"
+          },
+          "playedMatches": 7,
+          "goals": 9,
+          "assists": 1,
+          "penalties": 1
         },
         {
           "player": {
@@ -786,37 +817,6 @@
           "goals": 8,
           "assists": 1,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 176016,
-            "name": "August Priske",
-            "firstName": "August",
-            "lastName": "Priske",
-            "dateOfBirth": "2004-03-23",
-            "nationality": "Denmark",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-04-22T09:42:10Z"
-          },
-          "team": {
-            "id": 332,
-            "name": "Birmingham City FC",
-            "shortName": "Birmingham",
-            "tla": "BIR",
-            "crest": "https://crests.football-data.org/332.png",
-            "address": "St. Andrew's Stadium Birmingham B9 4RL",
-            "website": "http://www.bcfc.com",
-            "founded": 1875,
-            "clubColors": "Blue / White",
-            "venue": "St Andrew's Trillion Trophy Stadium",
-            "lastUpdated": "2022-02-20T08:43:10Z"
-          },
-          "playedMatches": 7,
-          "goals": 8,
-          "assists": 1,
-          "penalties": 1
         },
         {
           "player": {
@@ -1037,6 +1037,37 @@
         },
         {
           "player": {
+            "id": 38373,
+            "name": "Aune Heggebø",
+            "firstName": "Aune",
+            "lastName": "Heggebø",
+            "dateOfBirth": "2001-07-29",
+            "nationality": "Norway",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": 19,
+            "lastUpdated": "2025-10-15T09:42:36Z"
+          },
+          "team": {
+            "id": 74,
+            "name": "West Bromwich Albion FC",
+            "shortName": "West Brom",
+            "tla": "WBA",
+            "crest": "https://crests.football-data.org/74.png",
+            "address": "The Hawthorns West Bromwich B71 4LF",
+            "website": "http://www.wba.co.uk",
+            "founded": 1879,
+            "clubColors": "White / Navy Blue",
+            "venue": "The Hawthorns",
+            "lastUpdated": "2022-02-19T09:11:36Z"
+          },
+          "playedMatches": 6,
+          "goals": 6,
+          "assists": 2,
+          "penalties": 1
+        },
+        {
+          "player": {
             "id": 170340,
             "name": "Yousef Salech",
             "firstName": "Yousef",
@@ -1063,7 +1094,7 @@
           },
           "playedMatches": 7,
           "goals": 6,
-          "assists": 1,
+          "assists": 2,
           "penalties": null
         },
         {
@@ -1096,37 +1127,6 @@
           "goals": 6,
           "assists": 2,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 38373,
-            "name": "Aune Heggebø",
-            "firstName": "Aune",
-            "lastName": "Heggebø",
-            "dateOfBirth": "2001-07-29",
-            "nationality": "Norway",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": 19,
-            "lastUpdated": "2025-10-15T09:42:36Z"
-          },
-          "team": {
-            "id": 74,
-            "name": "West Bromwich Albion FC",
-            "shortName": "West Brom",
-            "tla": "WBA",
-            "crest": "https://crests.football-data.org/74.png",
-            "address": "The Hawthorns West Bromwich B71 4LF",
-            "website": "http://www.wba.co.uk",
-            "founded": 1879,
-            "clubColors": "White / Navy Blue",
-            "venue": "The Hawthorns",
-            "lastUpdated": "2022-02-19T09:11:36Z"
-          },
-          "playedMatches": 6,
-          "goals": 5,
-          "assists": 2,
-          "penalties": 1
         },
         {
           "player": {
@@ -5642,6 +5642,37 @@
       "scorers": [
         {
           "player": {
+            "id": 177321,
+            "name": "Nicolo Tresoldi",
+            "firstName": "Nicolo",
+            "lastName": "Tresoldi",
+            "dateOfBirth": "2004-08-20",
+            "nationality": "Italy",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-27T20:30:33Z"
+          },
+          "team": {
+            "id": 851,
+            "name": "Club Brugge KV",
+            "shortName": "Club Brugge",
+            "tla": "BRU",
+            "crest": "https://crests.football-data.org/851.png",
+            "address": "Olympialaan 74 Brugge 8200",
+            "website": "http://www.clubbrugge.be",
+            "founded": 1894,
+            "clubColors": "Blue / Black",
+            "venue": "Jan Breydelstadion",
+            "lastUpdated": "2025-12-12T17:33:04Z"
+          },
+          "playedMatches": 6,
+          "goals": 6,
+          "assists": null,
+          "penalties": 2
+        },
+        {
+          "player": {
             "id": 3374,
             "name": "Kylian Mbappé",
             "firstName": "Kylian",
@@ -5673,6 +5704,37 @@
         },
         {
           "player": {
+            "id": 38101,
+            "name": "Erling Haaland",
+            "firstName": "Erling",
+            "lastName": "Haaland",
+            "dateOfBirth": "2000-07-21",
+            "nationality": "Norway",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T11:16:30Z"
+          },
+          "team": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "shortName": "Man City",
+            "tla": "MCI",
+            "crest": "https://crests.football-data.org/65.png",
+            "address": "SportCity Manchester M11 3FF",
+            "website": "https://www.mancity.com",
+            "founded": 1880,
+            "clubColors": "Sky Blue / White",
+            "venue": "Etihad Stadium",
+            "lastUpdated": "2022-02-10T19:48:37Z"
+          },
+          "playedMatches": 6,
+          "goals": 6,
+          "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 32386,
             "name": "Luis Suárez",
             "firstName": "Luis",
@@ -5697,7 +5759,7 @@
             "venue": "Estádio José Alvalade",
             "lastUpdated": "2022-07-26T17:38:53Z"
           },
-          "playedMatches": 5,
+          "playedMatches": 6,
           "goals": 6,
           "assists": null,
           "penalties": 3
@@ -5735,60 +5797,29 @@
         },
         {
           "player": {
-            "id": 177321,
-            "name": "Nicolo Tresoldi",
-            "firstName": "Nicolo",
-            "lastName": "Tresoldi",
-            "dateOfBirth": "2004-08-20",
-            "nationality": "Italy",
+            "id": 37428,
+            "name": "Raphinha",
+            "firstName": "",
+            "lastName": "Raphinha",
+            "dateOfBirth": "1996-12-14",
+            "nationality": "Brazil",
             "section": "Offence",
             "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-27T20:30:33Z"
+            "shirtNumber": 7,
+            "lastUpdated": "2026-06-01T11:16:32Z"
           },
           "team": {
-            "id": 851,
-            "name": "Club Brugge KV",
-            "shortName": "Club Brugge",
-            "tla": "BRU",
-            "crest": "https://crests.football-data.org/851.png",
-            "address": "Olympialaan 74 Brugge 8200",
-            "website": "http://www.clubbrugge.be",
-            "founded": 1894,
-            "clubColors": "Blue / Black",
-            "venue": "Jan Breydelstadion",
-            "lastUpdated": "2025-12-12T17:33:04Z"
-          },
-          "playedMatches": 5,
-          "goals": 5,
-          "assists": null,
-          "penalties": 2
-        },
-        {
-          "player": {
-            "id": 38101,
-            "name": "Erling Haaland",
-            "firstName": "Erling",
-            "lastName": "Haaland",
-            "dateOfBirth": "2000-07-21",
-            "nationality": "Norway",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:30Z"
-          },
-          "team": {
-            "id": 65,
-            "name": "Manchester City FC",
-            "shortName": "Man City",
-            "tla": "MCI",
-            "crest": "https://crests.football-data.org/65.png",
-            "address": "SportCity Manchester M11 3FF",
-            "website": "https://www.mancity.com",
-            "founded": 1880,
-            "clubColors": "Sky Blue / White",
-            "venue": "Etihad Stadium",
-            "lastUpdated": "2022-02-10T19:48:37Z"
+            "id": 81,
+            "name": "FC Barcelona",
+            "shortName": "Barça",
+            "tla": "FCB",
+            "crest": "https://crests.football-data.org/81.png",
+            "address": "Avenida Arístides Maillol s/n Barcelona 08028",
+            "website": "http://www.fcbarcelona.com",
+            "founded": 1899,
+            "clubColors": "Red / Navy Blue / Orange",
+            "venue": "Camp Nou",
+            "lastUpdated": "2024-07-29T17:09:22Z"
           },
           "playedMatches": 5,
           "goals": 5,
@@ -5821,7 +5852,7 @@
             "venue": "Stadio Olimpico",
             "lastUpdated": "2025-02-17T16:53:31Z"
           },
-          "playedMatches": 5,
+          "playedMatches": 6,
           "goals": 5,
           "assists": 2,
           "penalties": 3
@@ -5856,37 +5887,6 @@
           "goals": 4,
           "assists": null,
           "penalties": 1
-        },
-        {
-          "player": {
-            "id": 37428,
-            "name": "Raphinha",
-            "firstName": "",
-            "lastName": "Raphinha",
-            "dateOfBirth": "1996-12-14",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": 7,
-            "lastUpdated": "2026-06-01T11:16:32Z"
-          },
-          "team": {
-            "id": 81,
-            "name": "FC Barcelona",
-            "shortName": "Barça",
-            "tla": "FCB",
-            "crest": "https://crests.football-data.org/81.png",
-            "address": "Avenida Arístides Maillol s/n Barcelona 08028",
-            "website": "http://www.fcbarcelona.com",
-            "founded": 1899,
-            "clubColors": "Red / Navy Blue / Orange",
-            "venue": "Camp Nou",
-            "lastUpdated": "2024-07-29T17:09:22Z"
-          },
-          "playedMatches": 4,
-          "goals": 4,
-          "assists": null,
-          "penalties": null
         },
         {
           "player": {
@@ -5945,7 +5945,7 @@
             "venue": "Parc des Princes",
             "lastUpdated": "2022-02-10T19:07:11Z"
           },
-          "playedMatches": 4,
+          "playedMatches": 5,
           "goals": 4,
           "assists": 3,
           "penalties": 1
@@ -6038,7 +6038,7 @@
             "venue": "Old Trafford",
             "lastUpdated": "2022-02-10T19:27:46Z"
           },
-          "playedMatches": 5,
+          "playedMatches": 6,
           "goals": 4,
           "assists": null,
           "penalties": 2
@@ -6069,9 +6069,9 @@
             "venue": "Türk Telekom Arena",
             "lastUpdated": "2026-02-25T08:38:42Z"
           },
-          "playedMatches": 5,
+          "playedMatches": 6,
           "goals": 4,
-          "assists": null,
+          "assists": 2,
           "penalties": null
         },
         {
@@ -6100,7 +6100,7 @@
             "venue": "Villa Park",
             "lastUpdated": "2022-04-03T16:22:14Z"
           },
-          "playedMatches": 5,
+          "playedMatches": 6,
           "goals": 3,
           "assists": null,
           "penalties": null
@@ -6162,7 +6162,7 @@
             "venue": "Camp Nou",
             "lastUpdated": "2024-07-29T17:09:22Z"
           },
-          "playedMatches": 5,
+          "playedMatches": 6,
           "goals": 3,
           "assists": null,
           "penalties": null
@@ -6255,7 +6255,7 @@
             "venue": "Parc des Princes",
             "lastUpdated": "2022-02-10T19:07:11Z"
           },
-          "playedMatches": 5,
+          "playedMatches": 6,
           "goals": 3,
           "assists": null,
           "penalties": null
