@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T21:19:44.854519+00:00",
+  "generatedAt": "2026-12-10T09:53:22.449092+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -5797,6 +5797,37 @@
         },
         {
           "player": {
+            "id": 211,
+            "name": "Sehrou Guirassy",
+            "firstName": "Serhou",
+            "lastName": "Guirassy",
+            "dateOfBirth": "1996-03-12",
+            "nationality": "Guinea",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": 9,
+            "lastUpdated": "2026-07-20T16:51:43Z"
+          },
+          "team": {
+            "id": 4,
+            "name": "Borussia Dortmund",
+            "shortName": "Dortmund",
+            "tla": "BVB",
+            "crest": "https://crests.football-data.org/4.png",
+            "address": "Rheinlanddamm 207-209 Dortmund 44137",
+            "website": "http://www.bvb.de",
+            "founded": 1909,
+            "clubColors": "Black / Yellow",
+            "venue": "Signal Iduna Park",
+            "lastUpdated": "2022-02-25T16:50:16Z"
+          },
+          "playedMatches": 6,
+          "goals": 5,
+          "assists": null,
+          "penalties": 2
+        },
+        {
+          "player": {
             "id": 37428,
             "name": "Raphinha",
             "firstName": "",
@@ -5856,37 +5887,6 @@
           "goals": 5,
           "assists": 2,
           "penalties": 3
-        },
-        {
-          "player": {
-            "id": 211,
-            "name": "Sehrou Guirassy",
-            "firstName": "Serhou",
-            "lastName": "Guirassy",
-            "dateOfBirth": "1996-03-12",
-            "nationality": "Guinea",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": 9,
-            "lastUpdated": "2026-07-20T16:51:43Z"
-          },
-          "team": {
-            "id": 4,
-            "name": "Borussia Dortmund",
-            "shortName": "Dortmund",
-            "tla": "BVB",
-            "crest": "https://crests.football-data.org/4.png",
-            "address": "Rheinlanddamm 207-209 Dortmund 44137",
-            "website": "http://www.bvb.de",
-            "founded": 1909,
-            "clubColors": "Black / Yellow",
-            "venue": "Signal Iduna Park",
-            "lastUpdated": "2022-02-25T16:50:16Z"
-          },
-          "playedMatches": 6,
-          "goals": 4,
-          "assists": null,
-          "penalties": 1
         },
         {
           "player": {
