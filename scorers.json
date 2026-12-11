@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:02:15.756715+00:00",
+  "generatedAt": "2026-12-11T23:45:25.981813+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -2065,7 +2065,7 @@
             "venue": "Stadio Benito Stirpe",
             "lastUpdated": "2022-03-20T17:51:41Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 8,
           "assists": null,
           "penalties": null
@@ -2468,9 +2468,9 @@
             "venue": "Stadio Benito Stirpe",
             "lastUpdated": "2022-03-20T17:51:41Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 5,
-          "assists": 1,
+          "assists": 2,
           "penalties": 1
         },
         {
@@ -3001,7 +3001,7 @@
             "venue": "Estadio Manuel Martínez Valero",
             "lastUpdated": "2022-02-24T07:42:28Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 6,
           "assists": null,
           "penalties": 1
@@ -3063,7 +3063,7 @@
             "venue": "Estadio Ramón Sánchez Pizjuán",
             "lastUpdated": "2024-07-29T17:09:57Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 5,
           "assists": 2,
           "penalties": null
@@ -3286,7 +3286,7 @@
             "venue": "Stade de l'Abbé Deschamps",
             "lastUpdated": "2022-07-26T18:03:55Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 7,
           "assists": null,
           "penalties": null
@@ -3410,7 +3410,7 @@
             "venue": "Stadium Municipal",
             "lastUpdated": "2026-07-04T12:07:20Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 6,
           "assists": 2,
           "penalties": 3
@@ -4514,6 +4514,37 @@
         },
         {
           "player": {
+            "id": 81391,
+            "name": "Barbero",
+            "firstName": "",
+            "lastName": "Iván Barbero",
+            "dateOfBirth": "1998-08-17",
+            "nationality": "Spain",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2025-10-13T09:42:39Z"
+          },
+          "team": {
+            "id": 712,
+            "name": "FC Arouca",
+            "shortName": "Arouca",
+            "tla": "FCA",
+            "crest": "https://crests.football-data.org/712.png",
+            "address": "Rua Doutor Ângelo Miranda Arouca 4540-140",
+            "website": "http://www.fcarouca.eu",
+            "founded": 1952,
+            "clubColors": "Yellow / Blue",
+            "venue": "Estádio Municipal de Arouca",
+            "lastUpdated": "2022-02-25T16:58:25Z"
+          },
+          "playedMatches": 14,
+          "goals": 7,
+          "assists": null,
+          "penalties": 2
+        },
+        {
+          "player": {
             "id": 150519,
             "name": "Gabriel Veiga",
             "firstName": "",
@@ -4573,37 +4604,6 @@
           "goals": 7,
           "assists": 1,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 81391,
-            "name": "Barbero",
-            "firstName": "",
-            "lastName": "Iván Barbero",
-            "dateOfBirth": "1998-08-17",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2025-10-13T09:42:39Z"
-          },
-          "team": {
-            "id": 712,
-            "name": "FC Arouca",
-            "shortName": "Arouca",
-            "tla": "FCA",
-            "crest": "https://crests.football-data.org/712.png",
-            "address": "Rua Doutor Ângelo Miranda Arouca 4540-140",
-            "website": "http://www.fcarouca.eu",
-            "founded": 1952,
-            "clubColors": "Yellow / Blue",
-            "venue": "Estádio Municipal de Arouca",
-            "lastUpdated": "2022-02-25T16:58:25Z"
-          },
-          "playedMatches": 13,
-          "goals": 6,
-          "assists": null,
-          "penalties": 1
         },
         {
           "player": {
@@ -4693,7 +4693,7 @@
             "venue": "Estádio Municipal do Fontelo",
             "lastUpdated": "2025-12-31T21:03:20Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 5,
           "assists": 1,
           "penalties": null
@@ -4886,6 +4886,37 @@
         },
         {
           "player": {
+            "id": 286507,
+            "name": "João Guilherme",
+            "firstName": "",
+            "lastName": "João Guilherme",
+            "dateOfBirth": "2000-10-30",
+            "nationality": "Brazil",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2025-09-21T09:45:55Z"
+          },
+          "team": {
+            "id": 5527,
+            "name": "Académico de Viseu FC",
+            "shortName": "Acad. Viseu",
+            "tla": "ACV",
+            "crest": "https://crests.football-data.org/5527.png",
+            "address": "Rua Sra. do Postigo nº 10 Viseu 3500-200",
+            "website": "http://www.academicodeviseufc.com",
+            "founded": 1914,
+            "clubColors": "Black / White",
+            "venue": "Estádio Municipal do Fontelo",
+            "lastUpdated": "2025-12-31T21:03:20Z"
+          },
+          "playedMatches": 15,
+          "goals": 4,
+          "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 249135,
             "name": "Walace",
             "firstName": "",
@@ -4975,37 +5006,6 @@
           "playedMatches": 13,
           "goals": 3,
           "assists": null,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 280747,
-            "name": "Flávio Gonçalves",
-            "firstName": "",
-            "lastName": "Flávio Gonçalves",
-            "dateOfBirth": "2007-05-30",
-            "nationality": "France",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-09-02T09:23:56Z"
-          },
-          "team": {
-            "id": 498,
-            "name": "Sporting Clube de Portugal",
-            "shortName": "Sporting CP",
-            "tla": "SPO",
-            "crest": "https://crests.football-data.org/498.png",
-            "address": "Edifício Visconde de Alvalade, Apartado 42099 Lisboa 1601-801",
-            "website": "http://www.sporting.pt",
-            "founded": 1906,
-            "clubColors": "Green / White",
-            "venue": "Estádio José Alvalade",
-            "lastUpdated": "2022-07-26T17:38:53Z"
-          },
-          "playedMatches": 13,
-          "goals": 3,
-          "assists": 1,
           "penalties": null
         }
       ]
