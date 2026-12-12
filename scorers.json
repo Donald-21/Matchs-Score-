@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:45:25.981813+00:00",
+  "generatedAt": "2026-12-12T14:58:54.849408+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -94,7 +94,7 @@
             "venue": "Anfield",
             "lastUpdated": "2022-02-10T19:30:22Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 7,
           "assists": null,
           "penalties": null
@@ -125,7 +125,7 @@
             "venue": "Elland Road",
             "lastUpdated": "2022-02-10T19:27:14Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 7,
           "assists": 2,
           "penalties": 1
@@ -187,7 +187,7 @@
             "venue": "St. James' Park",
             "lastUpdated": "2022-09-28T18:51:07Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 6,
           "assists": 2,
           "penalties": 1
@@ -497,7 +497,7 @@
             "venue": "Griffin Park",
             "lastUpdated": "2022-04-03T16:24:00Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 4,
           "assists": 1,
           "penalties": null
@@ -559,7 +559,7 @@
             "venue": "Griffin Park",
             "lastUpdated": "2022-04-03T16:24:00Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 4,
           "assists": null,
           "penalties": null
@@ -1439,7 +1439,7 @@
             "venue": "WWK Arena",
             "lastUpdated": "2023-02-28T07:59:40Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 7,
           "assists": null,
           "penalties": 1
@@ -1532,7 +1532,7 @@
             "venue": "Signal Iduna Park",
             "lastUpdated": "2022-02-25T16:50:16Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 6,
           "assists": null,
           "penalties": null
@@ -1563,7 +1563,7 @@
             "venue": "Red Bull Arena",
             "lastUpdated": "2022-02-19T09:03:00Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 6,
           "assists": 3,
           "penalties": 1
@@ -1594,7 +1594,7 @@
             "venue": "Red Bull Arena",
             "lastUpdated": "2022-02-19T09:03:00Z"
           },
-          "playedMatches": 10,
+          "playedMatches": 11,
           "goals": 6,
           "assists": null,
           "penalties": null
@@ -1625,7 +1625,7 @@
             "venue": "Red Bull Arena",
             "lastUpdated": "2022-02-19T09:03:00Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 5,
           "assists": 7,
           "penalties": 2
@@ -1656,7 +1656,7 @@
             "venue": "RheinEnergieSTADION",
             "lastUpdated": "2022-02-25T16:49:46Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 5,
           "assists": 2,
           "penalties": null
@@ -1718,7 +1718,7 @@
             "venue": "Mercedes-Benz Arena",
             "lastUpdated": "2026-01-26T10:51:52Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 5,
           "assists": 1,
           "penalties": null
@@ -1749,7 +1749,7 @@
             "venue": "Ursapharm-Arena an der Kaiserlinde",
             "lastUpdated": "2022-07-22T08:44:52Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 5,
           "assists": 2,
           "penalties": null
@@ -1780,7 +1780,7 @@
             "venue": "Benteler-Arena",
             "lastUpdated": "2022-07-12T12:09:44Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 5,
           "assists": null,
           "penalties": null
@@ -1842,7 +1842,7 @@
             "venue": "Signal Iduna Park",
             "lastUpdated": "2022-02-25T16:50:16Z"
           },
-          "playedMatches": 10,
+          "playedMatches": 11,
           "goals": 4,
           "assists": 2,
           "penalties": null
@@ -2437,7 +2437,7 @@
             "venue": "Sardegna Arena",
             "lastUpdated": "2024-04-09T16:20:43Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 5,
           "assists": 1,
           "penalties": 1
@@ -2815,7 +2815,7 @@
             "venue": "Estadio del Rayo Vallecano",
             "lastUpdated": "2024-07-29T17:10:35Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 7,
           "assists": 2,
           "penalties": null
@@ -2846,7 +2846,7 @@
             "venue": "Estadio de Mendizorroza",
             "lastUpdated": "2022-02-19T08:23:45Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 7,
           "assists": 1,
           "penalties": 2
@@ -2939,7 +2939,7 @@
             "venue": "Estadio de la Cerámica",
             "lastUpdated": "2022-02-22T18:26:04Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 6,
           "assists": 1,
           "penalties": 2
@@ -4036,7 +4036,7 @@
             "venue": "Stadion Galgenwaard",
             "lastUpdated": "2022-03-24T17:07:00Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 8,
           "assists": null,
           "penalties": 1
@@ -4346,7 +4346,7 @@
             "venue": "Fortuna Sittard Stadion",
             "lastUpdated": "2022-03-22T10:11:54Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 6,
           "assists": null,
           "penalties": null
@@ -4724,7 +4724,7 @@
             "venue": "Cidade do Futebol",
             "lastUpdated": "2022-02-20T08:40:31Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 5,
           "assists": 1,
           "penalties": 1
@@ -4972,7 +4972,7 @@
             "venue": "Estádio António Coimbra da Mota",
             "lastUpdated": "2022-10-19T16:23:49Z"
           },
-          "playedMatches": 9,
+          "playedMatches": 10,
           "goals": 3,
           "assists": null,
           "penalties": null
