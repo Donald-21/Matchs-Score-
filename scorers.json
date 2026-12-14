@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:55:03.902039+00:00",
+  "generatedAt": "2026-12-14T14:27:33.366699+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -4602,7 +4602,7 @@
           },
           "playedMatches": 14,
           "goals": 7,
-          "assists": 1,
+          "assists": 2,
           "penalties": null
         },
         {
@@ -4793,6 +4793,37 @@
         },
         {
           "player": {
+            "id": 81357,
+            "name": "Ianis Stoica",
+            "firstName": "Ianis",
+            "lastName": "Stoica",
+            "dateOfBirth": "2002-12-08",
+            "nationality": "Romania",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-21T23:16:38Z"
+          },
+          "team": {
+            "id": 9136,
+            "name": "CF Estrela da Amadora",
+            "shortName": "Amadora",
+            "tla": "AMA",
+            "crest": "https://crests.football-data.org/9136.png",
+            "address": "null null null",
+            "website": null,
+            "founded": null,
+            "clubColors": null,
+            "venue": "Estádio Nacional",
+            "lastUpdated": "2023-07-31T12:07:04Z"
+          },
+          "playedMatches": 14,
+          "goals": 5,
+          "assists": 2,
+          "penalties": 1
+        },
+        {
+          "player": {
             "id": 221262,
             "name": "Victor Froholdt",
             "firstName": "Victor",
@@ -4945,37 +4976,6 @@
           "goals": 4,
           "assists": 1,
           "penalties": 2
-        },
-        {
-          "player": {
-            "id": 81357,
-            "name": "Ianis Stoica",
-            "firstName": "Ianis",
-            "lastName": "Stoica",
-            "dateOfBirth": "2002-12-08",
-            "nationality": "Romania",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-21T23:16:38Z"
-          },
-          "team": {
-            "id": 9136,
-            "name": "CF Estrela da Amadora",
-            "shortName": "Amadora",
-            "tla": "AMA",
-            "crest": "https://crests.football-data.org/9136.png",
-            "address": "null null null",
-            "website": null,
-            "founded": null,
-            "clubColors": null,
-            "venue": "Estádio Nacional",
-            "lastUpdated": "2023-07-31T12:07:04Z"
-          },
-          "playedMatches": 14,
-          "goals": 4,
-          "assists": 2,
-          "penalties": 1
         },
         {
           "player": {

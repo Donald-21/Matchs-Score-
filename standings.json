@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:55:03.906817+00:00",
+  "generatedAt": "2026-12-14T14:27:33.371710+00:00",
   "competitions": {
     "PL": {
       "competition": "Premier League",
@@ -2208,7 +2208,7 @@
             "name": "Le Mans FC",
             "shortName": "Le Mans",
             "tla": "LMF",
-            "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
+            "crest": "https://crests.football-data.org/535.png"
           },
           "playedGames": 14,
           "form": null,
@@ -2684,8 +2684,8 @@
           "draw": 1,
           "lost": 0,
           "points": 40,
-          "goalsFor": 33,
-          "goalsAgainst": 8,
+          "goalsFor": 34,
+          "goalsAgainst": 9,
           "goalDifference": 25
         },
         {
@@ -2931,8 +2931,8 @@
           "draw": 5,
           "lost": 6,
           "points": 14,
-          "goalsFor": 20,
-          "goalsAgainst": 25,
+          "goalsFor": 21,
+          "goalsAgainst": 26,
           "goalDifference": -5
         },
         {
