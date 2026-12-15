@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:27:33.366699+00:00",
+  "generatedAt": "2026-12-15T12:08:53.959535+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -163,6 +163,37 @@
         },
         {
           "player": {
+            "id": 4359,
+            "name": "Oliver McBurnie",
+            "firstName": "Oliver",
+            "lastName": "McBurnie",
+            "dateOfBirth": "1996-06-04",
+            "nationality": "Scotland",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-15T09:25:44Z"
+          },
+          "team": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "shortName": "Hull City",
+            "tla": "HUL",
+            "crest": "https://crests.football-data.org/322.png",
+            "address": "Walton Street Hull HU3 6HU",
+            "website": "http://www.hullcitytigers.com",
+            "founded": 1904,
+            "clubColors": "Orange / Black",
+            "venue": "Kingston Communications Stadium",
+            "lastUpdated": "2022-02-22T14:19:00Z"
+          },
+          "playedMatches": 14,
+          "goals": 7,
+          "assists": 3,
+          "penalties": 3
+        },
+        {
+          "player": {
             "id": 6396,
             "name": "Marcus Tavernier",
             "firstName": "Marcus",
@@ -315,37 +346,6 @@
           "goals": 6,
           "assists": 5,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 4359,
-            "name": "Oliver McBurnie",
-            "firstName": "Oliver",
-            "lastName": "McBurnie",
-            "dateOfBirth": "1996-06-04",
-            "nationality": "Scotland",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:25:44Z"
-          },
-          "team": {
-            "id": 322,
-            "name": "Hull City AFC",
-            "shortName": "Hull City",
-            "tla": "HUL",
-            "crest": "https://crests.football-data.org/322.png",
-            "address": "Walton Street Hull HU3 6HU",
-            "website": "http://www.hullcitytigers.com",
-            "founded": 1904,
-            "clubColors": "Orange / Black",
-            "venue": "Kingston Communications Stadium",
-            "lastUpdated": "2022-02-22T14:19:00Z"
-          },
-          "playedMatches": 13,
-          "goals": 6,
-          "assists": 3,
-          "penalties": 2
         },
         {
           "player": {
@@ -1941,7 +1941,7 @@
             "venue": "Stadio Comunale Brianteo",
             "lastUpdated": "2025-02-17T16:54:02Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 12,
           "assists": 1,
           "penalties": 3
@@ -1972,8 +1972,8 @@
             "venue": "Stadio Atleti Azzurri d'Italia",
             "lastUpdated": "2024-04-09T16:20:48Z"
           },
-          "playedMatches": 14,
-          "goals": 9,
+          "playedMatches": 15,
+          "goals": 10,
           "assists": 2,
           "penalties": null
         },
@@ -2282,7 +2282,7 @@
             "venue": "Stadio Comunale Luigi Ferraris",
             "lastUpdated": "2024-04-09T16:20:41Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 6,
           "assists": 1,
           "penalties": null
@@ -2722,9 +2722,9 @@
             "venue": "RCDE Stadium",
             "lastUpdated": "2024-07-29T17:09:12Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 8,
-          "assists": null,
+          "assists": 1,
           "penalties": null
         },
         {
@@ -4414,7 +4414,7 @@
             "venue": "Estádio do Sport Lisboa e Benfica",
             "lastUpdated": "2024-11-06T20:07:52Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 16,
           "assists": 4,
           "penalties": 4
@@ -4507,7 +4507,7 @@
             "venue": "Estádio do Sport Lisboa e Benfica",
             "lastUpdated": "2024-11-06T20:07:52Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 8,
           "assists": 4,
           "penalties": null
@@ -4607,6 +4607,37 @@
         },
         {
           "player": {
+            "id": 144579,
+            "name": "Pau Victor Delgado",
+            "firstName": "",
+            "lastName": "Pau Víctor",
+            "dateOfBirth": "2001-11-26",
+            "nationality": "Spain",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-21T23:16:38Z"
+          },
+          "team": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga",
+            "shortName": "Braga",
+            "tla": "SCB",
+            "crest": "https://crests.football-data.org/5613.png",
+            "address": "Parque Norte, Monte Crasto, Apartado 12 Braga 4700-087",
+            "website": "http://www.scbraga.pt",
+            "founded": 1921,
+            "clubColors": "Red / White",
+            "venue": "Estádio Municipal de Braga",
+            "lastUpdated": "2022-02-19T08:44:56Z"
+          },
+          "playedMatches": 14,
+          "goals": 6,
+          "assists": 2,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 175723,
             "name": "Dawda Camara",
             "firstName": "Dawda",
@@ -4696,37 +4727,6 @@
           "playedMatches": 14,
           "goals": 5,
           "assists": 1,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 144579,
-            "name": "Pau Victor Delgado",
-            "firstName": "",
-            "lastName": "Pau Víctor",
-            "dateOfBirth": "2001-11-26",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-21T23:16:38Z"
-          },
-          "team": {
-            "id": 5613,
-            "name": "Sporting Clube de Braga",
-            "shortName": "Braga",
-            "tla": "SCB",
-            "crest": "https://crests.football-data.org/5613.png",
-            "address": "Parque Norte, Monte Crasto, Apartado 12 Braga 4700-087",
-            "website": "http://www.scbraga.pt",
-            "founded": 1921,
-            "clubColors": "Red / White",
-            "venue": "Estádio Municipal de Braga",
-            "lastUpdated": "2022-02-19T08:44:56Z"
-          },
-          "playedMatches": 13,
-          "goals": 5,
-          "assists": 2,
           "penalties": null
         },
         {
