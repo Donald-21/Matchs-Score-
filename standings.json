@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:11:07.578702+00:00",
+  "generatedAt": "2026-12-17T13:24:06.642945+00:00",
   "competitions": {
     "PL": {
       "competition": "Premier League",
@@ -4055,7 +4055,7 @@
             "id": 10233,
             "name": "Sabah FK",
             "shortName": "Sabah FK",
-            "tla": "SAB",
+            "tla": null,
             "crest": "https://crests.football-data.org/10233.png"
           },
           "playedGames": 6,
