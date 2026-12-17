@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:24:06.639248+00:00",
+  "generatedAt": "2026-12-17T19:53:01.457903+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -231,10 +231,10 @@
             "lastName": "Rogers",
             "dateOfBirth": "2002-07-26",
             "nationality": "England",
-            "section": "Midfield",
+            "section": "Offence",
             "position": null,
             "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:29Z"
+            "lastUpdated": "2026-12-17T16:33:40Z"
           },
           "team": {
             "id": 61,
