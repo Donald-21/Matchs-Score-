@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-17T00:19:23.339736+00:00",
+  "generatedAt": "2026-12-17T06:11:08.280648+00:00",
   "source": "BBC Sport, The Guardian, ESPN",
   "articles": [
+    {
+      "title": "Why Arsenal & Man City enter play-offs without fear",
+      "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-17T00:20:59+00:00"
+    },
     {
       "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
       "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
@@ -185,6 +192,13 @@
       "publishedAt": "2026-12-16T12:14:21+00:00"
     },
     {
+      "title": "Everton to stage gigs at Hill Dickinson Stadium",
+      "summary": "Stadium shows and summer concerts are part of plans revealed by Everton FC.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xq21nkxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-16T12:08:37+00:00"
+    },
+    {
       "title": "Demise of Oakland Roots speaks to US soccer’s lack of concern for community",
       "summary": "USL team is no more due to not having a stadium, which reflects the failings of a sports model solely focused on revenue The Oakland Roots seemed to have everything going for them, all of the things aligned that help a minor league sports team thrive. A large, eager, affluent market. Interesting and distinctive jerseys . A compelling message. An obvious sens",
       "url": "https://www.theguardian.com/football/2026/dec/16/demise-of-oakland-roots-speaks-to-us-soccers-lack-of-concern-for-community",
@@ -325,13 +339,6 @@
       "publishedAt": "2026-12-14T22:32:57+00:00"
     },
     {
-      "title": "Champions League jeopardy - Women's Football Weekly podcast",
-      "summary": "Was WSL rivalry between Chelsea and London City Lionesses built up too soon?",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pt7dsp?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-14T18:09:00+00:00"
-    },
-    {
       "title": "Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’",
       "summary": "The former Celtic star answers your questions about his big move to London, why he should have chosen Anfield and his relationship with George Graham You’ve spoken about Danny McGrain being almost a father figure to you coming through at Celtic. Is there a story about him supporters might not have heard? Conleth Gordon, Arizona The greatest Celtic player of ",
       "url": "https://www.theguardian.com/football/2026/dec/14/charlie-nicholas-arsenal-celtic-aberdeen-interview",
@@ -344,13 +351,6 @@
       "url": "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-13T23:42:53+00:00"
-    },
-    {
-      "title": "Bayern finally beaten in Bundesliga after shock loss at Hoffenheim",
-      "summary": "Bayern Munich drop to fourth in German Bundesliga as they lose in the league for the first time this season, beaten 3-1 at Hoffenheim.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqj9mx3vlld9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-13T23:12:07+00:00"
     }
   ]
 }
