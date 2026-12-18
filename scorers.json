@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:51:10.984498+00:00",
+  "generatedAt": "2026-12-18T17:50:47.210290+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -2065,7 +2065,7 @@
             "venue": "Stadio Benito Stirpe",
             "lastUpdated": "2022-03-20T17:51:41Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 8,
           "assists": null,
           "penalties": null
@@ -2158,7 +2158,7 @@
             "venue": "Stadio Olimpico",
             "lastUpdated": "2024-04-09T16:20:32Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 7,
           "assists": 5,
           "penalties": null
@@ -2375,7 +2375,7 @@
             "venue": "Stadio Olimpico",
             "lastUpdated": "2024-04-09T16:20:32Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 5,
           "assists": null,
           "penalties": null
@@ -2499,7 +2499,7 @@
             "venue": "Stadio Benito Stirpe",
             "lastUpdated": "2022-03-20T17:51:41Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 5,
           "assists": 2,
           "penalties": 1
