@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:50:47.210290+00:00",
+  "generatedAt": "2026-12-18T22:11:58.162314+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -908,7 +908,7 @@
           },
           "playedMatches": 7,
           "goals": 7,
-          "assists": 5,
+          "assists": 6,
           "penalties": null
         },
         {
@@ -1315,7 +1315,7 @@
             "venue": "Weserstadion",
             "lastUpdated": "2024-07-29T17:13:29Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 11,
           "assists": 1,
           "penalties": 3
@@ -1439,7 +1439,7 @@
             "venue": "Allianz Arena",
             "lastUpdated": "2024-07-09T17:26:37Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 7,
           "assists": 3,
           "penalties": null
@@ -1663,6 +1663,37 @@
         },
         {
           "player": {
+            "id": 22396,
+            "name": "Luis Díaz",
+            "firstName": "Luis",
+            "lastName": "Díaz",
+            "dateOfBirth": "1997-01-13",
+            "nationality": "Colombia",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-03T11:15:40Z"
+          },
+          "team": {
+            "id": 5,
+            "name": "FC Bayern München",
+            "shortName": "Bayern",
+            "tla": "FCB",
+            "crest": "https://crests.football-data.org/5.png",
+            "address": "Säbenerstr. 51 München 81547",
+            "website": "http://www.fcbayern.de",
+            "founded": 1900,
+            "clubColors": "Red / White / Blue",
+            "venue": "Allianz Arena",
+            "lastUpdated": "2024-07-09T17:26:37Z"
+          },
+          "playedMatches": 10,
+          "goals": 5,
+          "assists": 1,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 169295,
             "name": "Antonio Nusa",
             "firstName": "Antonio",
@@ -1818,16 +1849,16 @@
         },
         {
           "player": {
-            "id": 22396,
-            "name": "Luis Díaz",
-            "firstName": "Luis",
-            "lastName": "Díaz",
-            "dateOfBirth": "1997-01-13",
-            "nationality": "Colombia",
-            "section": "Offence",
+            "id": 9541,
+            "name": "Dayot Upamecano",
+            "firstName": "Dayot",
+            "lastName": "Upamecano",
+            "dateOfBirth": "1998-10-27",
+            "nationality": "France",
+            "section": "Defence",
             "position": null,
             "shirtNumber": null,
-            "lastUpdated": "2026-06-03T11:15:40Z"
+            "lastUpdated": "2026-06-01T11:16:30Z"
           },
           "team": {
             "id": 5,
@@ -1842,40 +1873,9 @@
             "venue": "Allianz Arena",
             "lastUpdated": "2024-07-09T17:26:37Z"
           },
-          "playedMatches": 9,
-          "goals": 4,
-          "assists": 1,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 150733,
-            "name": "Eren Dinkci",
-            "firstName": "Eren",
-            "lastName": "Dinkçi",
-            "dateOfBirth": "2001-12-13",
-            "nationality": "Turkey",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-20T16:51:42Z"
-          },
-          "team": {
-            "id": 12,
-            "name": "SV Werder Bremen",
-            "shortName": "Bremen",
-            "tla": "SVW",
-            "crest": "https://crests.football-data.org/12.png",
-            "address": "Franz-Böhmert-Str. 1c Bremen 28205",
-            "website": "http://www.werder.de",
-            "founded": 1899,
-            "clubColors": "Green / White",
-            "venue": "Weserstadion",
-            "lastUpdated": "2024-07-29T17:13:29Z"
-          },
           "playedMatches": 13,
           "goals": 4,
-          "assists": 1,
+          "assists": null,
           "penalties": null
         }
       ]
@@ -2003,8 +2003,8 @@
             "venue": "Stadio Giuseppe Meazza",
             "lastUpdated": "2021-11-24T14:55:58Z"
           },
-          "playedMatches": 15,
-          "goals": 9,
+          "playedMatches": 16,
+          "goals": 10,
           "assists": 3,
           "penalties": null
         },
@@ -2034,9 +2034,9 @@
             "venue": "Stadio Giuseppe Meazza",
             "lastUpdated": "2021-11-24T14:55:58Z"
           },
-          "playedMatches": 15,
-          "goals": 8,
-          "assists": 1,
+          "playedMatches": 16,
+          "goals": 9,
+          "assists": 2,
           "penalties": null
         },
         {
@@ -2066,9 +2066,9 @@
             "lastUpdated": "2022-03-20T17:51:41Z"
           },
           "playedMatches": 14,
-          "goals": 8,
+          "goals": 9,
           "assists": null,
-          "penalties": null
+          "penalties": 1
         },
         {
           "player": {
@@ -2127,9 +2127,9 @@
             "venue": "Stadio Giuseppe Meazza",
             "lastUpdated": "2021-11-24T14:55:58Z"
           },
-          "playedMatches": 10,
+          "playedMatches": 11,
           "goals": 7,
-          "assists": 3,
+          "assists": 5,
           "penalties": null
         },
         {
@@ -2258,6 +2258,37 @@
         },
         {
           "player": {
+            "id": 2200,
+            "name": "Davide Frattesi",
+            "firstName": "Davide",
+            "lastName": "Frattesi",
+            "dateOfBirth": "1999-09-22",
+            "nationality": "Italy",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-19T06:54:16Z"
+          },
+          "team": {
+            "id": 110,
+            "name": "SS Lazio",
+            "shortName": "Lazio",
+            "tla": "LAZ",
+            "crest": "https://crests.football-data.org/110.png",
+            "address": "Via di Santa Cornelia, 1000 Formello 00060",
+            "website": "http://www.sslazio.it",
+            "founded": 1900,
+            "clubColors": "White / Sky Blue",
+            "venue": "Stadio Olimpico",
+            "lastUpdated": "2024-04-09T16:20:32Z"
+          },
+          "playedMatches": 16,
+          "goals": 6,
+          "assists": 1,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 67743,
             "name": "Milutin Osmajić",
             "firstName": "Milutin",
@@ -2351,13 +2382,13 @@
         },
         {
           "player": {
-            "id": 2200,
-            "name": "Davide Frattesi",
-            "firstName": "Davide",
-            "lastName": "Frattesi",
-            "dateOfBirth": "1999-09-22",
-            "nationality": "Italy",
-            "section": "Midfield",
+            "id": 128007,
+            "name": "Gustav Isaksen",
+            "firstName": "Gustav",
+            "lastName": "Isaksen",
+            "dateOfBirth": "2001-04-19",
+            "nationality": "Denmark",
+            "section": "Offence",
             "position": null,
             "shirtNumber": null,
             "lastUpdated": "2026-08-19T06:54:16Z"
@@ -2376,8 +2407,8 @@
             "lastUpdated": "2024-04-09T16:20:32Z"
           },
           "playedMatches": 16,
-          "goals": 5,
-          "assists": null,
+          "goals": 6,
+          "assists": 4,
           "penalties": null
         },
         {
@@ -2471,37 +2502,6 @@
           "playedMatches": 15,
           "goals": 5,
           "assists": 1,
-          "penalties": 1
-        },
-        {
-          "player": {
-            "id": 40786,
-            "name": "Giacomo Calò",
-            "firstName": "Giacomo",
-            "lastName": "Calò",
-            "dateOfBirth": "1997-02-05",
-            "nationality": "Italy",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-07-30T17:08:57Z"
-          },
-          "team": {
-            "id": 470,
-            "name": "Frosinone Calcio",
-            "shortName": "Frosinone",
-            "tla": "FRO",
-            "crest": "https://crests.football-data.org/470.png",
-            "address": "Via Marittima, 2 Frosinone 03100",
-            "website": "http://www.frosinonecalcio.com",
-            "founded": 1912,
-            "clubColors": "Yellow / Blue",
-            "venue": "Stadio Benito Stirpe",
-            "lastUpdated": "2022-03-20T17:51:41Z"
-          },
-          "playedMatches": 16,
-          "goals": 5,
-          "assists": 2,
           "penalties": 1
         }
       ]
