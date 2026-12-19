@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:12:08.425418+00:00",
+  "generatedAt": "2026-12-19T05:28:35.252181+00:00",
   "source": "ESPN",
   "notice": "Statistiques publiées uniquement lorsque le fournisseur les transmet.",
   "matches": {
@@ -464,7 +464,11 @@
         }
       ],
       "playerStats": [],
-      "available": true
+      "available": true,
+      "photo": {
+        "url": "https://a.espncdn.com/photo/2026/1218/r1761743_1296x729_16-9.jpg",
+        "caption": "Bayern Munich's Díaz celebrates scoring the opening goal against Borussia Mönchengladbach. Bayern Munich's Colombian forward #14 Luis Diaz celebrates scoring his team's first goal during the German first division Bundesl"
+      }
     },
     "558794": {
       "eventId": "401875503",
