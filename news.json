@@ -1,7 +1,84 @@
 {
-  "generatedAt": "2026-12-19T05:28:27.630002+00:00",
+  "generatedAt": "2026-12-19T12:28:25.288577+00:00",
   "source": "BBC Sport, The Guardian, ESPN",
   "articles": [
+    {
+      "title": "Brentford v Newcastle United: Premier League – live",
+      "summary": "⚽ Latest updates from the 12.30pm GMT kick-off ⚽ Live scores | Tables | Message Niall Keith Andrews: “The players have been brilliant. We’re in a good rhythm and space, but we know it’ll be a difficult game today. Every game brings a different way of playing, thinking about how we stop the opposition. It will be full of intensity, endeavour and quality. Look",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-19T12:23:25+00:00"
+    },
+    {
+      "title": "Door 'even more closed' on Endrick exit - Mourinho",
+      "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-19T11:42:40+00:00"
+    },
+    {
+      "title": "Muller and Gauld help Vancouver win first MLS Cup",
+      "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-19T10:38:08+00:00"
+    },
+    {
+      "title": "Rangers 'deeply concerned' over Rommens penalty denial",
+      "summary": "Rangers say they are \"deeply concerned\" with the process that led to no penalty being awarded for a challenge on Tuur Rommens in Sunday's Premier Sports Cup final victory over Hibernian.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-19T10:29:06+00:00"
+    },
+    {
+      "title": "Football Daily",
+      "summary": "Does the Bournemouth squad believe that they can win the Europa League?",
+      "url": "https://www.bbc.co.uk/sounds/play/p0ptztml?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-19T10:00:00+00:00"
+    },
+    {
+      "title": "Do Celtic face goalkeeping conundrum for critical spell?",
+      "summary": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-19T09:40:07+00:00"
+    },
+    {
+      "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+      "summary": "Nottingham Forest’s bookish Austrian midfielder is proving his worth on and off the pitch as Oliver Glasner’s first signing as head coach Xaver Schlager, somewhat on brand, is wearing a plain white T-shirt. He is not one for dazzling designer clothes. Or supercars. In fact, sometimes he pitches up to Nottingham Forest training on two wheels. “I live 10 minut",
+      "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-19T08:00:32+00:00"
+    },
+    {
+      "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
+      "summary": "Title near-miss was a pointer, not a one-off as Tony Bloom’s influence beds in before trip to leaders Rangers on Sunday It was the wasting of a once-in-a-lifetime opportunity. Or so they said. The epic fallout attached to the conclusion of the last Scottish football season came alongside no shortage of head-shaking. Hearts, with the title in the palm of thei",
+      "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-19T08:00:31+00:00"
+    },
+    {
+      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-19T07:39:44+00:00"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-19T06:30:52+00:00"
+    },
+    {
+      "title": "The people in football with a mission to save lives",
+      "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-19T06:18:18+00:00"
+    },
     {
       "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
       "summary": "Mathías Laborda scores winner after coming on as sub Future of Whitecaps in Vancouver remains uncertain Revolution lose sixth championship game, tying record You’d be forgiven if you witnessed the scenes in Vancouver on Friday night – 54,620 fans singing in full voice for a team playing with purpose and passion – and didn’t realize that the Vancouver Whiteca",
@@ -29,13 +106,6 @@
       "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-18T21:46:09+00:00"
-    },
-    {
-      "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
-      "summary": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-18T21:17:26+00:00"
     },
     {
       "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
@@ -185,20 +255,6 @@
       "publishedAt": "2026-12-18T12:57:18+00:00"
     },
     {
-      "title": "Players will be happy to join Man City - Maresca",
-      "summary": "Manchester City are not planning on making signings in January but players will be \"very happy\" to join despite potential sanctions hanging over the club for breaching the Premier League's financial rules, says manager Enzo Maresca.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-18T12:29:26+00:00"
-    },
-    {
-      "title": "Swindon leave 'mediocre' training ground",
-      "summary": "Swindon Town head coach Andy Woodman tells BBC Radio Wiltshire the Robins' training ground was not up to standard.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-18T12:21:48+00:00"
-    },
-    {
       "title": "Man Utd boss Pochettino happy with Rashford talks",
       "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
@@ -218,20 +274,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-18T10:04:51+00:00"
-    },
-    {
-      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
-      "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked. Now he's becoming a favourite at Liverpool.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-18T09:15:33+00:00"
-    },
-    {
-      "title": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
-      "summary": "The revitalized winger has been at the heart of the New England Revolution’s inspired run to their first MLS Cup final since 2014 Upon signing with the New England Revolution this summer, Jack Harrison stated his hopes to add the team to the Boston area’s stable of title-winners. Surely he couldn’t have expected his first chance to follow through on that amb",
-      "url": "https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-18T09:00:03+00:00"
     },
     {
       "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
@@ -269,32 +311,11 @@
       "publishedAt": "2026-12-18T08:00:02+00:00"
     },
     {
-      "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
-      "summary": "BBC Sport FPL expert Gianni Buttice looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 16.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-18T07:11:21+00:00"
-    },
-    {
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-18T06:31:14+00:00"
-    },
-    {
       "title": "Premier League: 10 things to look out for this weekend",
       "summary": "Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa It might be instructive to hear the views of away fans on Newcastle’s proposal to leave St James’ Park . Brentford left Griffin Park in 2020 and have rarely looked back, even if fans may hark back to the old place, with its pubs on all four cor",
       "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
       "source": "The Guardian",
       "publishedAt": "2026-12-18T00:01:51+00:00"
-    },
-    {
-      "title": "Vrancken's Hearts keep believing to secure landmark win",
-      "summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-17T23:14:55+00:00"
     },
     {
       "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
@@ -318,13 +339,6 @@
       "publishedAt": "2026-12-17T17:00:43+00:00"
     },
     {
-      "title": "Paul Ince charged with assaulting a police officer and motoring offences",
-      "summary": "Former England captain arrested early on Wednesday 59-year-old bailed to appear in court on 15 February The former England captain Paul Ince has been charged with assaulting a police officer and motoring offences. Ince is due to appear in court in February after officers stopped a car in the early hours of Wednesday, a spokesperson for Merseyside police said",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-17T16:47:36+00:00"
-    },
-    {
       "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
       "summary": "Bottom at Christmas has become something of an obsession of late but in a division without a dud side Mauricio Pochettino’s men are frontrunners The last 10 minutes of the game at Selhurst Park between Crystal Palace and Manchester United were some of the greatest entertainment Sunday night TV has delivered in the UK. Who needs Antiques Roadshow or Ski Sunda",
       "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino",
@@ -332,25 +346,11 @@
       "publishedAt": "2026-12-17T13:00:38+00:00"
     },
     {
-      "title": "How young defenders and wide areas will define MLS Cup for the Whitecaps and Revolution",
-      "summary": "Battles all over the pitch at BC Place will go a long way toward determining who will take home the season’s biggest prize At last, after an unusually stop/start season, MLS wraps up its 2026 action with its main event. Vancouver is a fascinating site for MLS Cup; this is the fourth time the title game has come to Canada after three previous dates in Toronto",
-      "url": "https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-17T12:00:38+00:00"
-    },
-    {
       "title": "Russo scores hat-trick as Arsenal thrash Inter",
       "summary": "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions League knockout play-offs.",
       "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-17T11:53:02+00:00"
-    },
-    {
-      "title": "How to follow the Premier League on the BBC this weekend",
-      "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-17T10:57:33+00:00"
     }
   ]
 }

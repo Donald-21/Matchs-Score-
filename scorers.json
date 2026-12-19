@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:28:26.364882+00:00",
+  "generatedAt": "2026-12-19T12:28:24.316667+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -280,7 +280,7 @@
             "venue": "St. James' Park",
             "lastUpdated": "2022-09-28T18:51:07Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 6,
           "assists": 2,
           "penalties": 1
@@ -435,7 +435,7 @@
             "venue": "Griffin Park",
             "lastUpdated": "2022-04-03T16:24:00Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 5,
           "assists": 1,
           "penalties": null
@@ -2598,7 +2598,7 @@
             "venue": "Campos de Sport de El Sardinero",
             "lastUpdated": "2023-04-28T08:38:16Z"
           },
-          "playedMatches": 16,
+          "playedMatches": 17,
           "goals": 13,
           "assists": null,
           "penalties": null
@@ -3063,7 +3063,7 @@
             "venue": "Estadio Ramón Sánchez Pizjuán",
             "lastUpdated": "2024-07-29T17:09:57Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 5,
           "assists": 2,
           "penalties": null
