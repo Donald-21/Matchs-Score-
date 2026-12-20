@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:14:26.262409+00:00",
+  "generatedAt": "2026-12-20T00:01:03.744080+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -2537,8 +2537,8 @@
             "lastUpdated": "2024-07-29T17:09:22Z"
           },
           "playedMatches": 17,
-          "goals": 22,
-          "assists": 3,
+          "goals": 24,
+          "assists": 4,
           "penalties": 5
         },
         {
@@ -4483,6 +4483,37 @@
         },
         {
           "player": {
+            "id": 81391,
+            "name": "Barbero",
+            "firstName": "",
+            "lastName": "Iván Barbero",
+            "dateOfBirth": "1998-08-17",
+            "nationality": "Spain",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2025-10-13T09:42:39Z"
+          },
+          "team": {
+            "id": 712,
+            "name": "FC Arouca",
+            "shortName": "Arouca",
+            "tla": "FCA",
+            "crest": "https://crests.football-data.org/712.png",
+            "address": "Rua Doutor Ângelo Miranda Arouca 4540-140",
+            "website": "http://www.fcarouca.eu",
+            "founded": 1952,
+            "clubColors": "Yellow / Blue",
+            "venue": "Estádio Municipal de Arouca",
+            "lastUpdated": "2022-02-25T16:58:25Z"
+          },
+          "playedMatches": 15,
+          "goals": 8,
+          "assists": null,
+          "penalties": 3
+        },
+        {
+          "player": {
             "id": 182123,
             "name": "Gianluca Prestianni",
             "firstName": "Gianluca",
@@ -4511,37 +4542,6 @@
           "goals": 8,
           "assists": 4,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 81391,
-            "name": "Barbero",
-            "firstName": "",
-            "lastName": "Iván Barbero",
-            "dateOfBirth": "1998-08-17",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2025-10-13T09:42:39Z"
-          },
-          "team": {
-            "id": 712,
-            "name": "FC Arouca",
-            "shortName": "Arouca",
-            "tla": "FCA",
-            "crest": "https://crests.football-data.org/712.png",
-            "address": "Rua Doutor Ângelo Miranda Arouca 4540-140",
-            "website": "http://www.fcarouca.eu",
-            "founded": 1952,
-            "clubColors": "Yellow / Blue",
-            "venue": "Estádio Municipal de Arouca",
-            "lastUpdated": "2022-02-25T16:58:25Z"
-          },
-          "playedMatches": 14,
-          "goals": 7,
-          "assists": null,
-          "penalties": 2
         },
         {
           "player": {
