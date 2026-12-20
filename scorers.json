@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:17:52.518054+00:00",
+  "generatedAt": "2026-12-20T12:34:56.097799+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -2103,6 +2103,37 @@
         },
         {
           "player": {
+            "id": 157538,
+            "name": "Mateo Pellegrino",
+            "firstName": "Mateo",
+            "lastName": "Pellegrino",
+            "dateOfBirth": "2001-10-22",
+            "nationality": "Argentina",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-19T06:54:16Z"
+          },
+          "team": {
+            "id": 99,
+            "name": "ACF Fiorentina",
+            "shortName": "Fiorentina",
+            "tla": "FIO",
+            "crest": "https://crests.football-data.org/99.png",
+            "address": "Viale Manfredo Fanti 4 Firenze 50137",
+            "website": "http://www.acffiorentina.it",
+            "founded": 1926,
+            "clubColors": "Purple / White",
+            "venue": "Stadio Artemio Franchi",
+            "lastUpdated": "2024-04-09T16:20:54Z"
+          },
+          "playedMatches": 16,
+          "goals": 7,
+          "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 3220,
             "name": "Lautaro Martínez",
             "firstName": "Lautaro",
@@ -2347,37 +2378,6 @@
           "playedMatches": 14,
           "goals": 6,
           "assists": 1,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 157538,
-            "name": "Mateo Pellegrino",
-            "firstName": "Mateo",
-            "lastName": "Pellegrino",
-            "dateOfBirth": "2001-10-22",
-            "nationality": "Argentina",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-08-19T06:54:16Z"
-          },
-          "team": {
-            "id": 99,
-            "name": "ACF Fiorentina",
-            "shortName": "Fiorentina",
-            "tla": "FIO",
-            "crest": "https://crests.football-data.org/99.png",
-            "address": "Viale Manfredo Fanti 4 Firenze 50137",
-            "website": "http://www.acffiorentina.it",
-            "founded": 1926,
-            "clubColors": "Purple / White",
-            "venue": "Stadio Artemio Franchi",
-            "lastUpdated": "2024-04-09T16:20:54Z"
-          },
-          "playedMatches": 15,
-          "goals": 6,
-          "assists": null,
           "penalties": null
         },
         {
@@ -2877,7 +2877,7 @@
             "venue": "Estadio del Rayo Vallecano",
             "lastUpdated": "2024-07-29T17:10:35Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 7,
           "assists": 2,
           "penalties": null
@@ -2939,7 +2939,7 @@
             "venue": "Estadio La Rosaleda",
             "lastUpdated": "2022-07-26T17:35:29Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 7,
           "assists": 1,
           "penalties": null
@@ -3788,7 +3788,7 @@
             "venue": "Hitachi Capital Mobility Stadion",
             "lastUpdated": "2022-03-22T10:10:56Z"
           },
-          "playedMatches": 16,
+          "playedMatches": 17,
           "goals": 12,
           "assists": 1,
           "penalties": null
@@ -3819,7 +3819,7 @@
             "venue": "Hitachi Capital Mobility Stadion",
             "lastUpdated": "2022-03-22T10:10:56Z"
           },
-          "playedMatches": 16,
+          "playedMatches": 17,
           "goals": 12,
           "assists": 4,
           "penalties": 1
@@ -4098,7 +4098,7 @@
             "venue": "Cambuurstadion",
             "lastUpdated": "2022-02-25T16:58:09Z"
           },
-          "playedMatches": 16,
+          "playedMatches": 17,
           "goals": 8,
           "assists": 4,
           "penalties": null
@@ -4284,7 +4284,7 @@
             "venue": "Cambuurstadion",
             "lastUpdated": "2022-02-25T16:58:09Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 7,
           "assists": 4,
           "penalties": null

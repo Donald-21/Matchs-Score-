@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:17:52.523382+00:00",
+  "generatedAt": "2026-12-20T12:34:56.104560+00:00",
   "competitions": {
     "PL": {
       "competition": "Premier League",
@@ -1337,25 +1337,6 @@
         {
           "position": 8,
           "team": {
-            "id": 103,
-            "name": "Bologna FC 1909",
-            "shortName": "Bologna",
-            "tla": "BOL",
-            "crest": "https://crests.football-data.org/103.png"
-          },
-          "playedGames": 15,
-          "form": null,
-          "won": 6,
-          "draw": 4,
-          "lost": 5,
-          "points": 22,
-          "goalsFor": 19,
-          "goalsAgainst": 17,
-          "goalDifference": 2
-        },
-        {
-          "position": 9,
-          "team": {
             "id": 102,
             "name": "Atalanta BC",
             "shortName": "Atalanta",
@@ -1370,6 +1351,25 @@
           "points": 22,
           "goalsFor": 28,
           "goalsAgainst": 27,
+          "goalDifference": 1
+        },
+        {
+          "position": 9,
+          "team": {
+            "id": 103,
+            "name": "Bologna FC 1909",
+            "shortName": "Bologna",
+            "tla": "BOL",
+            "crest": "https://crests.football-data.org/103.png"
+          },
+          "playedGames": 16,
+          "form": null,
+          "won": 6,
+          "draw": 4,
+          "lost": 6,
+          "points": 22,
+          "goalsFor": 19,
+          "goalsAgainst": 18,
           "goalDifference": 1
         },
         {
@@ -1470,6 +1470,25 @@
         {
           "position": 15,
           "team": {
+            "id": 99,
+            "name": "ACF Fiorentina",
+            "shortName": "Fiorentina",
+            "tla": "FIO",
+            "crest": "https://crests.football-data.org/99.png"
+          },
+          "playedGames": 16,
+          "form": null,
+          "won": 4,
+          "draw": 3,
+          "lost": 9,
+          "points": 15,
+          "goalsFor": 21,
+          "goalsAgainst": 31,
+          "goalDifference": -10
+        },
+        {
+          "position": 16,
+          "team": {
             "id": 471,
             "name": "US Sassuolo Calcio",
             "shortName": "Sassuolo",
@@ -1487,7 +1506,7 @@
           "goalDifference": -12
         },
         {
-          "position": 16,
+          "position": 17,
           "team": {
             "id": 5890,
             "name": "US Lecce",
@@ -1504,25 +1523,6 @@
           "goalsFor": 15,
           "goalsAgainst": 33,
           "goalDifference": -18
-        },
-        {
-          "position": 17,
-          "team": {
-            "id": 99,
-            "name": "ACF Fiorentina",
-            "shortName": "Fiorentina",
-            "tla": "FIO",
-            "crest": "https://crests.football-data.org/99.png"
-          },
-          "playedGames": 15,
-          "form": null,
-          "won": 3,
-          "draw": 3,
-          "lost": 9,
-          "points": 12,
-          "goalsFor": 20,
-          "goalsAgainst": 31,
-          "goalDifference": -11
         },
         {
           "position": 18,
@@ -2457,6 +2457,25 @@
         {
           "position": 8,
           "team": {
+            "id": 1915,
+            "name": "NEC",
+            "shortName": "NEC",
+            "tla": "NEC",
+            "crest": "https://crests.football-data.org/1915.png"
+          },
+          "playedGames": 17,
+          "form": null,
+          "won": 6,
+          "draw": 5,
+          "lost": 6,
+          "points": 23,
+          "goalsFor": 26,
+          "goalsAgainst": 26,
+          "goalDifference": 0
+        },
+        {
+          "position": 9,
+          "team": {
             "id": 677,
             "name": "FC Groningen",
             "shortName": "Groningen",
@@ -2472,25 +2491,6 @@
           "goalsFor": 38,
           "goalsAgainst": 38,
           "goalDifference": 0
-        },
-        {
-          "position": 9,
-          "team": {
-            "id": 1915,
-            "name": "NEC",
-            "shortName": "NEC",
-            "tla": "NEC",
-            "crest": "https://crests.football-data.org/1915.png"
-          },
-          "playedGames": 16,
-          "form": null,
-          "won": 5,
-          "draw": 5,
-          "lost": 6,
-          "points": 20,
-          "goalsFor": 25,
-          "goalsAgainst": 26,
-          "goalDifference": -1
         },
         {
           "position": 10,
@@ -2634,15 +2634,15 @@
             "tla": "ADO",
             "crest": "https://crests.football-data.org/680.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
           "won": 2,
           "draw": 4,
-          "lost": 9,
+          "lost": 10,
           "points": 10,
           "goalsFor": 19,
-          "goalsAgainst": 32,
-          "goalDifference": -13
+          "goalsAgainst": 33,
+          "goalDifference": -14
         },
         {
           "position": 18,
