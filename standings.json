@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:28:24.908734+00:00",
+  "generatedAt": "2026-12-21T00:33:33.165059+00:00",
   "competitions": {
     "PL": {
       "competition": "Premier League",
@@ -1153,8 +1153,8 @@
           "draw": 4,
           "lost": 7,
           "points": 13,
-          "goalsFor": 10,
-          "goalsAgainst": 21,
+          "goalsFor": 11,
+          "goalsAgainst": 22,
           "goalDifference": -11
         },
         {
@@ -1191,8 +1191,8 @@
           "draw": 3,
           "lost": 10,
           "points": 6,
-          "goalsFor": 18,
-          "goalsAgainst": 35,
+          "goalsFor": 19,
+          "goalsAgainst": 36,
           "goalDifference": -17
         }
       ]
@@ -1362,14 +1362,14 @@
             "tla": "ATA",
             "crest": "https://crests.football-data.org/102.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
           "won": 6,
-          "draw": 4,
+          "draw": 5,
           "lost": 5,
-          "points": 22,
-          "goalsFor": 28,
-          "goalsAgainst": 27,
+          "points": 23,
+          "goalsFor": 30,
+          "goalsAgainst": 29,
           "goalDifference": 1
         },
         {
@@ -1381,14 +1381,14 @@
             "tla": "NAP",
             "crest": "https://crests.football-data.org/113.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
           "won": 5,
-          "draw": 5,
+          "draw": 6,
           "lost": 5,
-          "points": 20,
-          "goalsFor": 20,
-          "goalsAgainst": 16,
+          "points": 21,
+          "goalsFor": 22,
+          "goalsAgainst": 18,
           "goalDifference": 4
         },
         {
@@ -1615,15 +1615,15 @@
             "tla": "RMA",
             "crest": "https://crests.football-data.org/86.png"
           },
-          "playedGames": 17,
+          "playedGames": 18,
           "form": null,
-          "won": 13,
+          "won": 14,
           "draw": 1,
           "lost": 3,
-          "points": 40,
-          "goalsFor": 44,
+          "points": 43,
+          "goalsFor": 47,
           "goalsAgainst": 14,
-          "goalDifference": 30
+          "goalDifference": 33
         },
         {
           "position": 3,
@@ -1824,15 +1824,15 @@
             "tla": "DEP",
             "crest": "https://crests.football-data.org/560.png"
           },
-          "playedGames": 16,
+          "playedGames": 17,
           "form": null,
           "won": 4,
           "draw": 7,
-          "lost": 5,
+          "lost": 6,
           "points": 19,
           "goalsFor": 20,
-          "goalsAgainst": 24,
-          "goalDifference": -4
+          "goalsAgainst": 27,
+          "goalDifference": -7
         },
         {
           "position": 14,
@@ -1875,6 +1875,25 @@
         {
           "position": 16,
           "team": {
+            "id": 82,
+            "name": "Getafe CF",
+            "shortName": "Getafe",
+            "tla": "GET",
+            "crest": "https://crests.football-data.org/82.png"
+          },
+          "playedGames": 17,
+          "form": null,
+          "won": 4,
+          "draw": 4,
+          "lost": 9,
+          "points": 16,
+          "goalsFor": 9,
+          "goalsAgainst": 26,
+          "goalDifference": -17
+        },
+        {
+          "position": 17,
+          "team": {
             "id": 558,
             "name": "RC Celta de Vigo",
             "shortName": "Celta",
@@ -1892,7 +1911,7 @@
           "goalDifference": -7
         },
         {
-          "position": 17,
+          "position": 18,
           "team": {
             "id": 88,
             "name": "Levante UD",
@@ -1903,31 +1922,12 @@
           "playedGames": 17,
           "form": null,
           "won": 2,
-          "draw": 8,
-          "lost": 7,
-          "points": 14,
+          "draw": 7,
+          "lost": 8,
+          "points": 13,
           "goalsFor": 22,
-          "goalsAgainst": 30,
-          "goalDifference": -8
-        },
-        {
-          "position": 18,
-          "team": {
-            "id": 82,
-            "name": "Getafe CF",
-            "shortName": "Getafe",
-            "tla": "GET",
-            "crest": "https://crests.football-data.org/82.png"
-          },
-          "playedGames": 17,
-          "form": null,
-          "won": 3,
-          "draw": 5,
-          "lost": 9,
-          "points": 14,
-          "goalsFor": 8,
-          "goalsAgainst": 26,
-          "goalDifference": -18
+          "goalsAgainst": 31,
+          "goalDifference": -9
         },
         {
           "position": 19,
@@ -2332,13 +2332,13 @@
           },
           "playedGames": 17,
           "form": null,
-          "won": 12,
-          "draw": 3,
+          "won": 13,
+          "draw": 2,
           "lost": 2,
-          "points": 39,
-          "goalsFor": 54,
+          "points": 41,
+          "goalsFor": 55,
           "goalsAgainst": 18,
-          "goalDifference": 36
+          "goalDifference": 37
         },
         {
           "position": 2,
@@ -2580,12 +2580,12 @@
           "playedGames": 17,
           "form": null,
           "won": 4,
-          "draw": 6,
-          "lost": 7,
-          "points": 18,
+          "draw": 5,
+          "lost": 8,
+          "points": 17,
           "goalsFor": 17,
-          "goalsAgainst": 28,
-          "goalDifference": -11
+          "goalsAgainst": 29,
+          "goalDifference": -12
         },
         {
           "position": 15,
@@ -2735,14 +2735,14 @@
             "tla": "CD ",
             "crest": "https://crests.football-data.org/5530.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "form": null,
           "won": 7,
-          "draw": 4,
+          "draw": 5,
           "lost": 3,
-          "points": 25,
-          "goalsFor": 20,
-          "goalsAgainst": 12,
+          "points": 26,
+          "goalsFor": 21,
+          "goalsAgainst": 13,
           "goalDifference": 8
         },
         {
@@ -2900,6 +2900,25 @@
         {
           "position": 13,
           "team": {
+            "id": 5543,
+            "name": "Vitória SC",
+            "shortName": "Vitória SC",
+            "tla": "GUI",
+            "crest": "https://crests.football-data.org/5543.png"
+          },
+          "playedGames": 15,
+          "form": null,
+          "won": 3,
+          "draw": 6,
+          "lost": 6,
+          "points": 15,
+          "goalsFor": 15,
+          "goalsAgainst": 15,
+          "goalDifference": 0
+        },
+        {
+          "position": 14,
+          "team": {
             "id": 9136,
             "name": "CF Estrela da Amadora",
             "shortName": "Amadora",
@@ -2915,25 +2934,6 @@
           "goalsFor": 22,
           "goalsAgainst": 27,
           "goalDifference": -5
-        },
-        {
-          "position": 14,
-          "team": {
-            "id": 5543,
-            "name": "Vitória SC",
-            "shortName": "Vitória SC",
-            "tla": "GUI",
-            "crest": "https://crests.football-data.org/5543.png"
-          },
-          "playedGames": 14,
-          "form": null,
-          "won": 3,
-          "draw": 5,
-          "lost": 6,
-          "points": 14,
-          "goalsFor": 14,
-          "goalsAgainst": 14,
-          "goalDifference": 0
         },
         {
           "position": 15,

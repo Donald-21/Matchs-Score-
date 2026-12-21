@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:28:24.904800+00:00",
+  "generatedAt": "2026-12-21T00:33:33.160778+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -1973,7 +1973,7 @@
             "lastUpdated": "2024-04-09T16:20:48Z"
           },
           "playedMatches": 16,
-          "goals": 10,
+          "goals": 11,
           "assists": 2,
           "penalties": null
         },
@@ -2568,9 +2568,9 @@
             "lastUpdated": "2022-02-19T08:59:31Z"
           },
           "playedMatches": 18,
-          "goals": 15,
-          "assists": 3,
-          "penalties": 4
+          "goals": 17,
+          "assists": 4,
+          "penalties": 5
         },
         {
           "player": {
@@ -2946,6 +2946,37 @@
         },
         {
           "player": {
+            "id": 125010,
+            "name": "Jude Bellingham",
+            "firstName": "Jude",
+            "lastName": "Bellingham",
+            "dateOfBirth": "2003-06-29",
+            "nationality": "England",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T11:16:29Z"
+          },
+          "team": {
+            "id": 86,
+            "name": "Real Madrid CF",
+            "shortName": "Real Madrid",
+            "tla": "RMA",
+            "crest": "https://crests.football-data.org/86.png",
+            "address": "Avenida Concha Espina, 1 Madrid 28036",
+            "website": "http://www.realmadrid.com",
+            "founded": 1902,
+            "clubColors": "White / Purple",
+            "venue": "Estadio Santiago Bernabéu",
+            "lastUpdated": "2022-02-19T08:59:31Z"
+          },
+          "playedMatches": 17,
+          "goals": 6,
+          "assists": 6,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 82516,
             "name": "Luka Sučić",
             "firstName": "Luka",
@@ -3097,37 +3128,6 @@
           "playedMatches": 16,
           "goals": 5,
           "assists": 2,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 125010,
-            "name": "Jude Bellingham",
-            "firstName": "Jude",
-            "lastName": "Bellingham",
-            "dateOfBirth": "2003-06-29",
-            "nationality": "England",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:29Z"
-          },
-          "team": {
-            "id": 86,
-            "name": "Real Madrid CF",
-            "shortName": "Real Madrid",
-            "tla": "RMA",
-            "crest": "https://crests.football-data.org/86.png",
-            "address": "Avenida Concha Espina, 1 Madrid 28036",
-            "website": "http://www.realmadrid.com",
-            "founded": 1902,
-            "clubColors": "White / Purple",
-            "venue": "Estadio Santiago Bernabéu",
-            "lastUpdated": "2022-02-19T08:59:31Z"
-          },
-          "playedMatches": 17,
-          "goals": 5,
-          "assists": 6,
           "penalties": null
         }
       ]
@@ -4074,6 +4074,37 @@
         },
         {
           "player": {
+            "id": 119731,
+            "name": "Ricardo Pepi",
+            "firstName": "Ricardo",
+            "lastName": "Pepi",
+            "dateOfBirth": "2003-01-09",
+            "nationality": "USA",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": 16,
+            "lastUpdated": "2026-06-01T11:16:31Z"
+          },
+          "team": {
+            "id": 674,
+            "name": "PSV",
+            "shortName": "PSV",
+            "tla": "PSV",
+            "crest": "https://crests.football-data.org/674.png",
+            "address": "Fredriklaan 10a Eindhoven 5616 NH",
+            "website": "http://www.psv.nl",
+            "founded": 1913,
+            "clubColors": "Red / White",
+            "venue": "Philips Stadion",
+            "lastUpdated": "2022-03-06T09:30:40Z"
+          },
+          "playedMatches": 14,
+          "goals": 8,
+          "assists": 1,
+          "penalties": 2
+        },
+        {
+          "player": {
             "id": 178013,
             "name": "Rafik el Arguioui",
             "firstName": "Rafik",
@@ -4195,37 +4226,6 @@
           "goals": 7,
           "assists": 4,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 119731,
-            "name": "Ricardo Pepi",
-            "firstName": "Ricardo",
-            "lastName": "Pepi",
-            "dateOfBirth": "2003-01-09",
-            "nationality": "USA",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": 16,
-            "lastUpdated": "2026-06-01T11:16:31Z"
-          },
-          "team": {
-            "id": 674,
-            "name": "PSV",
-            "shortName": "PSV",
-            "tla": "PSV",
-            "crest": "https://crests.football-data.org/674.png",
-            "address": "Fredriklaan 10a Eindhoven 5616 NH",
-            "website": "http://www.psv.nl",
-            "founded": 1913,
-            "clubColors": "Red / White",
-            "venue": "Philips Stadion",
-            "lastUpdated": "2022-03-06T09:30:40Z"
-          },
-          "playedMatches": 14,
-          "goals": 7,
-          "assists": 1,
-          "penalties": 2
         },
         {
           "player": {
@@ -4786,7 +4786,7 @@
             "venue": "Cidade do Futebol",
             "lastUpdated": "2022-02-20T08:40:31Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 5,
           "assists": 1,
           "penalties": 1
