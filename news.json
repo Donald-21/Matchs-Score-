@@ -1,10 +1,157 @@
 {
-  "generatedAt": "2026-12-22T10:29:27.454177+00:00",
+  "generatedAt": "2026-12-22T19:30:40.527476+00:00",
   "source": "BBC Sport, The Guardian, ESPN",
   "articles": [
     {
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T19:28:20+00:00"
+    },
+    {
+      "title": "Miles better? The running data that could help Premier League teams go the distance",
+      "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between physical data and success in the 2026-27 Premier",
+      "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-22T19:00:11+00:00"
+    },
+    {
+      "title": "Ruiz leaves Brighton after only four months",
+      "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T18:54:36+00:00"
+    },
+    {
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T17:58:06+00:00"
+    },
+    {
+      "title": "Bellingham takes nan as he is honoured by hometown",
+      "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
+      "url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T17:29:46+00:00"
+    },
+    {
+      "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+      "summary": "‘I made the best memories of my career here,’ striker says Australia forward signs three-and-a-half-year contract Chelsea have re-signed Sam Kerr on a three-and-a-half-year contract from Gotham FC after completing a shock transfer deal with the NWSL side. The Guardian revealed on Monday the interest in bringing the Australia striker back to Chelsea , with wh",
+      "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-22T16:32:04+00:00"
+    },
+    {
+      "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
+      "summary": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T16:23:49+00:00"
+    },
+    {
+      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+      "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional int",
+      "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-22T15:57:53+00:00"
+    },
+    {
+      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+      "summary": "Bellingham given award at Black Country Living Museum England star is joined by his family and former teachers The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of Dudley in an emotional ceremony on Tuesday. Bellingham Continue reading...",
+      "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-22T15:49:52+00:00"
+    },
+    {
+      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+      "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023. The former president of the Spanish football federation had app",
+      "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-22T15:47:35+00:00"
+    },
+    {
+      "title": "Rangers hit with ticket sanctions over fans' pyro use",
+      "summary": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T15:42:35+00:00"
+    },
+    {
+      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+      "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T15:33:06+00:00"
+    },
+    {
+      "title": "Southampton fined £80,000 over provocative ‘spygate’ celebrations",
+      "summary": "Middlesbrough fined £5,000 after mass confrontation Goal celebration risked ‘provoking crowd violence’ Southampton have been hit with an £80,000 fine by the Football Association after Finn Azaz’s provocative celebration in front of Middlesbrough’s fans sparked an on-field brawl. Boro have been fined £5,000 for their role in a mass confrontation that occurred",
+      "url": "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-22T15:14:24+00:00"
+    },
+    {
+      "title": "Blackburn post loss of £15.8m despite player sales",
+      "summary": "Blackburn Rovers post a loss of £15.8m for the financial year ending March 31 despite a £9.1m profit on player sales.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T15:06:09+00:00"
+    },
+    {
+      "title": "Scotland forward Davidson to join Tottenham",
+      "summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T14:43:21+00:00"
+    },
+    {
+      "title": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
+      "summary": "The top flight is the promised land for fans, but it can be the end of the road for young players trying to break through By Playing in the Shadows Ipswich knew what to expect when they were promoted to the Premier League this season, but it was a shock when they reached the top flight two years ago. The club jumped up two divisions, from League One to the P",
+      "url": "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-22T14:00:04+00:00"
+    },
+    {
+      "title": "Richarlison agrees to join Trabzonspor from Tottenham",
+      "summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T13:27:14+00:00"
+    },
+    {
+      "title": "Legia Warsaw fans sentenced over Villa clashes",
+      "summary": "The eight were given suspended prison terms over clashes in 2023 in Birmingham.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz6qq6je168o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T12:59:55+00:00"
+    },
+    {
+      "title": "David Squires on … Santa Haaland bringing joy to the football world",
+      "summary": "Our cartoonist on some strange requests from visitors to the undercover Manchester City striker’s grotto Buy a copy of this cartoon in our Print Shop David’s book, Chaos in the Box: buy it now Continue reading...",
+      "url": "https://www.theguardian.com/football/picture/2026/dec/22/david-squires-on-santa-haaland-bringing-joy-to-the-football-world",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-22T11:38:31+00:00"
+    },
+    {
+      "title": "Imps lost £1.9m in League One title-winning season",
+      "summary": "Lincoln report that they made an operating loss of £1.9m in the season that they won the League One title.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T11:21:29+00:00"
+    },
+    {
+      "title": "Man City appeal hearing concludes - this is what happens now",
+      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T10:39:11+00:00"
+    },
+    {
       "title": "Man Utd target Watkins has 'no interest' in Premier League return",
-      "summary": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+      "summary": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-22T10:12:36+00:00"
@@ -15,13 +162,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
       "source": "The Guardian",
       "publishedAt": "2026-12-22T10:00:50+00:00"
-    },
-    {
-      "title": "Imps lost £1.9m in League One title-winning season",
-      "summary": "Lincoln report that they made an operating loss of £1.9m in the season that they won the League One title.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-22T09:56:06+00:00"
     },
     {
       "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
@@ -122,7 +262,7 @@
       "publishedAt": "2026-12-21T23:30:04+00:00"
     },
     {
-      "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+      "title": "'We could have done better' - Alonso on Chelsea defeat by Villa",
       "summary": "Chelsea manager Xabi Alonso believes his side \"could have done better\" in their 2-0 loss to Aston Villa, after second-half goals from Danny Welbeck and Joao Pedro were both ruled out for offside against Unai Emery's ten-man team.",
       "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
@@ -143,20 +283,6 @@
       "publishedAt": "2026-12-21T22:40:58+00:00"
     },
     {
-      "title": "Man City appeal hearing concludes with outcome expected in January",
-      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T21:09:37+00:00"
-    },
-    {
-      "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
-      "summary": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T20:47:06+00:00"
-    },
-    {
       "title": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop",
       "summary": "Only four clubs in United’s dire position have escaped relegation – and this is how they did it Manchester United fans, do you want the good news or the bad news? Well, the latter is that only four teams loitering at the bottom of the Premier League table at Christmas have avoided relegation. The good news is that all four of those plucky teams had 10 points",
       "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
@@ -171,25 +297,11 @@
       "publishedAt": "2026-12-21T19:10:44+00:00"
     },
     {
-      "title": "Burnley under transfer embargo for late accounts",
-      "summary": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T19:03:41+00:00"
-    },
-    {
       "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
       "summary": "Fifa’s chief financial officer among those not informed Project intended to start in Gaza still not off the ground Gianni Infantino sidelined the Fifa council and other key ­committees when pledging that the world ­governing body would spearhead a $75m investment into the Donald Trump‑led Board of Peace earlier this year. Emails seen by the Guardian&nbsp;sho",
       "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace",
       "source": "The Guardian",
       "publishedAt": "2026-12-21T17:30:40+00:00"
-    },
-    {
-      "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
-      "summary": "The Spaniard’s task in the US differs from those of his previous jobs with Belgium and Portugal. That brings expectations and opportunity for both sides Before wading through the hand-wringing about the ambition of US Soccer’s appointment of Roberto Martínez, let’s start with the boxes he checks. He has coached national teams at previous World Cups and, on t",
-      "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-21T17:20:40+00:00"
     },
     {
       "title": "Manchester United and the reality of being bottom at Christmas",
@@ -239,118 +351,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-21T12:35:27+00:00"
-    },
-    {
-      "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
-      "summary": "Brazil forward has been out in cold since start of season Deal to Turkish club would include €2m in add-ons Tottenham have agreed a deal with Trabzonspor for the sale of Richarlison in January for €10m plus €2m in add-ons. Spurs are keen for the Brazil forward to accept the move, although he could have other options and would prefer to stay in the Premier Le",
-      "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-21T11:23:21+00:00"
-    },
-    {
-      "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
-      "summary": "England forward scored her first WSL goal for Manchester City while London City goalkeeper was decisive again “Mentality monsters” was the nickname given to Emma Hayes’s all-conquering Chelsea team over the many years she was in the Women’s Super League. Some of that aura started to dissipate last season but Saturday’s hard-fought 2-1 victory over Brighton s",
-      "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-21T11:23:09+00:00"
-    },
-    {
-      "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
-      "summary": "Australia striker is club’s joint all-time top goalscorer Gotham likely to demand large fee for 33-year-old Chelsea are exploring the possibility of re-signing Sam Kerr in January, the Guardian can reveal. The 33-year-old Australia forward left Chelsea at the end of last season after a trophy-laden spell of six‑and‑a‑half years when she became the club’s joi",
-      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-21T11:08:29+00:00"
-    },
-    {
-      "title": "Tottenham agree to sell Richarlison to Trabzonspor",
-      "summary": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T10:44:59+00:00"
-    },
-    {
-      "title": "Pocognoli - from humble beginnings to Scotland job",
-      "summary": "Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T09:20:06+00:00"
-    },
-    {
-      "title": "'I felt I was representing all girls' - life as a female Premier League official",
-      "summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T06:49:31+00:00"
-    },
-    {
-      "title": "Premier League: 10 talking points from the weekend’s action",
-      "summary": "Manchester United make life difficult for Arsenal, Gianluigi Donnarumma has a mare and Brighton eye title tilt Latest table | Top scorers | Follow us over on TikTok Manchester United will be bottom of the table on Christmas Day after another defeat, their ninth in the league, but the last 30 minutes at the Emirates Stadium suggested Mauricio Pochettino’s sid",
-      "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-21T06:00:30+00:00"
-    },
-    {
-      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
-      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at Old Trafford.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-20T23:17:20+00:00"
-    },
-    {
-      "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
-      "summary": "Manchester United repeatedly cut through the heart of the champions as Mikel Arteta’s defence and midfield malfunctioned This was a strange game between two strange teams. Then again, we are now at the midwinter point of a genuinely strange Premier League season and this was an afternoon at the Emirates Stadium where, like Manchester&nbsp;City’s accounts, so",
-      "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-20T22:10:03+00:00"
-    },
-    {
-      "title": "Forest withstand nervy finish to earn win over Everton",
-      "summary": "Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-20T20:30:09+00:00"
-    },
-    {
-      "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
-      "summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-20T20:03:21+00:00"
-    },
-    {
-      "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
-      "summary": "Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-20T20:03:18+00:00"
-    },
-    {
-      "title": "Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone",
-      "summary": "Ipswich’s hammered 4-0 by Brighton proves final straw Garcia, Pereira and Corberán among contenders for job Ipswich have sacked Gary O’Neil after six months in the wake of a nosedive in form that has left the relegation strugglers without a win in their past 10 games. O’Neil departs after a spell that started brightly, with Ipswich appearing to adapt quickly",
-      "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-20T20:03:00+00:00"
-    },
-    {
-      "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
-      "summary": "A Diego Gomez double powers Brighton to a 4-0 win which leaves Fabian Hurzeler's side sitting third in the Premier League table at Christmas, while a tenth game without a win ends Gary O'Neil's time in charge at Ipswich Town.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-20T20:02:26+00:00"
-    },
-    {
-      "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
-      "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-20T18:53:52+00:00"
-    },
-    {
-      "title": "Rangers thump Hearts at home to render title race a strictly Glasgow affair",
-      "summary": "Albeit nobody was willing to admit it, this was the result that ends Hearts’ hopes of ending a four-decade wait for a non‑Old Firm side to be crowned champions of Scotland. For this season, at least. Derek McInnes is presiding over a relentless, powerful Rangers side who are now the legitimate favourites for the title. Similarities between this Rangers team ",
-      "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-20T16:37:22+00:00"
     }
   ]
 }

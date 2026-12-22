@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:29:26.635014+00:00",
+  "generatedAt": "2026-12-22T19:30:38.785231+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -4662,7 +4662,7 @@
             "venue": "Estádio Municipal de Braga",
             "lastUpdated": "2022-02-19T08:44:56Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 6,
           "assists": 2,
           "penalties": null
@@ -4755,7 +4755,7 @@
             "venue": "Estádio Municipal do Fontelo",
             "lastUpdated": "2025-12-31T21:03:20Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 5,
           "assists": 1,
           "penalties": null
