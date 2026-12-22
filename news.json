@@ -1,7 +1,91 @@
 {
-  "generatedAt": "2026-12-22T02:48:35.295558+00:00",
+  "generatedAt": "2026-12-22T10:29:27.454177+00:00",
   "source": "BBC Sport, The Guardian, ESPN",
   "articles": [
+    {
+      "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+      "summary": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T10:12:36+00:00"
+    },
+    {
+      "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
+      "summary": "The Canadian Premier League commissioner and former Football Australia CEO sees the success of the 2026 World Cup as proof the sport has a new epicenter North America is now the epicenter of global soccer and the era of the co-hosted mega World Cup is here to stay, says James Johnson, the former Fifa executive who led the 2023 Women’s World Cup in Australia ",
+      "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-22T10:00:50+00:00"
+    },
+    {
+      "title": "Imps lost £1.9m in League One title-winning season",
+      "summary": "Lincoln report that they made an operating loss of £1.9m in the season that they won the League One title.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T09:56:06+00:00"
+    },
+    {
+      "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+      "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T09:37:14+00:00"
+    },
+    {
+      "title": "Neymar extends contract with Santos",
+      "summary": "Neymar ends speculation about his future by signing a new contract until December 2027 with Brazilian club Santos.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T08:34:53+00:00"
+    },
+    {
+      "title": "Top for Christmas but will 2027 deliver for Boro?",
+      "summary": "Middlesbrough can enjoy Christmas at the top of the Championship, but will they get the Premier League present they crave?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T08:33:12+00:00"
+    },
+    {
+      "title": "Rooney to star in new BBC football quiz show",
+      "summary": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T08:00:07+00:00"
+    },
+    {
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
+      "summary": "Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our countdown to the planet’s best players this year 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-22T08:00:06+00:00"
+    },
+    {
+      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+      "summary": "As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhausted. The fitness test at the Football Association’s national performan",
+      "url": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-22T08:00:02+00:00"
+    },
+    {
+      "title": "The teenager capped by three countries and tipped to replace Kane",
+      "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T07:31:03+00:00"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-22T07:18:25+00:00"
+    },
+    {
+      "title": "‘The heart of our communities’: how football clubs like Everton are tackling the Neets crisis",
+      "summary": "Club charities offer targeted support for 16- to 24-year-olds – and they are keen to do more if they receive funding After only three days’ training as a football steward, James Leece may have expected an easier first day on the job than the adrenaline-pumping frenzy of a Merseyside derby. But last month, the 20-year-old found himself at Everton’s Hill Dicki",
+      "url": "https://www.theguardian.com/society/2026/dec/22/youth-hubs-football-clubs-neets-training-employment",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-22T07:00:58+00:00"
+    },
     {
       "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
       "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
@@ -10,7 +94,7 @@
       "publishedAt": "2026-12-22T00:07:19+00:00"
     },
     {
-      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "title": "One rushed and one overturned - Aston Villa's red-card chaos",
       "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
@@ -22,6 +106,13 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-21T23:59:48+00:00"
+    },
+    {
+      "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+      "summary": "Chelsea pay for errors from Acheampong and Estêvão Emery feels festive cheer: ‘This is my Christmas today’ Xabi Alonso admitted that Chelsea were guilty of soft defending as they fell to a 2-0 defeat at home to Aston Villa . A ruthless double from Alysson lifted 10-man Villa into seventh place and Alonso was honest about his side’s efforts during a disappoin",
+      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-21T23:43:10+00:00"
     },
     {
       "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
@@ -50,20 +141,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league",
       "source": "The Guardian",
       "publishedAt": "2026-12-21T22:40:58+00:00"
-    },
-    {
-      "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
-      "summary": "Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in Birmingham reminded him of a cemetery, but there is plenty of life in the Argentina goalkeeper’s old side. This was Unai Emery’s Aston Villa at their clinical, clever best, even after they lost João Gomes to a silly red card early in the second half. It was hard to",
-      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-21T22:00:56+00:00"
-    },
-    {
-      "title": "Football Daily",
-      "summary": "Are United improving or were Arsenal just bad? And does bottom at Christmas matter?",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pvhhhd?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T21:12:00+00:00"
     },
     {
       "title": "Man City appeal hearing concludes with outcome expected in January",
@@ -101,20 +178,6 @@
       "publishedAt": "2026-12-21T19:03:41+00:00"
     },
     {
-      "title": "BBC Women's Football Weekly",
-      "summary": "Why did Arsenal spend £850k to make Nick Cushing their new head coach?",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pvh2t7?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T18:34:00+00:00"
-    },
-    {
-      "title": "Swansea agree fee for winger Ronald's Mexico move",
-      "summary": "The Brazilian bids farewell on social media to Swansea City ahead of move to Mexican side Club Necaxa.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T18:02:51+00:00"
-    },
-    {
       "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
       "summary": "Fifa’s chief financial officer among those not informed Project intended to start in Gaza still not off the ground Gianni Infantino sidelined the Fifa council and other key ­committees when pledging that the world ­governing body would spearhead a $75m investment into the Donald Trump‑led Board of Peace earlier this year. Emails seen by the Guardian&nbsp;sho",
       "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace",
@@ -150,20 +213,6 @@
       "publishedAt": "2026-12-21T15:43:54+00:00"
     },
     {
-      "title": "No doubt Celtic still need McGregor, says Jackson",
-      "summary": "Celtic still need captain Callum McGregor, says former player Darren Jackson.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T15:06:43+00:00"
-    },
-    {
-      "title": "Martinez confirmed as new USA manager",
-      "summary": "Former Portugal boss Roberto Martinez confirmed as the new USA national team manager.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T14:52:15+00:00"
-    },
-    {
       "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
       "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
@@ -185,25 +234,11 @@
       "publishedAt": "2026-12-21T13:11:29+00:00"
     },
     {
-      "title": "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga",
-      "summary": "The 2023-24 champions’ late flurry took down Eintracht Frankfurt but coach Carles Martínez was not happy And just like that, Bayer&nbsp;Leverkusen have returned to the top of the Bundesliga. It was rather less expected than the last time they occupied first place, on the final day of that glorious, unbeaten 2023-24 season, and if on paper it represented a re",
-      "url": "https://www.theguardian.com/football/2026/dec/21/patrik-schick-bayer-leverkusen-eintracht-frankfurt-top-of-bundesliga",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-21T12:46:16+00:00"
-    },
-    {
       "title": "England assistant Barry on Ipswich job shortlist",
       "summary": "England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-21T12:35:27+00:00"
-    },
-    {
-      "title": "I block critics on social media - Kerkez",
-      "summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T12:01:07+00:00"
     },
     {
       "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
@@ -241,20 +276,6 @@
       "publishedAt": "2026-12-21T09:20:06+00:00"
     },
     {
-      "title": "The 100 best male footballers in the world 2026 – Nos 100-71",
-      "summary": "Johan Manzambi, Cape Verde’s World Cup hero Vozinha and Aleksandar Pavlovic are among the first 30 names on our annual countdown 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-21T08:00:36+00:00"
-    },
-    {
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T07:18:55+00:00"
-    },
-    {
       "title": "'I felt I was representing all girls' - life as a female Premier League official",
       "summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
@@ -267,20 +288,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
       "source": "The Guardian",
       "publishedAt": "2026-12-21T06:00:30+00:00"
-    },
-    {
-      "title": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
-      "summary": "Rubin Colwill is different to most footballers - from his throwback playing style to his \"old people\" interests off the field.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T04:24:23+00:00"
-    },
-    {
-      "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
-      "summary": "Frenchman now on 25 goals for season as Real Madrid win Freiburg go second in Germany; Napoli left frustrated Real Madrid ⁠kept the gap to the La Liga leaders, Barcelona, ⁠to eight ⁠points ​heading into the winter break after Kylian ⁠Mbappé scored twice in a 3-0 win at ⁠ Deportivo A Coruña on ​Sunday evening. Mbappé opened the scoring with a penalty in ​the ",
-      "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-20T23:51:31+00:00"
     },
     {
       "title": "Man Utd players need to acknowledge relegation battle - Rooney",
@@ -344,13 +351,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report",
       "source": "The Guardian",
       "publishedAt": "2026-12-20T16:37:22+00:00"
-    },
-    {
-      "title": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
-      "summary": "It is only a matter of weeks ago that everything seemed to be going wrong for Kevin Danso. Sunderland’s central defensive summer signing from Tottenham was responsible for a series of goal-conceding errors and even his manager, Régis Le Bris, admitted that he had a severe case of fractured confidence. Here, though, Danso moved into a different world. As the ",
-      "url": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-20T16:18:12+00:00"
     }
   ]
 }
