@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:13:34.206283+00:00",
+  "generatedAt": "2026-12-22T02:48:34.326702+00:00",
   "competitions": {
     "PL": {
       "competition": "Premier League",
@@ -1655,13 +1655,13 @@
           },
           "playedGames": 17,
           "form": null,
-          "won": 10,
+          "won": 9,
           "draw": 4,
-          "lost": 3,
-          "points": 34,
+          "lost": 4,
+          "points": 31,
           "goalsFor": 29,
-          "goalsAgainst": 23,
-          "goalDifference": 6
+          "goalsAgainst": 25,
+          "goalDifference": 4
         },
         {
           "position": 5,
@@ -1685,6 +1685,25 @@
         {
           "position": 6,
           "team": {
+            "id": 77,
+            "name": "Athletic Club",
+            "shortName": "Athletic",
+            "tla": "ATH",
+            "crest": "https://crests.football-data.org/77.png"
+          },
+          "playedGames": 17,
+          "form": null,
+          "won": 7,
+          "draw": 6,
+          "lost": 4,
+          "points": 27,
+          "goalsFor": 28,
+          "goalsAgainst": 18,
+          "goalDifference": 10
+        },
+        {
+          "position": 7,
+          "team": {
             "id": 94,
             "name": "Villarreal CF",
             "shortName": "Villarreal",
@@ -1702,7 +1721,7 @@
           "goalDifference": 8
         },
         {
-          "position": 7,
+          "position": 8,
           "team": {
             "id": 92,
             "name": "Real Sociedad de Fútbol",
@@ -1719,25 +1738,6 @@
           "goalsFor": 28,
           "goalsAgainst": 37,
           "goalDifference": -9
-        },
-        {
-          "position": 8,
-          "team": {
-            "id": 77,
-            "name": "Athletic Club",
-            "shortName": "Athletic",
-            "tla": "ATH",
-            "crest": "https://crests.football-data.org/77.png"
-          },
-          "playedGames": 17,
-          "form": null,
-          "won": 6,
-          "draw": 6,
-          "lost": 5,
-          "points": 24,
-          "goalsFor": 26,
-          "goalsAgainst": 18,
-          "goalDifference": 8
         },
         {
           "position": 9,
@@ -2208,7 +2208,7 @@
             "name": "Le Mans FC",
             "shortName": "Le Mans",
             "tla": "LMF",
-            "crest": "https://crests.football-data.org/535.png"
+            "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
           },
           "playedGames": 14,
           "form": null,
@@ -2684,8 +2684,8 @@
           "draw": 1,
           "lost": 0,
           "points": 43,
-          "goalsFor": 35,
-          "goalsAgainst": 9,
+          "goalsFor": 38,
+          "goalsAgainst": 12,
           "goalDifference": 26
         },
         {
@@ -2855,8 +2855,8 @@
           "draw": 5,
           "lost": 6,
           "points": 17,
-          "goalsFor": 20,
-          "goalsAgainst": 22,
+          "goalsFor": 23,
+          "goalsAgainst": 25,
           "goalDifference": -2
         },
         {
