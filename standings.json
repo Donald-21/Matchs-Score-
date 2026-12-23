@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:30:38.791853+00:00",
+  "generatedAt": "2026-12-23T01:33:27.974516+00:00",
   "competitions": {
     "PL": {
       "competition": "Premier League",
@@ -2716,15 +2716,15 @@
             "tla": "SPO",
             "crest": "https://crests.football-data.org/498.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "form": null,
-          "won": 9,
+          "won": 10,
           "draw": 3,
           "lost": 2,
-          "points": 30,
-          "goalsFor": 31,
-          "goalsAgainst": 15,
-          "goalDifference": 16
+          "points": 33,
+          "goalsFor": 34,
+          "goalsAgainst": 16,
+          "goalDifference": 18
         },
         {
           "position": 4,
@@ -2748,6 +2748,25 @@
         {
           "position": 5,
           "team": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga",
+            "shortName": "Braga",
+            "tla": "SCB",
+            "crest": "https://crests.football-data.org/5613.png"
+          },
+          "playedGames": 15,
+          "form": null,
+          "won": 7,
+          "draw": 3,
+          "lost": 5,
+          "points": 24,
+          "goalsFor": 22,
+          "goalsAgainst": 19,
+          "goalDifference": 3
+        },
+        {
+          "position": 6,
+          "team": {
             "id": 5533,
             "name": "Gil Vicente FC",
             "shortName": "Gil Vicente",
@@ -2765,7 +2784,7 @@
           "goalDifference": 1
         },
         {
-          "position": 6,
+          "position": 7,
           "team": {
             "id": 712,
             "name": "FC Arouca",
@@ -2784,25 +2803,6 @@
           "goalDifference": 4
         },
         {
-          "position": 7,
-          "team": {
-            "id": 5613,
-            "name": "Sporting Clube de Braga",
-            "shortName": "Braga",
-            "tla": "SCB",
-            "crest": "https://crests.football-data.org/5613.png"
-          },
-          "playedGames": 15,
-          "form": null,
-          "won": 6,
-          "draw": 4,
-          "lost": 5,
-          "points": 22,
-          "goalsFor": 19,
-          "goalsAgainst": 17,
-          "goalDifference": 2
-        },
-        {
           "position": 8,
           "team": {
             "id": 5527,
@@ -2814,12 +2814,12 @@
           "playedGames": 15,
           "form": null,
           "won": 6,
-          "draw": 4,
-          "lost": 5,
-          "points": 22,
-          "goalsFor": 18,
-          "goalsAgainst": 19,
-          "goalDifference": -1
+          "draw": 3,
+          "lost": 6,
+          "points": 21,
+          "goalsFor": 20,
+          "goalsAgainst": 22,
+          "goalDifference": -2
         },
         {
           "position": 9,
@@ -3001,15 +3001,15 @@
             "tla": "EST",
             "crest": "https://crests.football-data.org/582.png"
           },
-          "playedGames": 13,
+          "playedGames": 14,
           "form": null,
           "won": 1,
           "draw": 3,
-          "lost": 9,
+          "lost": 10,
           "points": 6,
-          "goalsFor": 8,
-          "goalsAgainst": 23,
-          "goalDifference": -15
+          "goalsFor": 9,
+          "goalsAgainst": 26,
+          "goalDifference": -17
         }
       ]
     },

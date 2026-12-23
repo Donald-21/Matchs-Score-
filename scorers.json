@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:30:38.785231+00:00",
+  "generatedAt": "2026-12-23T01:33:27.969507+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -4445,9 +4445,9 @@
             "venue": "Estádio José Alvalade",
             "lastUpdated": "2022-07-26T17:38:53Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 9,
-          "assists": 1,
+          "assists": 2,
           "penalties": 2
         },
         {
@@ -4607,6 +4607,68 @@
         },
         {
           "player": {
+            "id": 144579,
+            "name": "Pau Victor Delgado",
+            "firstName": "",
+            "lastName": "Pau Víctor",
+            "dateOfBirth": "2001-11-26",
+            "nationality": "Spain",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-21T23:16:38Z"
+          },
+          "team": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga",
+            "shortName": "Braga",
+            "tla": "SCB",
+            "crest": "https://crests.football-data.org/5613.png",
+            "address": "Parque Norte, Monte Crasto, Apartado 12 Braga 4700-087",
+            "website": "http://www.scbraga.pt",
+            "founded": 1921,
+            "clubColors": "Red / White",
+            "venue": "Estádio Municipal de Braga",
+            "lastUpdated": "2022-02-19T08:44:56Z"
+          },
+          "playedMatches": 15,
+          "goals": 7,
+          "assists": 2,
+          "penalties": 1
+        },
+        {
+          "player": {
+            "id": 121007,
+            "name": "Rodrigo Zalazar",
+            "firstName": "Rodrigo",
+            "lastName": "Zalazar",
+            "dateOfBirth": "1999-08-12",
+            "nationality": "Uruguay",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T11:07:17Z"
+          },
+          "team": {
+            "id": 498,
+            "name": "Sporting Clube de Portugal",
+            "shortName": "Sporting CP",
+            "tla": "SPO",
+            "crest": "https://crests.football-data.org/498.png",
+            "address": "Edifício Visconde de Alvalade, Apartado 42099 Lisboa 1601-801",
+            "website": "http://www.sporting.pt",
+            "founded": 1906,
+            "clubColors": "Green / White",
+            "venue": "Estádio José Alvalade",
+            "lastUpdated": "2022-07-26T17:38:53Z"
+          },
+          "playedMatches": 13,
+          "goals": 6,
+          "assists": 2,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 182080,
             "name": "Leandro Antonetti",
             "firstName": "Leandro",
@@ -4638,33 +4700,33 @@
         },
         {
           "player": {
-            "id": 144579,
-            "name": "Pau Victor Delgado",
+            "id": 45366,
+            "name": "André Clovis",
             "firstName": "",
-            "lastName": "Pau Víctor",
-            "dateOfBirth": "2001-11-26",
-            "nationality": "Spain",
+            "lastName": "André Clovis",
+            "dateOfBirth": "1997-11-21",
+            "nationality": "Brazil",
             "section": "Offence",
             "position": null,
             "shirtNumber": null,
-            "lastUpdated": "2026-07-21T23:16:38Z"
+            "lastUpdated": "2022-04-10T09:41:16Z"
           },
           "team": {
-            "id": 5613,
-            "name": "Sporting Clube de Braga",
-            "shortName": "Braga",
-            "tla": "SCB",
-            "crest": "https://crests.football-data.org/5613.png",
-            "address": "Parque Norte, Monte Crasto, Apartado 12 Braga 4700-087",
-            "website": "http://www.scbraga.pt",
-            "founded": 1921,
-            "clubColors": "Red / White",
-            "venue": "Estádio Municipal de Braga",
-            "lastUpdated": "2022-02-19T08:44:56Z"
+            "id": 5527,
+            "name": "Académico de Viseu FC",
+            "shortName": "Acad. Viseu",
+            "tla": "ACV",
+            "crest": "https://crests.football-data.org/5527.png",
+            "address": "Rua Sra. do Postigo nº 10 Viseu 3500-200",
+            "website": "http://www.academicodeviseufc.com",
+            "founded": 1914,
+            "clubColors": "Black / White",
+            "venue": "Estádio Municipal do Fontelo",
+            "lastUpdated": "2025-12-31T21:03:20Z"
           },
           "playedMatches": 15,
           "goals": 6,
-          "assists": 2,
+          "assists": 1,
           "penalties": null
         },
         {
@@ -4696,68 +4758,6 @@
           "playedMatches": 11,
           "goals": 6,
           "assists": null,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 121007,
-            "name": "Rodrigo Zalazar",
-            "firstName": "Rodrigo",
-            "lastName": "Zalazar",
-            "dateOfBirth": "1999-08-12",
-            "nationality": "Uruguay",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:07:17Z"
-          },
-          "team": {
-            "id": 498,
-            "name": "Sporting Clube de Portugal",
-            "shortName": "Sporting CP",
-            "tla": "SPO",
-            "crest": "https://crests.football-data.org/498.png",
-            "address": "Edifício Visconde de Alvalade, Apartado 42099 Lisboa 1601-801",
-            "website": "http://www.sporting.pt",
-            "founded": 1906,
-            "clubColors": "Green / White",
-            "venue": "Estádio José Alvalade",
-            "lastUpdated": "2022-07-26T17:38:53Z"
-          },
-          "playedMatches": 12,
-          "goals": 5,
-          "assists": 1,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 45366,
-            "name": "André Clovis",
-            "firstName": "",
-            "lastName": "André Clovis",
-            "dateOfBirth": "1997-11-21",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2022-04-10T09:41:16Z"
-          },
-          "team": {
-            "id": 5527,
-            "name": "Académico de Viseu FC",
-            "shortName": "Acad. Viseu",
-            "tla": "ACV",
-            "crest": "https://crests.football-data.org/5527.png",
-            "address": "Rua Sra. do Postigo nº 10 Viseu 3500-200",
-            "website": "http://www.academicodeviseufc.com",
-            "founded": 1914,
-            "clubColors": "Black / White",
-            "venue": "Estádio Municipal do Fontelo",
-            "lastUpdated": "2025-12-31T21:03:20Z"
-          },
-          "playedMatches": 15,
-          "goals": 5,
-          "assists": 1,
           "penalties": null
         },
         {
@@ -4886,6 +4886,37 @@
         },
         {
           "player": {
+            "id": 553,
+            "name": "Yanis Begraoui",
+            "firstName": "Yanis",
+            "lastName": "Begraoui",
+            "dateOfBirth": "2001-07-04",
+            "nationality": "France",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": 19,
+            "lastUpdated": "2026-07-21T23:16:38Z"
+          },
+          "team": {
+            "id": 582,
+            "name": "GD Estoril Praia",
+            "shortName": "Estoril Praia",
+            "tla": "EST",
+            "crest": "https://crests.football-data.org/582.png",
+            "address": "Estádio António Coimbra da Mota Estoril 2765",
+            "website": "http://www.estorilpraia.pt",
+            "founded": 1939,
+            "clubColors": "Yellow / Blue",
+            "venue": "Estádio António Coimbra da Mota",
+            "lastUpdated": "2022-10-19T16:23:49Z"
+          },
+          "playedMatches": 11,
+          "goals": 4,
+          "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 1760,
             "name": "André Silva",
             "firstName": "",
@@ -4976,37 +5007,6 @@
           "goals": 4,
           "assists": 1,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 247235,
-            "name": "Jalen Blesa",
-            "firstName": "",
-            "lastName": "Jalen Blesa",
-            "dateOfBirth": "2001-02-05",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2024-07-18T09:50:26Z"
-          },
-          "team": {
-            "id": 496,
-            "name": "Rio Ave FC",
-            "shortName": "Rio Ave",
-            "tla": "RIO",
-            "crest": "https://crests.football-data.org/496.png",
-            "address": "Praça da República, n.º35, Apartado 42 Vila do Conde 4481-909",
-            "website": "http://www.rioave-fc.pt",
-            "founded": 1939,
-            "clubColors": "Green / White",
-            "venue": "Estádio do Rio Ave Futebol Clube",
-            "lastUpdated": "2022-07-26T17:38:50Z"
-          },
-          "playedMatches": 15,
-          "goals": 4,
-          "assists": 1,
-          "penalties": 2
         }
       ]
     },
