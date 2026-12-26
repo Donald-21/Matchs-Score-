@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:48:58.872614+00:00",
+  "generatedAt": "2026-12-26T22:03:13.677060+00:00",
   "competitions": {
     "PL": {
       "competition": "Premier League",
@@ -27,6 +27,25 @@
         {
           "position": 2,
           "team": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "shortName": "Man City",
+            "tla": "MCI",
+            "crest": "https://crests.football-data.org/65.png"
+          },
+          "playedGames": 17,
+          "form": null,
+          "won": 10,
+          "draw": 4,
+          "lost": 3,
+          "points": 34,
+          "goalsFor": 34,
+          "goalsAgainst": 22,
+          "goalDifference": 12
+        },
+        {
+          "position": 3,
+          "team": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
             "shortName": "Brighton Hove",
@@ -44,25 +63,6 @@
           "goalDifference": 25
         },
         {
-          "position": 3,
-          "team": {
-            "id": 65,
-            "name": "Manchester City FC",
-            "shortName": "Man City",
-            "tla": "MCI",
-            "crest": "https://crests.football-data.org/65.png"
-          },
-          "playedGames": 16,
-          "form": null,
-          "won": 9,
-          "draw": 4,
-          "lost": 3,
-          "points": 31,
-          "goalsFor": 32,
-          "goalsAgainst": 21,
-          "goalDifference": 11
-        },
-        {
           "position": 4,
           "team": {
             "id": 64,
@@ -77,8 +77,8 @@
           "draw": 6,
           "lost": 3,
           "points": 30,
-          "goalsFor": 23,
-          "goalsAgainst": 16,
+          "goalsFor": 24,
+          "goalsAgainst": 17,
           "goalDifference": 7
         },
         {
@@ -153,8 +153,8 @@
           "draw": 7,
           "lost": 4,
           "points": 25,
-          "goalsFor": 22,
-          "goalsAgainst": 16,
+          "goalsFor": 23,
+          "goalsAgainst": 17,
           "goalDifference": 6
         },
         {
@@ -166,15 +166,15 @@
             "tla": "NEW",
             "crest": "https://crests.football-data.org/67.png"
           },
-          "playedGames": 16,
+          "playedGames": 17,
           "form": null,
           "won": 7,
           "draw": 4,
-          "lost": 5,
+          "lost": 6,
           "points": 25,
-          "goalsFor": 25,
-          "goalsAgainst": 21,
-          "goalDifference": 4
+          "goalsFor": 26,
+          "goalsAgainst": 23,
+          "goalDifference": 3
         },
         {
           "position": 10,
