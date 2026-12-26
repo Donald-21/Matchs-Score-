@@ -23,11 +23,11 @@
       },
       "id": 560702,
       "utcDate": "2026-12-26T12:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-26T00:20:28Z",
+      "lastUpdated": "2026-12-26T14:27:32Z",
       "homeTeam": {
         "id": 58,
         "name": "Aston Villa FC",
@@ -43,15 +43,15 @@
         "crest": "https://crests.football-data.org/341.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         }
       },
       "odds": {
@@ -89,11 +89,11 @@
       },
       "id": 562026,
       "utcDate": "2026-12-26T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:00Z",
+      "lastUpdated": "2026-12-26T14:24:32Z",
       "homeTeam": {
         "id": 356,
         "name": "Sheffield United FC",
@@ -109,21 +109,28 @@
         "crest": "https://crests.football-data.org/343.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 14675,
+          "name": "Rob Smith",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -148,11 +155,11 @@
       },
       "id": 562025,
       "utcDate": "2026-12-26T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:00Z",
+      "lastUpdated": "2026-12-26T14:27:16Z",
       "homeTeam": {
         "id": 60,
         "name": "Bolton Wanderers FC",
@@ -168,21 +175,28 @@
         "crest": "https://crests.football-data.org/328.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11287,
+          "name": "Oliver Langford",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -207,11 +221,11 @@
       },
       "id": 562032,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:01Z",
+      "lastUpdated": "2026-12-26T16:55:04Z",
       "homeTeam": {
         "id": 70,
         "name": "Stoke City FC",
@@ -227,21 +241,28 @@
         "crest": "https://crests.football-data.org/404.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11549,
+          "name": "David Webb",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -266,11 +287,11 @@
       },
       "id": 560708,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-26T00:20:28Z",
+      "lastUpdated": "2026-12-26T16:55:48Z",
       "homeTeam": {
         "id": 63,
         "name": "Fulham FC",
@@ -286,21 +307,28 @@
         "crest": "https://crests.football-data.org/397.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 4
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 214210,
+          "name": "Thomas Kirk",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -325,11 +353,11 @@
       },
       "id": 562028,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:01Z",
+      "lastUpdated": "2026-12-26T16:54:34Z",
       "homeTeam": {
         "id": 59,
         "name": "Blackburn Rovers FC",
@@ -345,21 +373,28 @@
         "crest": "https://crests.football-data.org/332.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 210716,
+          "name": "Matthew Corlett",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -384,11 +419,11 @@
       },
       "id": 562034,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:01Z",
+      "lastUpdated": "2026-12-26T16:53:19Z",
       "homeTeam": {
         "id": 1126,
         "name": "Lincoln City FC",
@@ -404,21 +439,28 @@
         "crest": "https://crests.football-data.org/74.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 58041,
+          "name": "Will Finnie",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -443,11 +485,11 @@
       },
       "id": 562030,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:01Z",
+      "lastUpdated": "2026-12-26T16:53:18Z",
       "homeTeam": {
         "id": 76,
         "name": "Wolverhampton Wanderers FC",
@@ -463,21 +505,28 @@
         "crest": "https://crests.football-data.org/72.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 256595,
+          "name": "Stephen Smith",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -502,11 +551,11 @@
       },
       "id": 562036,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:01Z",
+      "lastUpdated": "2026-12-26T16:55:58Z",
       "homeTeam": {
         "id": 348,
         "name": "Charlton Athletic FC",
@@ -522,21 +571,28 @@
         "crest": "https://crests.football-data.org/340.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 14659,
+          "name": "James Bell",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -561,11 +617,11 @@
       },
       "id": 562027,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:01Z",
+      "lastUpdated": "2026-12-26T16:54:21Z",
       "homeTeam": {
         "id": 325,
         "name": "Portsmouth FC",
@@ -581,21 +637,28 @@
         "crest": "https://crests.football-data.org/346.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 4
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 1
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11489,
+          "name": "John Busby",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -620,11 +683,11 @@
       },
       "id": 562033,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:01Z",
+      "lastUpdated": "2026-12-26T16:53:09Z",
       "homeTeam": {
         "id": 715,
         "name": "Cardiff City FC",
@@ -640,21 +703,28 @@
         "crest": "https://crests.football-data.org/384.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11430,
+          "name": "Simon Hooper",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -679,11 +749,11 @@
       },
       "id": 560709,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-26T00:20:28Z",
+      "lastUpdated": "2026-12-26T16:55:48Z",
       "homeTeam": {
         "id": 73,
         "name": "Tottenham Hotspur FC",
@@ -699,21 +769,28 @@
         "crest": "https://crests.football-data.org/bournemouth.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 213813,
+          "name": "Sam Barrott",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -738,11 +815,11 @@
       },
       "id": 562029,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:01Z",
+      "lastUpdated": "2026-12-26T16:55:16Z",
       "homeTeam": {
         "id": 563,
         "name": "West Ham United FC",
@@ -758,21 +835,28 @@
         "crest": "https://crests.football-data.org/68.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 210646,
+          "name": "Ruebyn Ricardo",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -797,11 +881,11 @@
       },
       "id": 560705,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-26T00:20:28Z",
+      "lastUpdated": "2026-12-26T16:55:48Z",
       "homeTeam": {
         "id": 62,
         "name": "Everton FC",
@@ -817,21 +901,28 @@
         "crest": "https://crests.football-data.org/71.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11378,
+          "name": "Tony Harrington",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -856,11 +947,11 @@
       },
       "id": 562035,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:01Z",
+      "lastUpdated": "2026-12-26T16:55:50Z",
       "homeTeam": {
         "id": 1081,
         "name": "Preston North End FC",
@@ -876,21 +967,28 @@
         "crest": "https://crests.football-data.org/342.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 58031,
+          "name": "Ben Speedie",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -915,11 +1013,11 @@
       },
       "id": 560711,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-26T00:20:28Z",
+      "lastUpdated": "2026-12-26T16:55:48Z",
       "homeTeam": {
         "id": 349,
         "name": "Ipswich Town FC",
@@ -935,21 +1033,28 @@
         "crest": "https://crests.football-data.org/402.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11327,
+          "name": "John Brooks",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -974,11 +1079,11 @@
       },
       "id": 562031,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:01Z",
+      "lastUpdated": "2026-12-26T16:52:54Z",
       "homeTeam": {
         "id": 69,
         "name": "Queens Park Rangers FC",
@@ -994,21 +1099,28 @@
         "crest": "https://crests.football-data.org/387.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 14683,
+          "name": "Christopher Ward",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -1067,7 +1179,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11469,
+          "name": "Darren England",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -28236,5 +28355,5 @@
     }
   ],
   "count": 646,
-  "fetchedAt": "2026-12-26T11:24:19.619115+00:00"
+  "fetchedAt": "2026-12-26T16:56:02.181994+00:00"
 }
