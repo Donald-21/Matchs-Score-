@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:17:32.350950+00:00",
+  "generatedAt": "2026-12-26T17:48:58.866014+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -39,37 +39,6 @@
         },
         {
           "player": {
-            "id": 7839,
-            "name": "Dominic Calvert-Lewin",
-            "firstName": "Dominic",
-            "lastName": "Calvert-Lewin",
-            "dateOfBirth": "1997-03-16",
-            "nationality": "England",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:25:44Z"
-          },
-          "team": {
-            "id": 341,
-            "name": "Leeds United FC",
-            "shortName": "Leeds United",
-            "tla": "LEE",
-            "crest": "https://crests.football-data.org/341.png",
-            "address": "Elland Road Leeds LS11 0ES",
-            "website": "http://www.leedsunited.com",
-            "founded": 1904,
-            "clubColors": "White / Blue",
-            "venue": "Elland Road",
-            "lastUpdated": "2022-02-10T19:27:14Z"
-          },
-          "playedMatches": 16,
-          "goals": 9,
-          "assists": 2,
-          "penalties": 1
-        },
-        {
-          "player": {
             "id": 152515,
             "name": "Nicolas Jackson",
             "firstName": "Nicolas",
@@ -94,10 +63,41 @@
             "venue": "Villa Park",
             "lastUpdated": "2022-04-03T16:22:14Z"
           },
-          "playedMatches": 15,
-          "goals": 9,
+          "playedMatches": 16,
+          "goals": 10,
           "assists": 1,
           "penalties": null
+        },
+        {
+          "player": {
+            "id": 7839,
+            "name": "Dominic Calvert-Lewin",
+            "firstName": "Dominic",
+            "lastName": "Calvert-Lewin",
+            "dateOfBirth": "1997-03-16",
+            "nationality": "England",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-15T09:25:44Z"
+          },
+          "team": {
+            "id": 341,
+            "name": "Leeds United FC",
+            "shortName": "Leeds United",
+            "tla": "LEE",
+            "crest": "https://crests.football-data.org/341.png",
+            "address": "Elland Road Leeds LS11 0ES",
+            "website": "http://www.leedsunited.com",
+            "founded": 1904,
+            "clubColors": "White / Blue",
+            "venue": "Elland Road",
+            "lastUpdated": "2022-02-10T19:27:14Z"
+          },
+          "playedMatches": 17,
+          "goals": 9,
+          "assists": 2,
+          "penalties": 1
         },
         {
           "player": {
@@ -187,7 +187,7 @@
             "venue": "Goodison Park",
             "lastUpdated": "2022-02-10T19:47:42Z"
           },
-          "playedMatches": 16,
+          "playedMatches": 17,
           "goals": 7,
           "assists": 2,
           "penalties": null
@@ -218,7 +218,7 @@
             "venue": "Anfield",
             "lastUpdated": "2022-02-10T19:30:22Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 7,
           "assists": null,
           "penalties": null
@@ -342,7 +342,7 @@
             "venue": "Vitality Stadium",
             "lastUpdated": "2024-08-29T08:54:34Z"
           },
-          "playedMatches": 16,
+          "playedMatches": 17,
           "goals": 6,
           "assists": 1,
           "penalties": null
@@ -404,7 +404,7 @@
             "venue": "The American Express Community Stadium",
             "lastUpdated": "2024-07-29T17:18:23Z"
           },
-          "playedMatches": 16,
+          "playedMatches": 17,
           "goals": 6,
           "assists": 4,
           "penalties": 2
@@ -435,7 +435,7 @@
             "venue": "Vitality Stadium",
             "lastUpdated": "2024-08-29T08:54:34Z"
           },
-          "playedMatches": 16,
+          "playedMatches": 17,
           "goals": 6,
           "assists": 5,
           "penalties": null
@@ -497,9 +497,40 @@
             "venue": "Griffin Park",
             "lastUpdated": "2022-04-03T16:24:00Z"
           },
-          "playedMatches": 16,
+          "playedMatches": 17,
           "goals": 5,
           "assists": 1,
+          "penalties": null
+        },
+        {
+          "player": {
+            "id": 190851,
+            "name": "Jack Hinshelwood",
+            "firstName": "Jack",
+            "lastName": "Hinshelwood",
+            "dateOfBirth": "2005-04-11",
+            "nationality": "England",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-15T09:25:43Z"
+          },
+          "team": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC",
+            "shortName": "Brighton Hove",
+            "tla": "BHA",
+            "crest": "https://crests.football-data.org/397.png",
+            "address": "44 North Road Brighton & Hove BN1 1YR",
+            "website": "http://www.seagulls.co.uk",
+            "founded": 1898,
+            "clubColors": "Blue / White",
+            "venue": "The American Express Community Stadium",
+            "lastUpdated": "2024-07-29T17:18:23Z"
+          },
+          "playedMatches": 12,
+          "goals": 5,
+          "assists": null,
           "penalties": null
         },
         {
@@ -593,37 +624,6 @@
           "playedMatches": 16,
           "goals": 5,
           "assists": 1,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 151095,
-            "name": "Liam Delap",
-            "firstName": "Liam",
-            "lastName": "Delap",
-            "dateOfBirth": "2003-02-08",
-            "nationality": "England",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:25:42Z"
-          },
-          "team": {
-            "id": 351,
-            "name": "Nottingham Forest FC",
-            "shortName": "Nottingham",
-            "tla": "NOT",
-            "crest": "https://crests.football-data.org/351.png",
-            "address": "Pavilion Road, West Bridgeford Nottingham NG2 5GJ",
-            "website": "http://www.nottinghamforest.co.uk",
-            "founded": 1865,
-            "clubColors": "Red / White",
-            "venue": "The City Ground",
-            "lastUpdated": "2022-07-26T17:53:21Z"
-          },
-          "playedMatches": 14,
-          "goals": 5,
-          "assists": null,
           "penalties": null
         }
       ]
@@ -753,8 +753,39 @@
           },
           "playedMatches": 9,
           "goals": 11,
-          "assists": null,
+          "assists": 1,
           "penalties": 1
+        },
+        {
+          "player": {
+            "id": 4863,
+            "name": "Adam Armstrong",
+            "firstName": "Adam",
+            "lastName": "Armstrong",
+            "dateOfBirth": "1997-02-10",
+            "nationality": "England",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-15T09:33:21Z"
+          },
+          "team": {
+            "id": 76,
+            "name": "Wolverhampton Wanderers FC",
+            "shortName": "Wolverhampton",
+            "tla": "WOL",
+            "crest": "https://crests.football-data.org/76.png",
+            "address": "Waterloo Road Wolverhampton WV1 4QR",
+            "website": "http://www.wolves.co.uk",
+            "founded": 1877,
+            "clubColors": "Black / Gold",
+            "venue": "Molineux Stadium",
+            "lastUpdated": "2024-07-29T17:16:22Z"
+          },
+          "playedMatches": 4,
+          "goals": 9,
+          "assists": 1,
+          "penalties": null
         },
         {
           "player": {
@@ -847,37 +878,6 @@
           "playedMatches": 5,
           "goals": 8,
           "assists": 3,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 4863,
-            "name": "Adam Armstrong",
-            "firstName": "Adam",
-            "lastName": "Armstrong",
-            "dateOfBirth": "1997-02-10",
-            "nationality": "England",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:33:21Z"
-          },
-          "team": {
-            "id": 76,
-            "name": "Wolverhampton Wanderers FC",
-            "shortName": "Wolverhampton",
-            "tla": "WOL",
-            "crest": "https://crests.football-data.org/76.png",
-            "address": "Waterloo Road Wolverhampton WV1 4QR",
-            "website": "http://www.wolves.co.uk",
-            "founded": 1877,
-            "clubColors": "Black / Gold",
-            "venue": "Molineux Stadium",
-            "lastUpdated": "2024-07-29T17:16:22Z"
-          },
-          "playedMatches": 4,
-          "goals": 8,
-          "assists": 1,
           "penalties": null
         },
         {
@@ -1161,6 +1161,68 @@
         },
         {
           "player": {
+            "id": 270383,
+            "name": "Joseph Opoku",
+            "firstName": "Joseph",
+            "lastName": "Opoku",
+            "dateOfBirth": "2005-08-08",
+            "nationality": "Ghana",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-04-11T09:41:49Z"
+          },
+          "team": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "shortName": "Swansea",
+            "tla": "SWA",
+            "crest": "https://crests.football-data.org/72.png",
+            "address": "Liberty Stadium, Landore Swansea, Glamorgan SA1 2FA",
+            "website": "http://www.swanseacity.net",
+            "founded": 1912,
+            "clubColors": "White / Black",
+            "venue": "Liberty Stadium",
+            "lastUpdated": "2022-03-22T10:08:20Z"
+          },
+          "playedMatches": 8,
+          "goals": 6,
+          "assists": 4,
+          "penalties": null
+        },
+        {
+          "player": {
+            "id": 175906,
+            "name": "Iker Bravo",
+            "firstName": "",
+            "lastName": "Iker Bravo",
+            "dateOfBirth": "2005-01-13",
+            "nationality": "Spain",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-27T20:04:46Z"
+          },
+          "team": {
+            "id": 346,
+            "name": "Watford FC",
+            "shortName": "Watford",
+            "tla": "WAT",
+            "crest": "https://crests.football-data.org/346.png",
+            "address": "Vicarage Road Watford WD18 0ER",
+            "website": "http://www.watfordfc.com",
+            "founded": 1881,
+            "clubColors": "Yellow / Black",
+            "venue": "Vicarage Road Stadium",
+            "lastUpdated": "2022-07-26T17:53:47Z"
+          },
+          "playedMatches": 8,
+          "goals": 6,
+          "assists": 4,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 4350,
             "name": "Kieffer Moore",
             "firstName": "Kieffer",
@@ -1188,68 +1250,6 @@
           "playedMatches": 9,
           "goals": 6,
           "assists": 3,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 11601,
-            "name": "Todd Cantwell",
-            "firstName": "Todd",
-            "lastName": "Cantwell",
-            "dateOfBirth": "1998-02-27",
-            "nationality": "England",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:33:22Z"
-          },
-          "team": {
-            "id": 59,
-            "name": "Blackburn Rovers FC",
-            "shortName": "Blackburn",
-            "tla": "BLA",
-            "crest": "https://crests.football-data.org/59.png",
-            "address": "Ewood Park Blackburn BB2 4JF",
-            "website": "http://www.rovers.co.uk",
-            "founded": 1874,
-            "clubColors": "Blue / White",
-            "venue": "Ewood Park",
-            "lastUpdated": "2022-02-19T08:50:27Z"
-          },
-          "playedMatches": 8,
-          "goals": 6,
-          "assists": 2,
-          "penalties": 2
-        },
-        {
-          "player": {
-            "id": 261683,
-            "name": "Ji-sung Eom",
-            "firstName": "Ji-sung",
-            "lastName": "Eom",
-            "dateOfBirth": "2002-05-09",
-            "nationality": "South Korea",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T10:50:52Z"
-          },
-          "team": {
-            "id": 72,
-            "name": "Swansea City AFC",
-            "shortName": "Swansea",
-            "tla": "SWA",
-            "crest": "https://crests.football-data.org/72.png",
-            "address": "Liberty Stadium, Landore Swansea, Glamorgan SA1 2FA",
-            "website": "http://www.swanseacity.net",
-            "founded": 1912,
-            "clubColors": "White / Black",
-            "venue": "Liberty Stadium",
-            "lastUpdated": "2022-03-22T10:08:20Z"
-          },
-          "playedMatches": 6,
-          "goals": 6,
-          "assists": 4,
           "penalties": null
         }
       ]
