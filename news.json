@@ -1,13 +1,104 @@
 {
-  "generatedAt": "2026-12-26T22:03:14.609975+00:00",
+  "generatedAt": "2026-12-27T05:59:48.998875+00:00",
   "source": "BBC Sport, The Guardian, ESPN",
   "articles": [
     {
-      "title": "Newcastle United v Manchester City: Premier League – live",
-      "summary": "⚽️ Updates from 8pm (GMT) kick-off at St James’ Park ⚽️ Live scores | Table | Top scorers | Email Tom here The players are out … Matthias Jaissle: “It’s something special [playing on Boxing Day], something hopefully we can enjoy with our crowd oustide. [Dan Burn] is doing good otherwise he would not be starting, we don’t want to take any risks in this period",
-      "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+      "title": "Is the injury time out law flawed?",
+      "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-27T00:10:58+00:00"
+    },
+    {
+      "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+      "summary": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-27T00:10:52+00:00"
+    },
+    {
+      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-26T23:41:23+00:00"
+    },
+    {
+      "title": "'You have to think to change something' - Maresca on Donnarumma error",
+      "summary": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-26T23:02:03+00:00"
+    },
+    {
+      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-26T22:37:47+00:00"
+    },
+    {
+      "title": "Contentious Hull equaliser earns draw with Liverpool",
+      "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-26T22:37:30+00:00"
+    },
+    {
+      "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+      "summary": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-26T22:37:25+00:00"
+    },
+    {
+      "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
+      "summary": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-26T22:37:20+00:00"
+    },
+    {
+      "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+      "summary": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-26T22:37:14+00:00"
+    },
+    {
+      "title": "Sunderland win at Everton as pressure mounts on Moyes",
+      "summary": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-26T22:37:09+00:00"
+    },
+    {
+      "title": "Gruev howler condemns Leeds to defeat at Villa",
+      "summary": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-26T22:37:06+00:00"
+    },
+    {
+      "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+      "summary": "Arsenal not kept clean sheet since November League leaders visit Crystal Palace on Sunday Mikel Arteta has insisted he would prefer to win every match 3-2 rather than 1-0, but acknowledged that Arsenal must improve on their recent defensive performances . Arsenal have not kept a clean sheet since the start of November against Hull – a run of eight matches in",
+      "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
       "source": "The Guardian",
-      "publishedAt": "2026-12-26T21:48:30+00:00"
+      "publishedAt": "2026-12-26T22:30:33+00:00"
+    },
+    {
+      "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+      "summary": "For Gianluigi Donnarumma the consolation was that Manchester City won and his latest error was not a gamechanger after all. As his club await the verdict of their appeal against those multiple breaches of the Premier League’s financial rules, the Italy goalkeeper’s extraordinary loss of form and confidence has become a diverting subplot. Not that it can be m",
+      "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T22:11:36+00:00"
+    },
+    {
+      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "summary": "How Newcastle and Man City players rated following their Premier League match.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-26T22:00:02+00:00"
     },
     {
       "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
@@ -59,7 +150,7 @@
       "publishedAt": "2026-12-26T20:00:30+00:00"
     },
     {
-      "title": "Andoni Iraola left fuming as John Egan earns Hull point with controversial goal",
+      "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
       "summary": "Hull ain’t a bad place to be. Though visitors beware – Liverpool became the latest to depart East Yorkshire without a Premier League victory. They rued chances missed, Alexis Mac Allister’s header the sole conversion from 21 efforts before John Egan’s equaliser meant Liverpool are still to win on Humberside since April 2009. There was heavy controversy over ",
       "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
       "source": "The Guardian",
@@ -220,25 +311,11 @@
       "publishedAt": "2026-12-25T08:00:48+00:00"
     },
     {
-      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-      "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-24T23:02:45+00:00"
-    },
-    {
       "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
       "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leave as he undergoes chemotherapy treatment in advance of planned surgery. Norwich ",
       "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
       "source": "The Guardian",
       "publishedAt": "2026-12-24T12:05:55+00:00"
-    },
-    {
-      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
-      "summary": "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely but the occasion would give the domestic game a mu",
-      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-24T12:00:26+00:00"
     },
     {
       "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
@@ -274,83 +351,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
       "source": "The Guardian",
       "publishedAt": "2026-12-24T08:05:55+00:00"
-    },
-    {
-      "title": "The 100 best male footballers in the world 2026",
-      "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-24T08:00:07+00:00"
-    },
-    {
-      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-      "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-24T07:57:18+00:00"
-    },
-    {
-      "title": "The lost art of nicknames, and why Brazilians are dropping them",
-      "summary": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-23T07:20:22+00:00"
-    },
-    {
-      "title": "Miles better? The running data that could help Premier League teams go the distance",
-      "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between physical data and success in the 2026-27 Premier",
-      "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
-      "source": "The Guardian",
-      "publishedAt": "2026-12-22T19:00:11+00:00"
-    },
-    {
-      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-      "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-22T15:33:06+00:00"
-    },
-    {
-      "title": "Man City appeal hearing concludes - this is what happens now",
-      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-22T10:39:11+00:00"
-    },
-    {
-      "title": "The teenager capped by three countries and tipped to replace Kane",
-      "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-22T07:31:03+00:00"
-    },
-    {
-      "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
-      "summary": "Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T23:30:04+00:00"
-    },
-    {
-      "title": "'We could have done better' - Alonso on Chelsea defeat by Villa",
-      "summary": "Chelsea manager Xabi Alonso believes his side \"could have done better\" in their 2-0 loss to Aston Villa, after second-half goals from Danny Welbeck and Joao Pedro were both ruled out for offside against Unai Emery's ten-man team.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T23:11:28+00:00"
-    },
-    {
-      "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
-      "summary": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T22:52:40+00:00"
-    },
-    {
-      "title": "Buzz off! Swarm of bees stops game in Benin",
-      "summary": "Watch the moment a swarm of bees forced a top-flight game in Benin to be briefly suspended as the players were forced to take evasive action.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-21T13:11:29+00:00"
     }
   ]
 }
