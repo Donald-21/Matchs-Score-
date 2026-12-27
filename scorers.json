@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:59:47.652200+00:00",
+  "generatedAt": "2026-12-27T13:34:49.008289+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -373,7 +373,7 @@
             "venue": "Stamford Bridge",
             "lastUpdated": "2022-02-10T19:24:40Z"
           },
-          "playedMatches": 16,
+          "playedMatches": 17,
           "goals": 6,
           "assists": 2,
           "penalties": null
@@ -559,7 +559,7 @@
             "venue": "Stamford Bridge",
             "lastUpdated": "2022-02-10T19:24:40Z"
           },
-          "playedMatches": 7,
+          "playedMatches": 8,
           "goals": 5,
           "assists": 3,
           "penalties": null
