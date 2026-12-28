@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:56:51.832747+00:00",
+  "generatedAt": "2026-12-28T01:22:09.521585+00:00",
   "competitions": {
     "PL": {
       "competition": "Premier League",
@@ -20,8 +20,8 @@
           "draw": 5,
           "lost": 1,
           "points": 38,
-          "goalsFor": 28,
-          "goalsAgainst": 14,
+          "goalsFor": 29,
+          "goalsAgainst": 15,
           "goalDifference": 14
         },
         {
@@ -362,8 +362,8 @@
           "draw": 4,
           "lost": 10,
           "points": 13,
-          "goalsFor": 22,
-          "goalsAgainst": 38,
+          "goalsFor": 23,
+          "goalsAgainst": 39,
           "goalDifference": -16
         },
         {
@@ -4055,7 +4055,7 @@
             "id": 10233,
             "name": "Sabah FK",
             "shortName": "Sabah FK",
-            "tla": "SAB",
+            "tla": null,
             "crest": "https://crests.football-data.org/10233.png"
           },
           "playedGames": 6,
