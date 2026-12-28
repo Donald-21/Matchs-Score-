@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:48:29.886326+00:00",
+  "generatedAt": "2026-12-28T22:41:03.780350+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -4421,6 +4421,37 @@
         },
         {
           "player": {
+            "id": 127034,
+            "name": "Borja Sainz",
+            "firstName": "",
+            "lastName": "Borja Sainz",
+            "dateOfBirth": "2001-02-01",
+            "nationality": "Spain",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-21T23:16:38Z"
+          },
+          "team": {
+            "id": 503,
+            "name": "FC Porto",
+            "shortName": "Porto",
+            "tla": "FCP",
+            "crest": "https://crests.football-data.org/503.png",
+            "address": "Estádio do Dragão, Entrada Poente - Piso 3 Porto 4350-451",
+            "website": "http://www.fcporto.pt",
+            "founded": 1893,
+            "clubColors": "Blue / White",
+            "venue": "Estádio Do Dragão",
+            "lastUpdated": "2022-02-10T19:26:43Z"
+          },
+          "playedMatches": 16,
+          "goals": 9,
+          "assists": 2,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 32386,
             "name": "Luis Suárez",
             "firstName": "Luis",
@@ -4507,9 +4538,9 @@
             "venue": "Estádio Municipal de Arouca",
             "lastUpdated": "2022-02-25T16:58:25Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 8,
-          "assists": null,
+          "assists": 1,
           "penalties": 3
         },
         {
@@ -4545,37 +4576,6 @@
         },
         {
           "player": {
-            "id": 127034,
-            "name": "Borja Sainz",
-            "firstName": "",
-            "lastName": "Borja Sainz",
-            "dateOfBirth": "2001-02-01",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-21T23:16:38Z"
-          },
-          "team": {
-            "id": 503,
-            "name": "FC Porto",
-            "shortName": "Porto",
-            "tla": "FCP",
-            "crest": "https://crests.football-data.org/503.png",
-            "address": "Estádio do Dragão, Entrada Poente - Piso 3 Porto 4350-451",
-            "website": "http://www.fcporto.pt",
-            "founded": 1893,
-            "clubColors": "Blue / White",
-            "venue": "Estádio Do Dragão",
-            "lastUpdated": "2022-02-10T19:26:43Z"
-          },
-          "playedMatches": 15,
-          "goals": 8,
-          "assists": 2,
-          "penalties": null
-        },
-        {
-          "player": {
             "id": 150519,
             "name": "Gabriel Veiga",
             "firstName": "",
@@ -4600,9 +4600,9 @@
             "venue": "Estádio Do Dragão",
             "lastUpdated": "2022-02-10T19:26:43Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 7,
-          "assists": 5,
+          "assists": 7,
           "penalties": 1
         },
         {
@@ -4631,7 +4631,7 @@
             "venue": "Estádio Municipal de Braga",
             "lastUpdated": "2022-02-19T08:44:56Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 7,
           "assists": 2,
           "penalties": 1
@@ -4848,7 +4848,7 @@
             "venue": "Estádio Do Dragão",
             "lastUpdated": "2022-02-10T19:26:43Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 5,
           "assists": 2,
           "penalties": null
@@ -4883,6 +4883,37 @@
           "goals": 5,
           "assists": 1,
           "penalties": 1
+        },
+        {
+          "player": {
+            "id": 215434,
+            "name": "Samu Aghehowa",
+            "firstName": "Samu",
+            "lastName": "Aghehowa",
+            "dateOfBirth": "2004-05-05",
+            "nationality": "Spain",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-10-22T10:57:40Z"
+          },
+          "team": {
+            "id": 503,
+            "name": "FC Porto",
+            "shortName": "Porto",
+            "tla": "FCP",
+            "crest": "https://crests.football-data.org/503.png",
+            "address": "Estádio do Dragão, Entrada Poente - Piso 3 Porto 4350-451",
+            "website": "http://www.fcporto.pt",
+            "founded": 1893,
+            "clubColors": "Blue / White",
+            "venue": "Estádio Do Dragão",
+            "lastUpdated": "2022-02-10T19:26:43Z"
+          },
+          "playedMatches": 10,
+          "goals": 5,
+          "assists": 1,
+          "penalties": null
         },
         {
           "player": {
@@ -4941,7 +4972,7 @@
             "venue": "Estádio Do Dragão",
             "lastUpdated": "2022-02-10T19:26:43Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 4,
           "assists": 2,
           "penalties": 1
@@ -4972,41 +5003,10 @@
             "venue": "Estádio Cidade de Barcelos",
             "lastUpdated": "2022-02-19T08:57:44Z"
           },
-          "playedMatches": 11,
-          "goals": 4,
-          "assists": 1,
-          "penalties": 2
-        },
-        {
-          "player": {
-            "id": 151113,
-            "name": "Abraham Marcus",
-            "firstName": "Abraham",
-            "lastName": "Marcus",
-            "dateOfBirth": "2000-01-02",
-            "nationality": "Nigeria",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-21T23:16:38Z"
-          },
-          "team": {
-            "id": 9136,
-            "name": "CF Estrela da Amadora",
-            "shortName": "Amadora",
-            "tla": "AMA",
-            "crest": "https://crests.football-data.org/9136.png",
-            "address": "null null null",
-            "website": null,
-            "founded": null,
-            "clubColors": null,
-            "venue": "Estádio Nacional",
-            "lastUpdated": "2023-07-31T12:07:04Z"
-          },
           "playedMatches": 12,
           "goals": 4,
           "assists": 1,
-          "penalties": null
+          "penalties": 2
         }
       ]
     },
