@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:26:50.887722+00:00",
+  "generatedAt": "2026-12-29T23:50:24.315732+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -32,10 +32,41 @@
             "venue": "Etihad Stadium",
             "lastUpdated": "2022-02-10T19:48:37Z"
           },
-          "playedMatches": 17,
+          "playedMatches": 18,
           "goals": 16,
           "assists": 1,
           "penalties": 1
+        },
+        {
+          "player": {
+            "id": 7839,
+            "name": "Dominic Calvert-Lewin",
+            "firstName": "Dominic",
+            "lastName": "Calvert-Lewin",
+            "dateOfBirth": "1997-03-16",
+            "nationality": "England",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-15T09:25:44Z"
+          },
+          "team": {
+            "id": 341,
+            "name": "Leeds United FC",
+            "shortName": "Leeds United",
+            "tla": "LEE",
+            "crest": "https://crests.football-data.org/341.png",
+            "address": "Elland Road Leeds LS11 0ES",
+            "website": "http://www.leedsunited.com",
+            "founded": 1904,
+            "clubColors": "White / Blue",
+            "venue": "Elland Road",
+            "lastUpdated": "2022-02-10T19:27:14Z"
+          },
+          "playedMatches": 18,
+          "goals": 10,
+          "assists": 2,
+          "penalties": 2
         },
         {
           "player": {
@@ -67,37 +98,6 @@
           "goals": 10,
           "assists": 1,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 7839,
-            "name": "Dominic Calvert-Lewin",
-            "firstName": "Dominic",
-            "lastName": "Calvert-Lewin",
-            "dateOfBirth": "1997-03-16",
-            "nationality": "England",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:25:44Z"
-          },
-          "team": {
-            "id": 341,
-            "name": "Leeds United FC",
-            "shortName": "Leeds United",
-            "tla": "LEE",
-            "crest": "https://crests.football-data.org/341.png",
-            "address": "Elland Road Leeds LS11 0ES",
-            "website": "http://www.leedsunited.com",
-            "founded": 1904,
-            "clubColors": "White / Blue",
-            "venue": "Elland Road",
-            "lastUpdated": "2022-02-10T19:27:14Z"
-          },
-          "playedMatches": 17,
-          "goals": 9,
-          "assists": 2,
-          "penalties": 1
         },
         {
           "player": {
@@ -249,7 +249,7 @@
             "venue": "Goodison Park",
             "lastUpdated": "2022-02-10T19:47:42Z"
           },
-          "playedMatches": 17,
+          "playedMatches": 18,
           "goals": 7,
           "assists": 2,
           "penalties": null
@@ -435,10 +435,41 @@
             "venue": "The American Express Community Stadium",
             "lastUpdated": "2024-07-29T17:18:23Z"
           },
-          "playedMatches": 17,
+          "playedMatches": 18,
           "goals": 6,
-          "assists": 4,
+          "assists": 5,
           "penalties": 2
+        },
+        {
+          "player": {
+            "id": 264300,
+            "name": "Charalampos Kostoulas",
+            "firstName": "Charalampos",
+            "lastName": "Kostoulas",
+            "dateOfBirth": "2007-05-30",
+            "nationality": "Greece",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-03-31T09:41:44Z"
+          },
+          "team": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC",
+            "shortName": "Brighton Hove",
+            "tla": "BHA",
+            "crest": "https://crests.football-data.org/397.png",
+            "address": "44 North Road Brighton & Hove BN1 1YR",
+            "website": "http://www.seagulls.co.uk",
+            "founded": 1898,
+            "clubColors": "Blue / White",
+            "venue": "The American Express Community Stadium",
+            "lastUpdated": "2024-07-29T17:18:23Z"
+          },
+          "playedMatches": 18,
+          "goals": 6,
+          "assists": 2,
+          "penalties": null
         },
         {
           "player": {
@@ -559,7 +590,7 @@
             "venue": "The American Express Community Stadium",
             "lastUpdated": "2024-07-29T17:18:23Z"
           },
-          "playedMatches": 12,
+          "playedMatches": 13,
           "goals": 5,
           "assists": null,
           "penalties": null
@@ -590,40 +621,9 @@
             "venue": "Etihad Stadium",
             "lastUpdated": "2022-02-10T19:48:37Z"
           },
-          "playedMatches": 16,
-          "goals": 5,
-          "assists": 2,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 8626,
-            "name": "Bryan Mbeumo",
-            "firstName": "Bryan",
-            "lastName": "Mbeumo",
-            "dateOfBirth": "1999-08-07",
-            "nationality": "Cameroon",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:25:43Z"
-          },
-          "team": {
-            "id": 66,
-            "name": "Manchester United FC",
-            "shortName": "Man United",
-            "tla": "MUN",
-            "crest": "https://crests.football-data.org/66.png",
-            "address": "Sir Matt Busby Way Manchester M16 0RA",
-            "website": "http://www.manutd.com",
-            "founded": 1878,
-            "clubColors": "Red / White",
-            "venue": "Old Trafford",
-            "lastUpdated": "2022-02-10T19:27:46Z"
-          },
           "playedMatches": 17,
           "goals": 5,
-          "assists": 1,
+          "assists": 2,
           "penalties": null
         }
       ]
@@ -632,6 +632,37 @@
       "competition": "Championship",
       "season": "2026-08-14",
       "scorers": [
+        {
+          "player": {
+            "id": 152591,
+            "name": "Jack Moylan",
+            "firstName": "Jack",
+            "lastName": "Moylan",
+            "dateOfBirth": "2001-09-01",
+            "nationality": "Ireland",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2024-05-14T09:45:08Z"
+          },
+          "team": {
+            "id": 715,
+            "name": "Cardiff City FC",
+            "shortName": "Cardiff",
+            "tla": "CAR",
+            "crest": "https://crests.football-data.org/715.png",
+            "address": "Cardiff City Stadium, Leckwith Road Cardiff CF11 8AZ",
+            "website": "http://www.cardiffcityfc.co.uk",
+            "founded": 1899,
+            "clubColors": "Blue / White",
+            "venue": "Cardiff City Stadium",
+            "lastUpdated": "2022-02-19T08:59:02Z"
+          },
+          "playedMatches": 9,
+          "goals": 19,
+          "assists": 3,
+          "penalties": 4
+        },
         {
           "player": {
             "id": 270684,
@@ -665,37 +696,6 @@
         },
         {
           "player": {
-            "id": 152591,
-            "name": "Jack Moylan",
-            "firstName": "Jack",
-            "lastName": "Moylan",
-            "dateOfBirth": "2001-09-01",
-            "nationality": "Ireland",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2024-05-14T09:45:08Z"
-          },
-          "team": {
-            "id": 715,
-            "name": "Cardiff City FC",
-            "shortName": "Cardiff",
-            "tla": "CAR",
-            "crest": "https://crests.football-data.org/715.png",
-            "address": "Cardiff City Stadium, Leckwith Road Cardiff CF11 8AZ",
-            "website": "http://www.cardiffcityfc.co.uk",
-            "founded": 1899,
-            "clubColors": "Blue / White",
-            "venue": "Cardiff City Stadium",
-            "lastUpdated": "2022-02-19T08:59:02Z"
-          },
-          "playedMatches": 9,
-          "goals": 16,
-          "assists": 3,
-          "penalties": 4
-        },
-        {
-          "player": {
             "id": 202863,
             "name": "Andri Guðjohnsen",
             "firstName": "Andri",
@@ -721,7 +721,7 @@
             "lastUpdated": "2022-02-19T08:50:27Z"
           },
           "playedMatches": 7,
-          "goals": 11,
+          "goals": 12,
           "assists": 1,
           "penalties": null
         },
@@ -846,7 +846,7 @@
           },
           "playedMatches": 7,
           "goals": 8,
-          "assists": 2,
+          "assists": 3,
           "penalties": null
         },
         {
@@ -1006,6 +1006,37 @@
         },
         {
           "player": {
+            "id": 270383,
+            "name": "Joseph Opoku",
+            "firstName": "Joseph",
+            "lastName": "Opoku",
+            "dateOfBirth": "2005-08-08",
+            "nationality": "Ghana",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-04-11T09:41:49Z"
+          },
+          "team": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "shortName": "Swansea",
+            "tla": "SWA",
+            "crest": "https://crests.football-data.org/72.png",
+            "address": "Liberty Stadium, Landore Swansea, Glamorgan SA1 2FA",
+            "website": "http://www.swanseacity.net",
+            "founded": 1912,
+            "clubColors": "White / Black",
+            "venue": "Liberty Stadium",
+            "lastUpdated": "2022-03-22T10:08:20Z"
+          },
+          "playedMatches": 8,
+          "goals": 7,
+          "assists": 4,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 6329,
             "name": "Recco Hackett-Fairchild",
             "firstName": "Reeco",
@@ -1065,6 +1096,37 @@
           "goals": 7,
           "assists": 3,
           "penalties": 3
+        },
+        {
+          "player": {
+            "id": 261683,
+            "name": "Ji-sung Eom",
+            "firstName": "Ji-sung",
+            "lastName": "Eom",
+            "dateOfBirth": "2002-05-09",
+            "nationality": "South Korea",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T10:50:52Z"
+          },
+          "team": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "shortName": "Swansea",
+            "tla": "SWA",
+            "crest": "https://crests.football-data.org/72.png",
+            "address": "Liberty Stadium, Landore Swansea, Glamorgan SA1 2FA",
+            "website": "http://www.swanseacity.net",
+            "founded": 1912,
+            "clubColors": "White / Black",
+            "venue": "Liberty Stadium",
+            "lastUpdated": "2022-03-22T10:08:20Z"
+          },
+          "playedMatches": 6,
+          "goals": 7,
+          "assists": 6,
+          "penalties": null
         },
         {
           "player": {
@@ -1130,6 +1192,37 @@
         },
         {
           "player": {
+            "id": 114099,
+            "name": "Anthony Musaba",
+            "firstName": "Anthony",
+            "lastName": "Musaba",
+            "dateOfBirth": "2000-12-06",
+            "nationality": "Netherlands",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": 11,
+            "lastUpdated": "2026-07-14T15:48:58Z"
+          },
+          "team": {
+            "id": 68,
+            "name": "Norwich City FC",
+            "shortName": "Norwich",
+            "tla": "NOR",
+            "crest": "https://crests.football-data.org/68.png",
+            "address": "Carrow Road Norwich NR1 1JE",
+            "website": "http://www.canaries.co.uk",
+            "founded": 1902,
+            "clubColors": "Yellow / Green",
+            "venue": "Carrow Road",
+            "lastUpdated": "2022-03-23T08:28:03Z"
+          },
+          "playedMatches": 7,
+          "goals": 7,
+          "assists": 3,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 38373,
             "name": "Aune Heggebø",
             "firstName": "Aune",
@@ -1158,99 +1251,6 @@
           "goals": 6,
           "assists": 2,
           "penalties": 1
-        },
-        {
-          "player": {
-            "id": 270383,
-            "name": "Joseph Opoku",
-            "firstName": "Joseph",
-            "lastName": "Opoku",
-            "dateOfBirth": "2005-08-08",
-            "nationality": "Ghana",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-04-11T09:41:49Z"
-          },
-          "team": {
-            "id": 72,
-            "name": "Swansea City AFC",
-            "shortName": "Swansea",
-            "tla": "SWA",
-            "crest": "https://crests.football-data.org/72.png",
-            "address": "Liberty Stadium, Landore Swansea, Glamorgan SA1 2FA",
-            "website": "http://www.swanseacity.net",
-            "founded": 1912,
-            "clubColors": "White / Black",
-            "venue": "Liberty Stadium",
-            "lastUpdated": "2022-03-22T10:08:20Z"
-          },
-          "playedMatches": 8,
-          "goals": 6,
-          "assists": 4,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 175906,
-            "name": "Iker Bravo",
-            "firstName": "",
-            "lastName": "Iker Bravo",
-            "dateOfBirth": "2005-01-13",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-27T20:04:46Z"
-          },
-          "team": {
-            "id": 346,
-            "name": "Watford FC",
-            "shortName": "Watford",
-            "tla": "WAT",
-            "crest": "https://crests.football-data.org/346.png",
-            "address": "Vicarage Road Watford WD18 0ER",
-            "website": "http://www.watfordfc.com",
-            "founded": 1881,
-            "clubColors": "Yellow / Black",
-            "venue": "Vicarage Road Stadium",
-            "lastUpdated": "2022-07-26T17:53:47Z"
-          },
-          "playedMatches": 8,
-          "goals": 6,
-          "assists": 4,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 4350,
-            "name": "Kieffer Moore",
-            "firstName": "Kieffer",
-            "lastName": "Moore",
-            "dateOfBirth": "1992-08-08",
-            "nationality": "Wales",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:33:22Z"
-          },
-          "team": {
-            "id": 404,
-            "name": "Wrexham AFC",
-            "shortName": "Wrexham",
-            "tla": "WRE",
-            "crest": "https://crests.football-data.org/404.png",
-            "address": "Racecourse Ground, Mold Road Wrexham LL11 2AH",
-            "website": "http://www.wrexhamafc.co.uk",
-            "founded": 1864,
-            "clubColors": "Red / White",
-            "venue": "Racecourse Ground",
-            "lastUpdated": "2023-09-18T10:13:25Z"
-          },
-          "playedMatches": 9,
-          "goals": 6,
-          "assists": 3,
-          "penalties": null
         }
       ]
     },
@@ -4414,10 +4414,72 @@
             "venue": "Estádio do Sport Lisboa e Benfica",
             "lastUpdated": "2024-11-06T20:07:52Z"
           },
-          "playedMatches": 15,
-          "goals": 18,
+          "playedMatches": 16,
+          "goals": 19,
           "assists": 5,
           "penalties": 6
+        },
+        {
+          "player": {
+            "id": 146109,
+            "name": "Georgios Koutsias",
+            "firstName": "Georgios",
+            "lastName": "Koutsias",
+            "dateOfBirth": "2004-02-08",
+            "nationality": "Greece",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2025-10-22T09:45:30Z"
+          },
+          "team": {
+            "id": 5531,
+            "name": "FC Famalicão",
+            "shortName": "Famalicão",
+            "tla": "FAM",
+            "crest": "https://crests.football-data.org/5531.png",
+            "address": "null Vila Nova de Famalicão null",
+            "website": "http://www.fcfamalicao.pt",
+            "founded": 1931,
+            "clubColors": "Blue / White",
+            "venue": "Estádio Municipal 22 de Junho",
+            "lastUpdated": "2022-08-07T11:37:24Z"
+          },
+          "playedMatches": 16,
+          "goals": 9,
+          "assists": 1,
+          "penalties": 3
+        },
+        {
+          "player": {
+            "id": 182123,
+            "name": "Gianluca Prestianni",
+            "firstName": "Gianluca",
+            "lastName": "Prestianni",
+            "dateOfBirth": "2006-01-31",
+            "nationality": "Argentina",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-14T18:17:01Z"
+          },
+          "team": {
+            "id": 1903,
+            "name": "Sport Lisboa e Benfica",
+            "shortName": "SL Benfica",
+            "tla": "BEN",
+            "crest": "https://crests.football-data.org/1903.png",
+            "address": "Avenida General Norton de Matos 1500 Lissabon null",
+            "website": "https://www.slbenfica.pt",
+            "founded": 1904,
+            "clubColors": null,
+            "venue": "Estádio do Sport Lisboa e Benfica",
+            "lastUpdated": "2024-11-06T20:07:52Z"
+          },
+          "playedMatches": 16,
+          "goals": 9,
+          "assists": 5,
+          "penalties": null
         },
         {
           "player": {
@@ -4476,40 +4538,9 @@
             "venue": "Estádio José Alvalade",
             "lastUpdated": "2022-07-26T17:38:53Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 9,
           "assists": 2,
-          "penalties": 2
-        },
-        {
-          "player": {
-            "id": 146109,
-            "name": "Georgios Koutsias",
-            "firstName": "Georgios",
-            "lastName": "Koutsias",
-            "dateOfBirth": "2004-02-08",
-            "nationality": "Greece",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2025-10-22T09:45:30Z"
-          },
-          "team": {
-            "id": 5531,
-            "name": "FC Famalicão",
-            "shortName": "Famalicão",
-            "tla": "FAM",
-            "crest": "https://crests.football-data.org/5531.png",
-            "address": "null Vila Nova de Famalicão null",
-            "website": "http://www.fcfamalicao.pt",
-            "founded": 1931,
-            "clubColors": "Blue / White",
-            "venue": "Estádio Municipal 22 de Junho",
-            "lastUpdated": "2022-08-07T11:37:24Z"
-          },
-          "playedMatches": 15,
-          "goals": 8,
-          "assists": null,
           "penalties": 2
         },
         {
@@ -4545,33 +4576,33 @@
         },
         {
           "player": {
-            "id": 182123,
-            "name": "Gianluca Prestianni",
-            "firstName": "Gianluca",
-            "lastName": "Prestianni",
-            "dateOfBirth": "2006-01-31",
-            "nationality": "Argentina",
-            "section": "Offence",
+            "id": 121007,
+            "name": "Rodrigo Zalazar",
+            "firstName": "Rodrigo",
+            "lastName": "Zalazar",
+            "dateOfBirth": "1999-08-12",
+            "nationality": "Uruguay",
+            "section": "Midfield",
             "position": null,
             "shirtNumber": null,
-            "lastUpdated": "2026-07-14T18:17:01Z"
+            "lastUpdated": "2026-06-01T11:07:17Z"
           },
           "team": {
-            "id": 1903,
-            "name": "Sport Lisboa e Benfica",
-            "shortName": "SL Benfica",
-            "tla": "BEN",
-            "crest": "https://crests.football-data.org/1903.png",
-            "address": "Avenida General Norton de Matos 1500 Lissabon null",
-            "website": "https://www.slbenfica.pt",
-            "founded": 1904,
-            "clubColors": null,
-            "venue": "Estádio do Sport Lisboa e Benfica",
-            "lastUpdated": "2024-11-06T20:07:52Z"
+            "id": 498,
+            "name": "Sporting Clube de Portugal",
+            "shortName": "Sporting CP",
+            "tla": "SPO",
+            "crest": "https://crests.football-data.org/498.png",
+            "address": "Edifício Visconde de Alvalade, Apartado 42099 Lisboa 1601-801",
+            "website": "http://www.sporting.pt",
+            "founded": 1906,
+            "clubColors": "Green / White",
+            "venue": "Estádio José Alvalade",
+            "lastUpdated": "2022-07-26T17:38:53Z"
           },
-          "playedMatches": 15,
-          "goals": 8,
-          "assists": 4,
+          "playedMatches": 14,
+          "goals": 7,
+          "assists": 2,
           "penalties": null
         },
         {
@@ -4635,37 +4666,6 @@
           "goals": 7,
           "assists": 2,
           "penalties": 1
-        },
-        {
-          "player": {
-            "id": 121007,
-            "name": "Rodrigo Zalazar",
-            "firstName": "Rodrigo",
-            "lastName": "Zalazar",
-            "dateOfBirth": "1999-08-12",
-            "nationality": "Uruguay",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:07:17Z"
-          },
-          "team": {
-            "id": 498,
-            "name": "Sporting Clube de Portugal",
-            "shortName": "Sporting CP",
-            "tla": "SPO",
-            "crest": "https://crests.football-data.org/498.png",
-            "address": "Edifício Visconde de Alvalade, Apartado 42099 Lisboa 1601-801",
-            "website": "http://www.sporting.pt",
-            "founded": 1906,
-            "clubColors": "Green / White",
-            "venue": "Estádio José Alvalade",
-            "lastUpdated": "2022-07-26T17:38:53Z"
-          },
-          "playedMatches": 13,
-          "goals": 6,
-          "assists": 2,
-          "penalties": null
         },
         {
           "player": {
@@ -4762,6 +4762,37 @@
         },
         {
           "player": {
+            "id": 154741,
+            "name": "Óscar Aranda",
+            "firstName": "",
+            "lastName": "Óscar Aranda",
+            "dateOfBirth": "2002-04-29",
+            "nationality": "Spain",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-21T23:16:39Z"
+          },
+          "team": {
+            "id": 5531,
+            "name": "FC Famalicão",
+            "shortName": "Famalicão",
+            "tla": "FAM",
+            "crest": "https://crests.football-data.org/5531.png",
+            "address": "null Vila Nova de Famalicão null",
+            "website": "http://www.fcfamalicao.pt",
+            "founded": 1931,
+            "clubColors": "Blue / White",
+            "venue": "Estádio Municipal 22 de Junho",
+            "lastUpdated": "2022-08-07T11:37:24Z"
+          },
+          "playedMatches": 15,
+          "goals": 6,
+          "assists": 1,
+          "penalties": 1
+        },
+        {
+          "player": {
             "id": 15919,
             "name": "Gonçalo Paciência",
             "firstName": "",
@@ -4852,37 +4883,6 @@
           "goals": 5,
           "assists": 2,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 154741,
-            "name": "Óscar Aranda",
-            "firstName": "",
-            "lastName": "Óscar Aranda",
-            "dateOfBirth": "2002-04-29",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-21T23:16:39Z"
-          },
-          "team": {
-            "id": 5531,
-            "name": "FC Famalicão",
-            "shortName": "Famalicão",
-            "tla": "FAM",
-            "crest": "https://crests.football-data.org/5531.png",
-            "address": "null Vila Nova de Famalicão null",
-            "website": "http://www.fcfamalicao.pt",
-            "founded": 1931,
-            "clubColors": "Blue / White",
-            "venue": "Estádio Municipal 22 de Junho",
-            "lastUpdated": "2022-08-07T11:37:24Z"
-          },
-          "playedMatches": 14,
-          "goals": 5,
-          "assists": 1,
-          "penalties": 1
         },
         {
           "player": {
