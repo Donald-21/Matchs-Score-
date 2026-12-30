@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:10:51.828985+00:00",
+  "generatedAt": "2026-12-30T23:47:58.090385+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -70,6 +70,37 @@
         },
         {
           "player": {
+            "id": 8076,
+            "name": "Harvey Barnes",
+            "firstName": "Harvey",
+            "lastName": "Barnes",
+            "dateOfBirth": "1997-12-09",
+            "nationality": "England",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-15T09:25:44Z"
+          },
+          "team": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "shortName": "Newcastle",
+            "tla": "NEW",
+            "crest": "https://crests.football-data.org/67.png",
+            "address": "Sports Direct Arena Newcastle upon Tyne NE1 4ST",
+            "website": "http://www.nufc.co.uk",
+            "founded": 1881,
+            "clubColors": "Black / White",
+            "venue": "St. James' Park",
+            "lastUpdated": "2022-09-28T18:51:07Z"
+          },
+          "playedMatches": 18,
+          "goals": 10,
+          "assists": 3,
+          "penalties": 1
+        },
+        {
+          "player": {
             "id": 152515,
             "name": "Nicolas Jackson",
             "firstName": "Nicolas",
@@ -94,7 +125,7 @@
             "venue": "Villa Park",
             "lastUpdated": "2022-04-03T16:22:14Z"
           },
-          "playedMatches": 16,
+          "playedMatches": 17,
           "goals": 10,
           "assists": 1,
           "penalties": null
@@ -125,41 +156,41 @@
             "venue": "Stamford Bridge",
             "lastUpdated": "2022-02-10T19:24:40Z"
           },
-          "playedMatches": 8,
-          "goals": 8,
+          "playedMatches": 9,
+          "goals": 9,
           "assists": 3,
           "penalties": null
         },
         {
           "player": {
-            "id": 8076,
-            "name": "Harvey Barnes",
-            "firstName": "Harvey",
-            "lastName": "Barnes",
-            "dateOfBirth": "1997-12-09",
-            "nationality": "England",
-            "section": "Offence",
+            "id": 3257,
+            "name": "Bruno Fernandes",
+            "firstName": "",
+            "lastName": "Bruno Fernandes",
+            "dateOfBirth": "1994-09-08",
+            "nationality": "Portugal",
+            "section": "Midfield",
             "position": null,
             "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:25:44Z"
+            "lastUpdated": "2026-06-01T11:16:29Z"
           },
           "team": {
-            "id": 67,
-            "name": "Newcastle United FC",
-            "shortName": "Newcastle",
-            "tla": "NEW",
-            "crest": "https://crests.football-data.org/67.png",
-            "address": "Sports Direct Arena Newcastle upon Tyne NE1 4ST",
-            "website": "http://www.nufc.co.uk",
-            "founded": 1881,
-            "clubColors": "Black / White",
-            "venue": "St. James' Park",
-            "lastUpdated": "2022-09-28T18:51:07Z"
+            "id": 66,
+            "name": "Manchester United FC",
+            "shortName": "Man United",
+            "tla": "MUN",
+            "crest": "https://crests.football-data.org/66.png",
+            "address": "Sir Matt Busby Way Manchester M16 0RA",
+            "website": "http://www.manutd.com",
+            "founded": 1878,
+            "clubColors": "Red / White",
+            "venue": "Old Trafford",
+            "lastUpdated": "2022-02-10T19:27:46Z"
           },
-          "playedMatches": 17,
+          "playedMatches": 18,
           "goals": 8,
-          "assists": 3,
-          "penalties": 1
+          "assists": 5,
+          "penalties": 3
         },
         {
           "player": {
@@ -187,7 +218,7 @@
             "venue": "Villa Park",
             "lastUpdated": "2022-04-03T16:22:14Z"
           },
-          "playedMatches": 15,
+          "playedMatches": 16,
           "goals": 8,
           "assists": null,
           "penalties": null
@@ -218,9 +249,9 @@
             "venue": "Emirates Stadium",
             "lastUpdated": "2022-02-10T19:48:56Z"
           },
-          "playedMatches": 17,
+          "playedMatches": 18,
           "goals": 7,
-          "assists": 1,
+          "assists": 2,
           "penalties": 1
         },
         {
@@ -256,6 +287,37 @@
         },
         {
           "player": {
+            "id": 82140,
+            "name": "Morgan Rogers",
+            "firstName": "Morgan",
+            "lastName": "Rogers",
+            "dateOfBirth": "2002-07-26",
+            "nationality": "England",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-12-17T16:33:40Z"
+          },
+          "team": {
+            "id": 61,
+            "name": "Chelsea FC",
+            "shortName": "Chelsea",
+            "tla": "CHE",
+            "crest": "https://crests.football-data.org/61.png",
+            "address": "Fulham Road London SW6 1HS",
+            "website": "http://www.chelseafc.com",
+            "founded": 1905,
+            "clubColors": "Royal Blue / White",
+            "venue": "Stamford Bridge",
+            "lastUpdated": "2022-02-10T19:24:40Z"
+          },
+          "playedMatches": 18,
+          "goals": 7,
+          "assists": 4,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 6486,
             "name": "Alexander Isak",
             "firstName": "Alexander",
@@ -280,41 +342,10 @@
             "venue": "Anfield",
             "lastUpdated": "2022-02-10T19:30:22Z"
           },
-          "playedMatches": 16,
+          "playedMatches": 17,
           "goals": 7,
           "assists": null,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 3257,
-            "name": "Bruno Fernandes",
-            "firstName": "",
-            "lastName": "Bruno Fernandes",
-            "dateOfBirth": "1994-09-08",
-            "nationality": "Portugal",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:29Z"
-          },
-          "team": {
-            "id": 66,
-            "name": "Manchester United FC",
-            "shortName": "Man United",
-            "tla": "MUN",
-            "crest": "https://crests.football-data.org/66.png",
-            "address": "Sir Matt Busby Way Manchester M16 0RA",
-            "website": "http://www.manutd.com",
-            "founded": 1878,
-            "clubColors": "Red / White",
-            "venue": "Old Trafford",
-            "lastUpdated": "2022-02-10T19:27:46Z"
-          },
-          "playedMatches": 17,
-          "goals": 7,
-          "assists": 5,
-          "penalties": 3
         },
         {
           "player": {
@@ -373,40 +404,9 @@
             "venue": "Vitality Stadium",
             "lastUpdated": "2024-08-29T08:54:34Z"
           },
-          "playedMatches": 17,
+          "playedMatches": 18,
           "goals": 6,
           "assists": 1,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 82140,
-            "name": "Morgan Rogers",
-            "firstName": "Morgan",
-            "lastName": "Rogers",
-            "dateOfBirth": "2002-07-26",
-            "nationality": "England",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-12-17T16:33:40Z"
-          },
-          "team": {
-            "id": 61,
-            "name": "Chelsea FC",
-            "shortName": "Chelsea",
-            "tla": "CHE",
-            "crest": "https://crests.football-data.org/61.png",
-            "address": "Fulham Road London SW6 1HS",
-            "website": "http://www.chelseafc.com",
-            "founded": 1905,
-            "clubColors": "Royal Blue / White",
-            "venue": "Stamford Bridge",
-            "lastUpdated": "2022-02-10T19:24:40Z"
-          },
-          "playedMatches": 17,
-          "goals": 6,
-          "assists": 3,
           "penalties": null
         },
         {
@@ -439,6 +439,37 @@
           "goals": 6,
           "assists": 5,
           "penalties": 2
+        },
+        {
+          "player": {
+            "id": 151095,
+            "name": "Liam Delap",
+            "firstName": "Liam",
+            "lastName": "Delap",
+            "dateOfBirth": "2003-02-08",
+            "nationality": "England",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-15T09:25:42Z"
+          },
+          "team": {
+            "id": 351,
+            "name": "Nottingham Forest FC",
+            "shortName": "Nottingham",
+            "tla": "NOT",
+            "crest": "https://crests.football-data.org/351.png",
+            "address": "Pavilion Road, West Bridgeford Nottingham NG2 5GJ",
+            "website": "http://www.nottinghamforest.co.uk",
+            "founded": 1865,
+            "clubColors": "Red / White",
+            "venue": "The City Ground",
+            "lastUpdated": "2022-07-26T17:53:21Z"
+          },
+          "playedMatches": 16,
+          "goals": 6,
+          "assists": null,
+          "penalties": null
         },
         {
           "player": {
@@ -497,7 +528,7 @@
             "venue": "Vitality Stadium",
             "lastUpdated": "2024-08-29T08:54:34Z"
           },
-          "playedMatches": 17,
+          "playedMatches": 18,
           "goals": 6,
           "assists": 5,
           "penalties": null
@@ -528,7 +559,7 @@
             "venue": "Emirates Stadium",
             "lastUpdated": "2022-02-10T19:48:56Z"
           },
-          "playedMatches": 17,
+          "playedMatches": 18,
           "goals": 5,
           "assists": 2,
           "penalties": 1
@@ -559,7 +590,7 @@
             "venue": "Griffin Park",
             "lastUpdated": "2022-04-03T16:24:00Z"
           },
-          "playedMatches": 17,
+          "playedMatches": 18,
           "goals": 5,
           "assists": 1,
           "penalties": null
@@ -593,37 +624,6 @@
           "playedMatches": 13,
           "goals": 5,
           "assists": null,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 133242,
-            "name": "Rayan Cherki",
-            "firstName": "Rayan",
-            "lastName": "Cherki",
-            "dateOfBirth": "2003-08-17",
-            "nationality": "France",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": 18,
-            "lastUpdated": "2026-06-01T11:16:30Z"
-          },
-          "team": {
-            "id": 65,
-            "name": "Manchester City FC",
-            "shortName": "Man City",
-            "tla": "MCI",
-            "crest": "https://crests.football-data.org/65.png",
-            "address": "SportCity Manchester M11 3FF",
-            "website": "https://www.mancity.com",
-            "founded": 1880,
-            "clubColors": "Sky Blue / White",
-            "venue": "Etihad Stadium",
-            "lastUpdated": "2022-02-10T19:48:37Z"
-          },
-          "playedMatches": 17,
-          "goals": 5,
-          "assists": 2,
           "penalties": null
         }
       ]
@@ -4755,7 +4755,7 @@
             "venue": "Campo Futebol Clube Alverca",
             "lastUpdated": "2026-10-22T09:44:28Z"
           },
-          "playedMatches": 11,
+          "playedMatches": 12,
           "goals": 6,
           "assists": null,
           "penalties": null
@@ -4790,6 +4790,37 @@
           "goals": 6,
           "assists": 1,
           "penalties": 1
+        },
+        {
+          "player": {
+            "id": 553,
+            "name": "Yanis Begraoui",
+            "firstName": "Yanis",
+            "lastName": "Begraoui",
+            "dateOfBirth": "2001-07-04",
+            "nationality": "France",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": 19,
+            "lastUpdated": "2026-07-21T23:16:38Z"
+          },
+          "team": {
+            "id": 582,
+            "name": "GD Estoril Praia",
+            "shortName": "Estoril Praia",
+            "tla": "EST",
+            "crest": "https://crests.football-data.org/582.png",
+            "address": "Estádio António Coimbra da Mota Estoril 2765",
+            "website": "http://www.estorilpraia.pt",
+            "founded": 1939,
+            "clubColors": "Yellow / Blue",
+            "venue": "Estádio António Coimbra da Mota",
+            "lastUpdated": "2022-10-19T16:23:49Z"
+          },
+          "playedMatches": 12,
+          "goals": 5,
+          "assists": null,
+          "penalties": null
         },
         {
           "player": {
@@ -4913,37 +4944,6 @@
           "playedMatches": 10,
           "goals": 5,
           "assists": 1,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 553,
-            "name": "Yanis Begraoui",
-            "firstName": "Yanis",
-            "lastName": "Begraoui",
-            "dateOfBirth": "2001-07-04",
-            "nationality": "France",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": 19,
-            "lastUpdated": "2026-07-21T23:16:38Z"
-          },
-          "team": {
-            "id": 582,
-            "name": "GD Estoril Praia",
-            "shortName": "Estoril Praia",
-            "tla": "EST",
-            "crest": "https://crests.football-data.org/582.png",
-            "address": "Estádio António Coimbra da Mota Estoril 2765",
-            "website": "http://www.estorilpraia.pt",
-            "founded": 1939,
-            "clubColors": "Yellow / Blue",
-            "venue": "Estádio António Coimbra da Mota",
-            "lastUpdated": "2022-10-19T16:23:49Z"
-          },
-          "playedMatches": 11,
-          "goals": 4,
-          "assists": null,
           "penalties": null
         },
         {
