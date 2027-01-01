@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:10:38.980277+00:00",
+  "generatedAt": "2027-01-01T17:37:52.708933+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -658,7 +658,7 @@
             "venue": "Cardiff City Stadium",
             "lastUpdated": "2022-02-19T08:59:02Z"
           },
-          "playedMatches": 9,
+          "playedMatches": 10,
           "goals": 19,
           "assists": 3,
           "penalties": 4
@@ -751,8 +751,39 @@
             "venue": "St. Mary's Stadium",
             "lastUpdated": "2022-02-10T19:48:04Z"
           },
-          "playedMatches": 9,
+          "playedMatches": 10,
           "goals": 11,
+          "assists": 1,
+          "penalties": 1
+        },
+        {
+          "player": {
+            "id": 176016,
+            "name": "August Priske",
+            "firstName": "August",
+            "lastName": "Priske",
+            "dateOfBirth": "2004-03-23",
+            "nationality": "Denmark",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-04-22T09:42:10Z"
+          },
+          "team": {
+            "id": 332,
+            "name": "Birmingham City FC",
+            "shortName": "Birmingham",
+            "tla": "BIR",
+            "crest": "https://crests.football-data.org/332.png",
+            "address": "St. Andrew's Stadium Birmingham B9 4RL",
+            "website": "http://www.bcfc.com",
+            "founded": 1875,
+            "clubColors": "Blue / White",
+            "venue": "St Andrew's Trillion Trophy Stadium",
+            "lastUpdated": "2022-02-20T08:43:10Z"
+          },
+          "playedMatches": 7,
+          "goals": 10,
           "assists": 1,
           "penalties": 1
         },
@@ -786,37 +817,6 @@
           "goals": 9,
           "assists": 1,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 176016,
-            "name": "August Priske",
-            "firstName": "August",
-            "lastName": "Priske",
-            "dateOfBirth": "2004-03-23",
-            "nationality": "Denmark",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-04-22T09:42:10Z"
-          },
-          "team": {
-            "id": 332,
-            "name": "Birmingham City FC",
-            "shortName": "Birmingham",
-            "tla": "BIR",
-            "crest": "https://crests.football-data.org/332.png",
-            "address": "St. Andrew's Stadium Birmingham B9 4RL",
-            "website": "http://www.bcfc.com",
-            "founded": 1875,
-            "clubColors": "Blue / White",
-            "venue": "St Andrew's Trillion Trophy Stadium",
-            "lastUpdated": "2022-02-20T08:43:10Z"
-          },
-          "playedMatches": 7,
-          "goals": 9,
-          "assists": 1,
-          "penalties": 1
         },
         {
           "player": {
@@ -882,6 +882,37 @@
         },
         {
           "player": {
+            "id": 261683,
+            "name": "Ji-sung Eom",
+            "firstName": "Ji-sung",
+            "lastName": "Eom",
+            "dateOfBirth": "2002-05-09",
+            "nationality": "South Korea",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T10:50:52Z"
+          },
+          "team": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "shortName": "Swansea",
+            "tla": "SWA",
+            "crest": "https://crests.football-data.org/72.png",
+            "address": "Liberty Stadium, Landore Swansea, Glamorgan SA1 2FA",
+            "website": "http://www.swanseacity.net",
+            "founded": 1912,
+            "clubColors": "White / Black",
+            "venue": "Liberty Stadium",
+            "lastUpdated": "2022-03-22T10:08:20Z"
+          },
+          "playedMatches": 6,
+          "goals": 8,
+          "assists": 6,
+          "penalties": null
+        },
+        {
+          "player": {
             "id": 7789,
             "name": "Konstantinos Mavropanos",
             "firstName": "Konstantinos",
@@ -906,9 +937,40 @@
             "venue": "London Stadium",
             "lastUpdated": "2022-02-19T08:09:25Z"
           },
-          "playedMatches": 9,
+          "playedMatches": 10,
           "goals": 8,
           "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
+            "id": 114099,
+            "name": "Anthony Musaba",
+            "firstName": "Anthony",
+            "lastName": "Musaba",
+            "dateOfBirth": "2000-12-06",
+            "nationality": "Netherlands",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": 11,
+            "lastUpdated": "2026-07-14T15:48:58Z"
+          },
+          "team": {
+            "id": 68,
+            "name": "Norwich City FC",
+            "shortName": "Norwich",
+            "tla": "NOR",
+            "crest": "https://crests.football-data.org/68.png",
+            "address": "Carrow Road Norwich NR1 1JE",
+            "website": "http://www.canaries.co.uk",
+            "founded": 1902,
+            "clubColors": "Yellow / Green",
+            "venue": "Carrow Road",
+            "lastUpdated": "2022-03-23T08:28:03Z"
+          },
+          "playedMatches": 7,
+          "goals": 8,
+          "assists": 4,
           "penalties": null
         },
         {
@@ -1001,7 +1063,7 @@
           },
           "playedMatches": 6,
           "goals": 7,
-          "assists": 6,
+          "assists": 7,
           "penalties": 1
         },
         {
@@ -1068,6 +1130,37 @@
         },
         {
           "player": {
+            "id": 11601,
+            "name": "Todd Cantwell",
+            "firstName": "Todd",
+            "lastName": "Cantwell",
+            "dateOfBirth": "1998-02-27",
+            "nationality": "England",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-15T09:33:22Z"
+          },
+          "team": {
+            "id": 59,
+            "name": "Blackburn Rovers FC",
+            "shortName": "Blackburn",
+            "tla": "BLA",
+            "crest": "https://crests.football-data.org/59.png",
+            "address": "Ewood Park Blackburn BB2 4JF",
+            "website": "http://www.rovers.co.uk",
+            "founded": 1874,
+            "clubColors": "Blue / White",
+            "venue": "Ewood Park",
+            "lastUpdated": "2022-02-19T08:50:27Z"
+          },
+          "playedMatches": 8,
+          "goals": 7,
+          "assists": 2,
+          "penalties": 3
+        },
+        {
+          "player": {
             "id": 166548,
             "name": "Isaac Price",
             "firstName": "Isaac",
@@ -1096,37 +1189,6 @@
           "goals": 7,
           "assists": 3,
           "penalties": 3
-        },
-        {
-          "player": {
-            "id": 261683,
-            "name": "Ji-sung Eom",
-            "firstName": "Ji-sung",
-            "lastName": "Eom",
-            "dateOfBirth": "2002-05-09",
-            "nationality": "South Korea",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T10:50:52Z"
-          },
-          "team": {
-            "id": 72,
-            "name": "Swansea City AFC",
-            "shortName": "Swansea",
-            "tla": "SWA",
-            "crest": "https://crests.football-data.org/72.png",
-            "address": "Liberty Stadium, Landore Swansea, Glamorgan SA1 2FA",
-            "website": "http://www.swanseacity.net",
-            "founded": 1912,
-            "clubColors": "White / Black",
-            "venue": "Liberty Stadium",
-            "lastUpdated": "2022-03-22T10:08:20Z"
-          },
-          "playedMatches": 6,
-          "goals": 7,
-          "assists": 6,
-          "penalties": null
         },
         {
           "player": {
@@ -1189,68 +1251,6 @@
           "goals": 7,
           "assists": 2,
           "penalties": null
-        },
-        {
-          "player": {
-            "id": 114099,
-            "name": "Anthony Musaba",
-            "firstName": "Anthony",
-            "lastName": "Musaba",
-            "dateOfBirth": "2000-12-06",
-            "nationality": "Netherlands",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": 11,
-            "lastUpdated": "2026-07-14T15:48:58Z"
-          },
-          "team": {
-            "id": 68,
-            "name": "Norwich City FC",
-            "shortName": "Norwich",
-            "tla": "NOR",
-            "crest": "https://crests.football-data.org/68.png",
-            "address": "Carrow Road Norwich NR1 1JE",
-            "website": "http://www.canaries.co.uk",
-            "founded": 1902,
-            "clubColors": "Yellow / Green",
-            "venue": "Carrow Road",
-            "lastUpdated": "2022-03-23T08:28:03Z"
-          },
-          "playedMatches": 7,
-          "goals": 7,
-          "assists": 3,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 38373,
-            "name": "Aune Heggebø",
-            "firstName": "Aune",
-            "lastName": "Heggebø",
-            "dateOfBirth": "2001-07-29",
-            "nationality": "Norway",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": 19,
-            "lastUpdated": "2025-10-15T09:42:36Z"
-          },
-          "team": {
-            "id": 74,
-            "name": "West Bromwich Albion FC",
-            "shortName": "West Brom",
-            "tla": "WBA",
-            "crest": "https://crests.football-data.org/74.png",
-            "address": "The Hawthorns West Bromwich B71 4LF",
-            "website": "http://www.wba.co.uk",
-            "founded": 1879,
-            "clubColors": "White / Navy Blue",
-            "venue": "The Hawthorns",
-            "lastUpdated": "2022-02-19T09:11:36Z"
-          },
-          "playedMatches": 6,
-          "goals": 6,
-          "assists": 2,
-          "penalties": 1
         }
       ]
     },
@@ -5012,629 +5012,8 @@
     },
     "BSA": {
       "competition": "Campeonato Brasileiro Série A",
-      "season": "2026-01-28",
-      "scorers": [
-        {
-          "player": {
-            "id": 192070,
-            "name": "Kevin Viveros",
-            "firstName": "Kevin",
-            "lastName": "Viveros",
-            "dateOfBirth": "2000-04-26",
-            "nationality": "Colombia",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-08-22T11:53:03Z"
-          },
-          "team": {
-            "id": 1768,
-            "name": "CA Paranaense",
-            "shortName": "Paranaense",
-            "tla": "CAP",
-            "crest": "https://crests.football-data.org/1768.png",
-            "address": "Estrada do Ganchinho 1451, Umbará Curitiba, PR 81930-160",
-            "website": "http://www.atleticoparanaense.com",
-            "founded": 1924,
-            "clubColors": "Black / White / Red",
-            "venue": "Estádio Joaquim Américo Guimarães",
-            "lastUpdated": "2022-04-06T13:14:06Z"
-          },
-          "playedMatches": 32,
-          "goals": 21,
-          "assists": 3,
-          "penalties": 4
-        },
-        {
-          "player": {
-            "id": 1077,
-            "name": "Pedro",
-            "firstName": "",
-            "lastName": "Pedro",
-            "dateOfBirth": "1997-06-20",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-07-30T23:15:48Z"
-          },
-          "team": {
-            "id": 1783,
-            "name": "CR Flamengo",
-            "shortName": "Flamengo",
-            "tla": "FLA",
-            "crest": "https://crests.football-data.org/1783.png",
-            "address": "null Rio de Janeiro, RJ null",
-            "website": "https://www.flamengo.com.br/pagina-inicial-basquete",
-            "founded": 1919,
-            "clubColors": "Red / Black / White",
-            "venue": "Estadio Jornalista Mário Filho",
-            "lastUpdated": "2022-04-06T13:13:43Z"
-          },
-          "playedMatches": 38,
-          "goals": 21,
-          "assists": 7,
-          "penalties": 1
-        },
-        {
-          "player": {
-            "id": 91310,
-            "name": "Kaio Jorge",
-            "firstName": "",
-            "lastName": "Kaio Jorge",
-            "dateOfBirth": "2002-01-24",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-10-21T09:16:26Z"
-          },
-          "team": {
-            "id": 1771,
-            "name": "Cruzeiro EC",
-            "shortName": "Cruzeiro",
-            "tla": "CRU",
-            "crest": "https://crests.football-data.org/1771.png",
-            "address": "Rua Timbiras 2903, Bairro Preto Belo Horizonte, MG 30140-062",
-            "website": "http://www.cruzeiro.com.br",
-            "founded": 1921,
-            "clubColors": "Blue / White",
-            "venue": "Estádio Governador Magalhães Pinto",
-            "lastUpdated": "2022-04-10T11:03:46Z"
-          },
-          "playedMatches": 31,
-          "goals": 16,
-          "assists": 3,
-          "penalties": 4
-        },
-        {
-          "player": {
-            "id": 1327,
-            "name": "Gabriel Barbosa",
-            "firstName": "",
-            "lastName": "Gabriel Barbosa",
-            "dateOfBirth": "1996-08-30",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-07-30T23:15:48Z"
-          },
-          "team": {
-            "id": 6685,
-            "name": "Santos FC",
-            "shortName": "Santos",
-            "tla": "SAN",
-            "crest": "https://crests.football-data.org/6685.png",
-            "address": "Rua Princesa Isabel S/N, Vila Belmiro Santos, SP 11075-501",
-            "website": "http://santosfc.com.br",
-            "founded": 1912,
-            "clubColors": "Black / White",
-            "venue": "Estádio Urbano Caldeira",
-            "lastUpdated": "2023-02-18T08:43:18Z"
-          },
-          "playedMatches": 31,
-          "goals": 16,
-          "assists": 5,
-          "penalties": 2
-        },
-        {
-          "player": {
-            "id": 178710,
-            "name": "Samuel Lino",
-            "firstName": "",
-            "lastName": "Samuel Lino",
-            "dateOfBirth": "1999-12-23",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-10-21T09:16:27Z"
-          },
-          "team": {
-            "id": 1783,
-            "name": "CR Flamengo",
-            "shortName": "Flamengo",
-            "tla": "FLA",
-            "crest": "https://crests.football-data.org/1783.png",
-            "address": "null Rio de Janeiro, RJ null",
-            "website": "https://www.flamengo.com.br/pagina-inicial-basquete",
-            "founded": 1919,
-            "clubColors": "Red / Black / White",
-            "venue": "Estadio Jornalista Mário Filho",
-            "lastUpdated": "2022-04-06T13:13:43Z"
-          },
-          "playedMatches": 37,
-          "goals": 14,
-          "assists": 9,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 3137,
-            "name": "Jonathan Calleri",
-            "firstName": "Jonathan",
-            "lastName": "Calleri",
-            "dateOfBirth": "1993-09-23",
-            "nationality": "Argentina",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-07-30T23:15:46Z"
-          },
-          "team": {
-            "id": 1776,
-            "name": "São Paulo FC",
-            "shortName": "São Paulo",
-            "tla": "PAU",
-            "crest": "https://crests.football-data.org/1776.png",
-            "address": "null São Paulo, SP null",
-            "website": "http://www.saopaulofc.net",
-            "founded": 1930,
-            "clubColors": "White / Red / Black",
-            "venue": "Estádio do Morumbi",
-            "lastUpdated": "2023-02-18T08:43:44Z"
-          },
-          "playedMatches": 33,
-          "goals": 12,
-          "assists": 2,
-          "penalties": 2
-        },
-        {
-          "player": {
-            "id": 276795,
-            "name": "Carlos Renê",
-            "firstName": "",
-            "lastName": "Carlos Renê",
-            "dateOfBirth": "2003-10-07",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-03-29T09:41:53Z"
-          },
-          "team": {
-            "id": 1782,
-            "name": "EC Vitória",
-            "shortName": "Vitória",
-            "tla": "VIT",
-            "crest": "https://crests.football-data.org/1782.png",
-            "address": "Rua Artêmio Castro Valente, Nossa Senhora da Vitória Salvador, BA 41750-240",
-            "website": "http://www.ecvitoria.com.br",
-            "founded": 1899,
-            "clubColors": "Red / Black",
-            "venue": "Estádio Manoel Barradas",
-            "lastUpdated": "2023-02-18T08:33:29Z"
-          },
-          "playedMatches": 29,
-          "goals": 12,
-          "assists": 3,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 37833,
-            "name": "Carlos Vinícius",
-            "firstName": "",
-            "lastName": "Carlos Vinícius",
-            "dateOfBirth": "1995-03-25",
-            "nationality": "Brazil",
-            "section": "Centre-Forward",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2024-08-23T09:25:15Z"
-          },
-          "team": {
-            "id": 1767,
-            "name": "Grêmio FBPA",
-            "shortName": "Grêmio",
-            "tla": "FBP",
-            "crest": "https://crests.football-data.org/1767.png",
-            "address": "Avenida Padre Leopoldo Bretano, 110, Humaitá Porto Alegre, RS 90250-590",
-            "website": "http://www.gremio.net",
-            "founded": 1903,
-            "clubColors": "Blue / Black / White",
-            "venue": "Arena do Grêmio",
-            "lastUpdated": "2023-02-18T08:42:52Z"
-          },
-          "playedMatches": 36,
-          "goals": 11,
-          "assists": 2,
-          "penalties": 2
-        },
-        {
-          "player": {
-            "id": 45490,
-            "name": "Matheus Pereira",
-            "firstName": "",
-            "lastName": "Matheus Pereira",
-            "dateOfBirth": "1996-05-05",
-            "nationality": "Brazil",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-10-21T09:16:26Z"
-          },
-          "team": {
-            "id": 1771,
-            "name": "Cruzeiro EC",
-            "shortName": "Cruzeiro",
-            "tla": "CRU",
-            "crest": "https://crests.football-data.org/1771.png",
-            "address": "Rua Timbiras 2903, Bairro Preto Belo Horizonte, MG 30140-062",
-            "website": "http://www.cruzeiro.com.br",
-            "founded": 1921,
-            "clubColors": "Blue / White",
-            "venue": "Estádio Governador Magalhães Pinto",
-            "lastUpdated": "2022-04-10T11:03:46Z"
-          },
-          "playedMatches": 34,
-          "goals": 11,
-          "assists": 7,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 140873,
-            "name": "Luciano Juba",
-            "firstName": "",
-            "lastName": "Luciano Juba",
-            "dateOfBirth": "1999-08-29",
-            "nationality": "Brazil",
-            "section": "Defence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-07-31T10:01:14Z"
-          },
-          "team": {
-            "id": 1777,
-            "name": "EC Bahia",
-            "shortName": "Bahia",
-            "tla": "BAH",
-            "crest": "https://crests.football-data.org/1777.png",
-            "address": "Rua Antônio Fernandes S/N, Jardim das Margaridas Salvador, BA 41502-590",
-            "website": "http://www.esporteclubebahia.com.br",
-            "founded": 1931,
-            "clubColors": "Blue / White / Red",
-            "venue": "Estádio Governador Roberto Santos",
-            "lastUpdated": "2024-10-28T10:09:10Z"
-          },
-          "playedMatches": 35,
-          "goals": 11,
-          "assists": 2,
-          "penalties": 5
-        },
-        {
-          "player": {
-            "id": 170698,
-            "name": "José Manuel López",
-            "firstName": "José Manuel",
-            "lastName": "López",
-            "dateOfBirth": "2000-12-06",
-            "nationality": "Argentina",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:29Z"
-          },
-          "team": {
-            "id": 1769,
-            "name": "SE Palmeiras",
-            "shortName": "Palmeiras",
-            "tla": "PAL",
-            "crest": "https://crests.football-data.org/1769.png",
-            "address": "Rua Palestra Italia nº 214, Perdizes São Paulo, SP 05005-030",
-            "website": "http://www.palmeiras.com.br",
-            "founded": 1914,
-            "clubColors": "Green / White",
-            "venue": "Allianz Parque",
-            "lastUpdated": "2022-04-06T13:14:55Z"
-          },
-          "playedMatches": 33,
-          "goals": 10,
-          "assists": 7,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 149704,
-            "name": "Danilo dos Santos de Oliveira",
-            "firstName": "",
-            "lastName": "Danilo",
-            "dateOfBirth": "2001-04-29",
-            "nationality": "Brazil",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:32Z"
-          },
-          "team": {
-            "id": 1770,
-            "name": "Botafogo FR",
-            "shortName": "Botafogo",
-            "tla": "BOT",
-            "crest": "https://crests.football-data.org/1770.png",
-            "address": "Avenida Venceslau Brás 72, Bairro Botafago Rio de Janeiro, RJ 22290-140",
-            "website": "http://www.botafogo.com.br",
-            "founded": 1904,
-            "clubColors": "Black / White",
-            "venue": "Estádio Nilton Santos",
-            "lastUpdated": "2023-02-18T08:43:47Z"
-          },
-          "playedMatches": 27,
-          "goals": 10,
-          "assists": 2,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 119594,
-            "name": "Mauricio",
-            "firstName": null,
-            "lastName": "Mauricio",
-            "dateOfBirth": "2001-06-22",
-            "nationality": "Paraguay",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-03T09:41:57Z"
-          },
-          "team": {
-            "id": 1769,
-            "name": "SE Palmeiras",
-            "shortName": "Palmeiras",
-            "tla": "PAL",
-            "crest": "https://crests.football-data.org/1769.png",
-            "address": "Rua Palestra Italia nº 214, Perdizes São Paulo, SP 05005-030",
-            "website": "http://www.palmeiras.com.br",
-            "founded": 1914,
-            "clubColors": "Green / White",
-            "venue": "Allianz Parque",
-            "lastUpdated": "2022-04-06T13:14:55Z"
-          },
-          "playedMatches": 33,
-          "goals": 10,
-          "assists": 1,
-          "penalties": 1
-        },
-        {
-          "player": {
-            "id": 169022,
-            "name": "Breno Lopes",
-            "firstName": "",
-            "lastName": "Breno Lopes",
-            "dateOfBirth": "1996-01-24",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-07-30T23:15:44Z"
-          },
-          "team": {
-            "id": 4241,
-            "name": "Coritiba FBC",
-            "shortName": "Coritiba",
-            "tla": "COR",
-            "crest": "https://crests.football-data.org/4241.png",
-            "address": "Rua Ubaldino do Amaral 37, Alto da Glória Curitiba, PR 80060-195",
-            "website": "http://www.coritiba.com.br",
-            "founded": 1909,
-            "clubColors": "Green / White",
-            "venue": "Estádio Major Antônio Couto Pereira",
-            "lastUpdated": "2023-02-18T08:43:33Z"
-          },
-          "playedMatches": 34,
-          "goals": 10,
-          "assists": 2,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 8491,
-            "name": "Neymar",
-            "firstName": "",
-            "lastName": "Neymar",
-            "dateOfBirth": "1992-02-05",
-            "nationality": "Brazil",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-10-21T09:16:27Z"
-          },
-          "team": {
-            "id": 6685,
-            "name": "Santos FC",
-            "shortName": "Santos",
-            "tla": "SAN",
-            "crest": "https://crests.football-data.org/6685.png",
-            "address": "Rua Princesa Isabel S/N, Vila Belmiro Santos, SP 11075-501",
-            "website": "http://santosfc.com.br",
-            "founded": 1912,
-            "clubColors": "Black / White",
-            "venue": "Estádio Urbano Caldeira",
-            "lastUpdated": "2023-02-18T08:43:18Z"
-          },
-          "playedMatches": 19,
-          "goals": 10,
-          "assists": 4,
-          "penalties": 5
-        },
-        {
-          "player": {
-            "id": 42901,
-            "name": "Luciano",
-            "firstName": "",
-            "lastName": "Luciano",
-            "dateOfBirth": "1993-05-18",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-07-30T23:15:46Z"
-          },
-          "team": {
-            "id": 1776,
-            "name": "São Paulo FC",
-            "shortName": "São Paulo",
-            "tla": "PAU",
-            "crest": "https://crests.football-data.org/1776.png",
-            "address": "null São Paulo, SP null",
-            "website": "http://www.saopaulofc.net",
-            "founded": 1930,
-            "clubColors": "White / Red / Black",
-            "venue": "Estádio do Morumbi",
-            "lastUpdated": "2023-02-18T08:43:44Z"
-          },
-          "playedMatches": 30,
-          "goals": 9,
-          "assists": 2,
-          "penalties": 2
-        },
-        {
-          "player": {
-            "id": 157533,
-            "name": "John Kennedy",
-            "firstName": "",
-            "lastName": "John Kennedy",
-            "dateOfBirth": "2002-05-18",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-10-21T09:16:26Z"
-          },
-          "team": {
-            "id": 1765,
-            "name": "Fluminense FC",
-            "shortName": "Fluminense",
-            "tla": "FLU",
-            "crest": "https://crests.football-data.org/1765.png",
-            "address": "Rua Álvaro Chaves 41, Bairro Laranjeiras Rio de Janeiro, RJ 22231-220",
-            "website": "http://www.fluminense.com.br",
-            "founded": 1902,
-            "clubColors": "Maroon / Green / White",
-            "venue": "Estadio Jornalista Mário Filho",
-            "lastUpdated": "2024-07-29T17:24:37Z"
-          },
-          "playedMatches": 19,
-          "goals": 9,
-          "assists": 1,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 16154,
-            "name": "Pedro Rocha",
-            "firstName": "",
-            "lastName": "Pedro Rocha",
-            "dateOfBirth": "1994-10-01",
-            "nationality": "Brazil",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-09-18T08:57:30Z"
-          },
-          "team": {
-            "id": 4241,
-            "name": "Coritiba FBC",
-            "shortName": "Coritiba",
-            "tla": "COR",
-            "crest": "https://crests.football-data.org/4241.png",
-            "address": "Rua Ubaldino do Amaral 37, Alto da Glória Curitiba, PR 80060-195",
-            "website": "http://www.coritiba.com.br",
-            "founded": 1909,
-            "clubColors": "Green / White",
-            "venue": "Estádio Major Antônio Couto Pereira",
-            "lastUpdated": "2023-02-18T08:43:33Z"
-          },
-          "playedMatches": 37,
-          "goals": 9,
-          "assists": 1,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 192626,
-            "name": "Kaio César",
-            "firstName": "",
-            "lastName": "Kaio Andrade",
-            "dateOfBirth": "2004-02-15",
-            "nationality": "Brazil",
-            "section": "Right Winger",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2024-11-01T22:50:30Z"
-          },
-          "team": {
-            "id": 1779,
-            "name": "SC Corinthians Paulista",
-            "shortName": "Corinthians",
-            "tla": "COR",
-            "crest": "https://crests.football-data.org/1779.png",
-            "address": "Rua São Jorge 777, Tatuapé São Paulo, SP 03087-000",
-            "website": "http://www.corinthians.com.br",
-            "founded": 1910,
-            "clubColors": "Black / White",
-            "venue": "Neo Química Arena",
-            "lastUpdated": "2024-07-29T17:24:47Z"
-          },
-          "playedMatches": 27,
-          "goals": 9,
-          "assists": 3,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 183580,
-            "name": "Carlos Eduardo",
-            "firstName": "",
-            "lastName": "Carlos Eduardo",
-            "dateOfBirth": "1989-10-17",
-            "nationality": "Brazil",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2023-07-30T23:15:44Z"
-          },
-          "team": {
-            "id": 4364,
-            "name": "Mirassol FC",
-            "shortName": "Mirassol",
-            "tla": "MIR",
-            "crest": "https://crests.football-data.org/4364.png",
-            "address": "null Mirassol, SP null",
-            "website": "http://www.mirassolfc.com.br",
-            "founded": 1925,
-            "clubColors": "Green / Yellow",
-            "venue": "Estádio José Maria de Campos Maia",
-            "lastUpdated": "2023-07-31T08:47:23Z"
-          },
-          "playedMatches": 30,
-          "goals": 8,
-          "assists": null,
-          "penalties": null
-        }
-      ]
+      "season": "2027-01-27",
+      "scorers": []
     },
     "CL": {
       "competition": "UEFA Champions League",
