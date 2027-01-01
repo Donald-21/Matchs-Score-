@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:37:52.712760+00:00",
+  "generatedAt": "2027-01-01T23:53:30.384491+00:00",
   "competitions": {
     "PL": {
       "competition": "Premier League",
@@ -65,6 +65,25 @@
         {
           "position": 4,
           "team": {
+            "id": 341,
+            "name": "Leeds United FC",
+            "shortName": "Leeds United",
+            "tla": "LEE",
+            "crest": "https://crests.football-data.org/341.png"
+          },
+          "playedGames": 19,
+          "form": null,
+          "won": 9,
+          "draw": 6,
+          "lost": 4,
+          "points": 33,
+          "goalsFor": 30,
+          "goalsAgainst": 15,
+          "goalDifference": 15
+        },
+        {
+          "position": 5,
+          "team": {
             "id": 64,
             "name": "Liverpool FC",
             "shortName": "Liverpool",
@@ -80,25 +99,6 @@
           "goalsFor": 29,
           "goalsAgainst": 19,
           "goalDifference": 10
-        },
-        {
-          "position": 5,
-          "team": {
-            "id": 341,
-            "name": "Leeds United FC",
-            "shortName": "Leeds United",
-            "tla": "LEE",
-            "crest": "https://crests.football-data.org/341.png"
-          },
-          "playedGames": 18,
-          "form": null,
-          "won": 8,
-          "draw": 6,
-          "lost": 4,
-          "points": 30,
-          "goalsFor": 27,
-          "goalsAgainst": 14,
-          "goalDifference": 13
         },
         {
           "position": 6,
@@ -261,15 +261,15 @@
             "tla": "EVE",
             "crest": "https://crests.football-data.org/62.png"
           },
-          "playedGames": 18,
+          "playedGames": 19,
           "form": null,
           "won": 4,
           "draw": 7,
-          "lost": 7,
+          "lost": 8,
           "points": 19,
-          "goalsFor": 18,
-          "goalsAgainst": 25,
-          "goalDifference": -7
+          "goalsFor": 19,
+          "goalsAgainst": 28,
+          "goalDifference": -9
         },
         {
           "position": 15,
@@ -590,15 +590,15 @@
             "tla": "SHE",
             "crest": "https://crests.football-data.org/356.png"
           },
-          "playedGames": 24,
+          "playedGames": 25,
           "form": null,
           "won": 9,
           "draw": 9,
-          "lost": 6,
+          "lost": 7,
           "points": 36,
-          "goalsFor": 36,
-          "goalsAgainst": 28,
-          "goalDifference": 8
+          "goalsFor": 38,
+          "goalsAgainst": 32,
+          "goalDifference": 6
         },
         {
           "position": 12,
@@ -736,6 +736,25 @@
         {
           "position": 19,
           "team": {
+            "id": 328,
+            "name": "Burnley FC",
+            "shortName": "Burnley",
+            "tla": "BUR",
+            "crest": "https://crests.football-data.org/328.png"
+          },
+          "playedGames": 25,
+          "form": null,
+          "won": 4,
+          "draw": 11,
+          "lost": 10,
+          "points": 23,
+          "goalsFor": 36,
+          "goalsAgainst": 47,
+          "goalDifference": -11
+        },
+        {
+          "position": 20,
+          "team": {
             "id": 346,
             "name": "Watford FC",
             "shortName": "Watford",
@@ -753,7 +772,7 @@
           "goalDifference": -17
         },
         {
-          "position": 20,
+          "position": 21,
           "team": {
             "id": 342,
             "name": "Derby County FC",
@@ -772,7 +791,7 @@
           "goalDifference": -17
         },
         {
-          "position": 21,
+          "position": 22,
           "team": {
             "id": 1126,
             "name": "Lincoln City FC",
@@ -789,25 +808,6 @@
           "goalsFor": 22,
           "goalsAgainst": 41,
           "goalDifference": -19
-        },
-        {
-          "position": 22,
-          "team": {
-            "id": 328,
-            "name": "Burnley FC",
-            "shortName": "Burnley",
-            "tla": "BUR",
-            "crest": "https://crests.football-data.org/328.png"
-          },
-          "playedGames": 24,
-          "form": null,
-          "won": 3,
-          "draw": 11,
-          "lost": 10,
-          "points": 20,
-          "goalsFor": 32,
-          "goalsAgainst": 45,
-          "goalDifference": -13
         },
         {
           "position": 23,

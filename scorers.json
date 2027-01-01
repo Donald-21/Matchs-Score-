@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:37:52.708933+00:00",
+  "generatedAt": "2027-01-01T23:53:30.378230+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -63,9 +63,9 @@
             "venue": "Elland Road",
             "lastUpdated": "2022-02-10T19:27:14Z"
           },
-          "playedMatches": 18,
-          "goals": 10,
-          "assists": 2,
+          "playedMatches": 19,
+          "goals": 11,
+          "assists": 3,
           "penalties": 2
         },
         {
@@ -280,7 +280,7 @@
             "venue": "Goodison Park",
             "lastUpdated": "2022-02-10T19:47:42Z"
           },
-          "playedMatches": 18,
+          "playedMatches": 19,
           "goals": 7,
           "assists": 2,
           "penalties": null
