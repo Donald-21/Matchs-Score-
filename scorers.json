@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:41:39.538008+00:00",
+  "generatedAt": "2027-01-02T16:27:31.603386+00:00",
   "source": "football-data.org",
   "competitions": {
     "PL": {
@@ -187,7 +187,7 @@
             "venue": "Old Trafford",
             "lastUpdated": "2022-02-10T19:27:46Z"
           },
-          "playedMatches": 18,
+          "playedMatches": 19,
           "goals": 8,
           "assists": 5,
           "penalties": 3
@@ -249,7 +249,7 @@
             "venue": "Emirates Stadium",
             "lastUpdated": "2022-02-10T19:48:56Z"
           },
-          "playedMatches": 18,
+          "playedMatches": 19,
           "goals": 7,
           "assists": 2,
           "penalties": 1
@@ -342,10 +342,41 @@
             "venue": "Anfield",
             "lastUpdated": "2022-02-10T19:30:22Z"
           },
-          "playedMatches": 17,
+          "playedMatches": 18,
           "goals": 7,
           "assists": null,
           "penalties": null
+        },
+        {
+          "player": {
+            "id": 8273,
+            "name": "Pascal Groß",
+            "firstName": "Pascal",
+            "lastName": "Groß",
+            "dateOfBirth": "1991-06-15",
+            "nationality": "Germany",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T11:16:31Z"
+          },
+          "team": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC",
+            "shortName": "Brighton Hove",
+            "tla": "BHA",
+            "crest": "https://crests.football-data.org/397.png",
+            "address": "44 North Road Brighton & Hove BN1 1YR",
+            "website": "http://www.seagulls.co.uk",
+            "founded": 1898,
+            "clubColors": "Blue / White",
+            "venue": "The American Express Community Stadium",
+            "lastUpdated": "2024-07-29T17:18:23Z"
+          },
+          "playedMatches": 19,
+          "goals": 7,
+          "assists": 5,
+          "penalties": 2
         },
         {
           "player": {
@@ -380,6 +411,37 @@
         },
         {
           "player": {
+            "id": 7427,
+            "name": "Martin Ødegaard",
+            "firstName": "Martin",
+            "lastName": "Ødegaard",
+            "dateOfBirth": "1998-12-17",
+            "nationality": "Norway",
+            "section": "Midfield",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-06-01T11:16:30Z"
+          },
+          "team": {
+            "id": 57,
+            "name": "Arsenal FC",
+            "shortName": "Arsenal",
+            "tla": "ARS",
+            "crest": "https://crests.football-data.org/57.png",
+            "address": "75 Drayton Park London N5 1BU",
+            "website": "http://www.arsenal.com",
+            "founded": 1886,
+            "clubColors": "Red / White",
+            "venue": "Emirates Stadium",
+            "lastUpdated": "2022-02-10T19:48:56Z"
+          },
+          "playedMatches": 19,
+          "goals": 6,
+          "assists": 2,
+          "penalties": 1
+        },
+        {
+          "player": {
             "id": 6396,
             "name": "Marcus Tavernier",
             "firstName": "Marcus",
@@ -411,16 +473,16 @@
         },
         {
           "player": {
-            "id": 8273,
-            "name": "Pascal Groß",
-            "firstName": "Pascal",
-            "lastName": "Groß",
-            "dateOfBirth": "1991-06-15",
-            "nationality": "Germany",
+            "id": 190851,
+            "name": "Jack Hinshelwood",
+            "firstName": "Jack",
+            "lastName": "Hinshelwood",
+            "dateOfBirth": "2005-04-11",
+            "nationality": "England",
             "section": "Midfield",
             "position": null,
             "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:31Z"
+            "lastUpdated": "2026-07-15T09:25:43Z"
           },
           "team": {
             "id": 397,
@@ -435,10 +497,41 @@
             "venue": "The American Express Community Stadium",
             "lastUpdated": "2024-07-29T17:18:23Z"
           },
-          "playedMatches": 18,
+          "playedMatches": 14,
           "goals": 6,
-          "assists": 5,
-          "penalties": 2
+          "assists": null,
+          "penalties": null
+        },
+        {
+          "player": {
+            "id": 8626,
+            "name": "Bryan Mbeumo",
+            "firstName": "Bryan",
+            "lastName": "Mbeumo",
+            "dateOfBirth": "1999-08-07",
+            "nationality": "Cameroon",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-07-15T09:25:43Z"
+          },
+          "team": {
+            "id": 66,
+            "name": "Manchester United FC",
+            "shortName": "Man United",
+            "tla": "MUN",
+            "crest": "https://crests.football-data.org/66.png",
+            "address": "Sir Matt Busby Way Manchester M16 0RA",
+            "website": "http://www.manutd.com",
+            "founded": 1878,
+            "clubColors": "Red / White",
+            "venue": "Old Trafford",
+            "lastUpdated": "2022-02-10T19:27:46Z"
+          },
+          "playedMatches": 19,
+          "goals": 6,
+          "assists": 2,
+          "penalties": null
         },
         {
           "player": {
@@ -466,7 +559,7 @@
             "venue": "The City Ground",
             "lastUpdated": "2022-07-26T17:53:21Z"
           },
-          "playedMatches": 16,
+          "playedMatches": 17,
           "goals": 6,
           "assists": null,
           "penalties": null
@@ -497,7 +590,7 @@
             "venue": "The American Express Community Stadium",
             "lastUpdated": "2024-07-29T17:18:23Z"
           },
-          "playedMatches": 18,
+          "playedMatches": 19,
           "goals": 6,
           "assists": 2,
           "penalties": null
@@ -531,99 +624,6 @@
           "playedMatches": 18,
           "goals": 6,
           "assists": 5,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 7427,
-            "name": "Martin Ødegaard",
-            "firstName": "Martin",
-            "lastName": "Ødegaard",
-            "dateOfBirth": "1998-12-17",
-            "nationality": "Norway",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-06-01T11:16:30Z"
-          },
-          "team": {
-            "id": 57,
-            "name": "Arsenal FC",
-            "shortName": "Arsenal",
-            "tla": "ARS",
-            "crest": "https://crests.football-data.org/57.png",
-            "address": "75 Drayton Park London N5 1BU",
-            "website": "http://www.arsenal.com",
-            "founded": 1886,
-            "clubColors": "Red / White",
-            "venue": "Emirates Stadium",
-            "lastUpdated": "2022-02-10T19:48:56Z"
-          },
-          "playedMatches": 18,
-          "goals": 5,
-          "assists": 2,
-          "penalties": 1
-        },
-        {
-          "player": {
-            "id": 101910,
-            "name": "Keane Lewis-Potter",
-            "firstName": "Keane",
-            "lastName": "Lewis-Potter",
-            "dateOfBirth": "2001-02-22",
-            "nationality": "England",
-            "section": "Defence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-10-12T12:45:26Z"
-          },
-          "team": {
-            "id": 402,
-            "name": "Brentford FC",
-            "shortName": "Brentford",
-            "tla": "BRE",
-            "crest": "https://crests.football-data.org/402.png",
-            "address": "Braemar Road Brentford TW8 0NT",
-            "website": "http://www.brentfordfc.co.uk",
-            "founded": 1889,
-            "clubColors": "Red / White / Black",
-            "venue": "Griffin Park",
-            "lastUpdated": "2022-04-03T16:24:00Z"
-          },
-          "playedMatches": 18,
-          "goals": 5,
-          "assists": 1,
-          "penalties": null
-        },
-        {
-          "player": {
-            "id": 190851,
-            "name": "Jack Hinshelwood",
-            "firstName": "Jack",
-            "lastName": "Hinshelwood",
-            "dateOfBirth": "2005-04-11",
-            "nationality": "England",
-            "section": "Midfield",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-07-15T09:25:43Z"
-          },
-          "team": {
-            "id": 397,
-            "name": "Brighton & Hove Albion FC",
-            "shortName": "Brighton Hove",
-            "tla": "BHA",
-            "crest": "https://crests.football-data.org/397.png",
-            "address": "44 North Road Brighton & Hove BN1 1YR",
-            "website": "http://www.seagulls.co.uk",
-            "founded": 1898,
-            "clubColors": "Blue / White",
-            "venue": "The American Express Community Stadium",
-            "lastUpdated": "2024-07-29T17:18:23Z"
-          },
-          "playedMatches": 13,
-          "goals": 5,
-          "assists": null,
           "penalties": null
         }
       ]
@@ -2846,7 +2846,7 @@
             "venue": "Estadio Wanda Metropolitano",
             "lastUpdated": "2026-07-04T11:58:34Z"
           },
-          "playedMatches": 18,
+          "playedMatches": 19,
           "goals": 8,
           "assists": 2,
           "penalties": 5
@@ -2939,7 +2939,7 @@
             "venue": "Estadio del Rayo Vallecano",
             "lastUpdated": "2024-07-29T17:10:35Z"
           },
-          "playedMatches": 16,
+          "playedMatches": 17,
           "goals": 7,
           "assists": 2,
           "penalties": null
@@ -2973,6 +2973,37 @@
           "playedMatches": 17,
           "goals": 6,
           "assists": 6,
+          "penalties": null
+        },
+        {
+          "player": {
+            "id": 171964,
+            "name": "Giuliano Simeone",
+            "firstName": "Giuliano",
+            "lastName": "Simeone",
+            "dateOfBirth": "2002-12-18",
+            "nationality": "Argentina",
+            "section": "Offence",
+            "position": null,
+            "shirtNumber": null,
+            "lastUpdated": "2026-08-23T06:28:32Z"
+          },
+          "team": {
+            "id": 78,
+            "name": "Club Atlético de Madrid",
+            "shortName": "Atleti",
+            "tla": "ATL",
+            "crest": "https://crests.football-data.org/78.png",
+            "address": "Paseo Virgen del Puerto, 67 Madrid 28005",
+            "website": "http://www.clubatleticodemadrid.com",
+            "founded": 1903,
+            "clubColors": "Red / White / Blue",
+            "venue": "Estadio Wanda Metropolitano",
+            "lastUpdated": "2026-07-04T11:58:34Z"
+          },
+          "playedMatches": 19,
+          "goals": 6,
+          "assists": 3,
           "penalties": null
         },
         {
@@ -3098,37 +3129,6 @@
           "goals": 6,
           "assists": null,
           "penalties": 3
-        },
-        {
-          "player": {
-            "id": 213043,
-            "name": "Isaac",
-            "firstName": "",
-            "lastName": "Isaac Romero",
-            "dateOfBirth": "2000-05-18",
-            "nationality": "Spain",
-            "section": "Offence",
-            "position": null,
-            "shirtNumber": null,
-            "lastUpdated": "2026-08-09T17:00:06Z"
-          },
-          "team": {
-            "id": 559,
-            "name": "Sevilla FC",
-            "shortName": "Sevilla FC",
-            "tla": "SEV",
-            "crest": "https://crests.football-data.org/559.png",
-            "address": "Calle Sevilla Fútbol Club, s/n Sevilla 41005",
-            "website": "http://www.sevillafc.es",
-            "founded": 1905,
-            "clubColors": "White / Red",
-            "venue": "Estadio Ramón Sánchez Pizjuán",
-            "lastUpdated": "2024-07-29T17:09:57Z"
-          },
-          "playedMatches": 16,
-          "goals": 5,
-          "assists": 2,
-          "penalties": null
         }
       ]
     },
@@ -3193,7 +3193,7 @@
             "venue": "Orange Vélodrome",
             "lastUpdated": "2022-02-19T08:35:12Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 11,
           "assists": 4,
           "penalties": 2
@@ -3441,7 +3441,7 @@
             "venue": "Stade Francis-Le Blé",
             "lastUpdated": "2026-07-04T12:08:19Z"
           },
-          "playedMatches": 14,
+          "playedMatches": 15,
           "goals": 6,
           "assists": 2,
           "penalties": 1
@@ -3596,7 +3596,7 @@
             "venue": "Stade Francis-Le Blé",
             "lastUpdated": "2026-07-04T12:08:19Z"
           },
-          "playedMatches": 13,
+          "playedMatches": 14,
           "goals": 4,
           "assists": 3,
           "penalties": 1
